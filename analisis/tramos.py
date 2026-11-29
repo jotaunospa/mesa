@@ -163,6 +163,13 @@ def medir_dia(dia: Path) -> list[dict]:
             row["tramos"][t] = round(g, 3)
             cost = C.ida_y_vuelta(a, b, row["spread_pct"])
             row["neto"][t] = None if cost is None else round(g - cost, 3)
+        # Entrada a las 09:38 (criterio de detención desde el 30-11): la foto de las 09:34 se publica ~09:36:30.
+        p_938 = precio_antes(v, "09:38")
+        if p_938 and p_1015:
+            g = (p_1015 / p_938 - 1) * 100
+            cost = C.ida_y_vuelta(p_938, p_1015, row["spread_pct"])
+            row["tramos"]["ventana_938"] = round(g, 3)
+            row["neto"]["ventana_938"] = None if cost is None else round(g - cost, 3)
         row["gap_pct"] = round((open_reg / p0 - 1) * 100, 2) if open_reg and p0 else None
         row["gap"] = tramo_gap(row["gap_pct"])
         row["cierre_a_cierre"] = round((p_cierre / p0 - 1) * 100, 3) if p0 and p_cierre else None

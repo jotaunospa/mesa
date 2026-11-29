@@ -1,6 +1,6 @@
 """Criterio de detención (claude/mesa-propuesta-rendimiento.md, sección H; aprobado el 07-11, antes de ver datos).
 
-Pregunta: después de 4 semanas completas de ventana, ¿el retorno neto de la ventana (09:35 → 10:15) de
+Pregunta: después de 4 semanas completas de ventana, ¿el retorno neto de la ventana (09:38 → 10:15; hasta el 28-11, 09:35 → 10:15) de
 las candidatas aptas tiene su intervalo de confianza de 90% entero bajo cero?
 
 Definiciones (fijas):
@@ -8,8 +8,10 @@ Definiciones (fijas):
   sin los feriados de NYSE de abajo) tiene fotos dentro de la ventana (09:31–10:20 NY).
 - Candidata apta: dictamen APTA del Escáner en alguna foto tomada hasta las 09:35 NY. Así se elige con lo
   que se sabía al empezar la ventana (sin mirar el futuro). Una por acción y día.
-- Retorno neto: el de tramos.py (comprar a las 09:35, vender a las 10:15, menos spread de Nasdaq,
-  deslizamiento escalonado y comisión supuesta). Sin spread: queda fuera, contado como "sin dato".
+- Retorno neto: el de tramos.py, comprando a las 09:38 (cierre de la vela de 09:37) y vendiendo a las 10:15,
+  menos spread de Nasdaq y deslizamiento escalonado (comisión 0, Racional). Sin spread: "sin dato".
+  Cambio decidido por José el 29-11, antes de la 4.ª semana: hasta el 28-11 se compraba a las 09:35, pero la
+  foto de las 09:34 se publica ~09:36:30 y comprar a las 09:35 miraba hacia adelante (anexo del 21-11).
 - Intervalo de 90%: sobre los PROMEDIOS DIARIOS (las acciones del mismo día se mueven juntas; tratarlas
   como independientes daría un intervalo falsamente angosto). t de Student con d − 1 grados de libertad,
   d = días con al menos una apta.
@@ -29,6 +31,7 @@ from lib import rancio
 
 SEMANAS_MIN, SEMANAS_REVISION = 4, 8
 FOTO_MAX = "0935"
+TRAMO = "ventana_938"  # compra 09:38 → venta 10:15 (desde el 29-11; antes "ventana", 09:35 → 10:15)
 # Feriados de NYSE (calendario publicado). Agregar los años siguientes cuando corresponda.
 FERIADOS = {
     "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19", "2026-07-03",
@@ -102,7 +105,7 @@ def evaluar(tramos: list, datos: Path) -> dict:
             aptas_cache[d] = aptas_hasta(datos, d)
         if r["tk"] not in aptas_cache[d]:
             continue
-        x = (r.get("neto") or {}).get("ventana")
+        x = (r.get("neto") or {}).get(TRAMO)
         if x is None:
             sin_dato += 1
             continue
@@ -150,6 +153,6 @@ def markdown(ev: dict) -> str:
                      "si hay algo que operar en este horario: se evalúa otro tramo u otro tipo de acción con los mismos datos.",
         "no se cumple": "\nEl intervalo está entero sobre 0. No prueba ventaja: mide comprar y mantener la ventana, sin setup ni stop.",
     }[ev["estado"]])
-    md.append("\nDefinición: apta = APTA del Escáner en una foto hasta las 09:35; compra a las 09:35 y venta a las 10:15; neto de spread, "
-              "deslizamiento y comisión supuesta; intervalo t de 90% sobre el promedio de cada día.")
+    md.append("\nDefinición: apta = APTA del Escáner en una foto hasta las 09:35; compra a las 09:38 y venta a las 10:15 (hasta el 28-11: 09:35); neto de spread y "
+              "deslizamiento (comisión 0, Racional); intervalo t de 90% sobre el promedio de cada día.")
     return "\n".join(md) + "\n"

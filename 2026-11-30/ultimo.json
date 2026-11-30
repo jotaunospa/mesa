@@ -1,23 +1,15 @@
 {
- "hora_ny": "2026-11-30T09:35:13-05:00",
+ "hora_ny": "2026-11-30T09:38:13-05:00",
  "criterio": "top gainers del día sin OTC, precio ≤ 50 USD (hipótesis), volumen ≥ 30 mil y (float < 18 M o volumen ≥ 14 M); deducido del scanner GreenOrDieTrying el 05-11; float desconocido se incluye y queda en unsure",
- "universo_yahoo": 16,
- "con_float_bajo": 8,
+ "universo_yahoo": 12,
+ "con_float_bajo": 6,
  "sin_float_conocido": [
-  "VESI",
-  "APUS"
+  "VESI"
  ],
  "descartadas_rancias": [
   "PBK"
  ],
- "dato_rancio": [
-  {
-   "ticker": "LAES",
-   "chg": 35.77,
-   "chg_nasdaq": 27.01,
-   "motivo": "el cambio no calza: Yahoo +35.8%, Nasdaq +27.0%"
-  }
- ],
+ "dato_rancio": [],
  "universo_completo": [
   {
    "ticker": "PBK",
@@ -32,9 +24,9 @@
   },
   {
    "ticker": "SLGL",
-   "chg": 225.35,
-   "price": 178.225,
-   "volM": 1.062,
+   "chg": 215.01,
+   "price": 172.56,
+   "volM": 1.084,
    "float_yahoo_M": 0.36,
    "float_tv_M": 1.318,
    "bolsa": "NasdaqCM",
@@ -43,22 +35,11 @@
   },
   {
    "ticker": "MYI",
-   "chg": 100.0,
-   "price": 10.055,
-   "volM": 0.011,
+   "chg": 0.25,
+   "price": 10.04,
+   "volM": 0.012,
    "float_yahoo_M": null,
    "float_tv_M": 122.291,
-   "bolsa": "NYSE",
-   "pais": "United States",
-   "en_lista": false
-  },
-  {
-   "ticker": "MYN",
-   "chg": 100.0,
-   "price": 9.055,
-   "volM": 0.015,
-   "float_yahoo_M": null,
-   "float_tv_M": 94.074,
    "bolsa": "NYSE",
    "pais": "United States",
    "en_lista": false
@@ -75,17 +56,6 @@
    "en_lista": true
   },
   {
-   "ticker": "HCAI",
-   "chg": 70.25,
-   "price": 4.1,
-   "volM": 13.023,
-   "float_yahoo_M": 0.052,
-   "float_tv_M": null,
-   "bolsa": "NasdaqCM",
-   "pais": "China",
-   "en_lista": true
-  },
-  {
    "ticker": "SMMT",
    "chg": 67.26,
    "price": 17.78,
@@ -97,10 +67,21 @@
    "en_lista": false
   },
   {
+   "ticker": "HCAI",
+   "chg": 50.0,
+   "price": 3.6,
+   "volM": 13.615,
+   "float_yahoo_M": 0.052,
+   "float_tv_M": null,
+   "bolsa": "NasdaqCM",
+   "pais": "China",
+   "en_lista": true
+  },
+  {
    "ticker": "VESI",
-   "chg": 41.25,
-   "price": 1.0783,
-   "volM": 35.023,
+   "chg": 40.56,
+   "price": 1.0693,
+   "volM": 35.736,
    "float_yahoo_M": null,
    "float_tv_M": null,
    "bolsa": "NasdaqCM",
@@ -108,54 +89,10 @@
    "en_lista": true
   },
   {
-   "ticker": "INTZ",
-   "chg": 22.15,
-   "price": 0.2971,
-   "volM": 0.549,
-   "float_yahoo_M": 23.029,
-   "float_tv_M": 21.776,
-   "bolsa": "NasdaqCM",
-   "pais": "United States",
-   "en_lista": false
-  },
-  {
-   "ticker": "APUS",
-   "chg": 19.0,
-   "price": 2.8085,
-   "volM": 0.396,
-   "float_yahoo_M": null,
-   "float_tv_M": 0.69,
-   "bolsa": "NYSE American",
-   "pais": "United States",
-   "en_lista": true
-  },
-  {
-   "ticker": "CBIO",
-   "chg": 37.21,
-   "price": 17.9128,
-   "volM": 0.929,
-   "float_yahoo_M": 21.658,
-   "float_tv_M": 32.37,
-   "bolsa": "NasdaqCM",
-   "pais": "United States",
-   "en_lista": false
-  },
-  {
-   "ticker": "CIRC",
-   "chg": 32.99,
-   "price": 0.1822,
-   "volM": 50.446,
-   "float_yahoo_M": 57.625,
-   "float_tv_M": 62.451,
-   "bolsa": "NasdaqGM",
-   "pais": "United States",
-   "en_lista": true
-  },
-  {
    "ticker": "LICN",
-   "chg": 35.62,
-   "price": 1.3698,
-   "volM": 33.024,
+   "chg": 37.63,
+   "price": 1.3901,
+   "volM": 33.255,
    "float_yahoo_M": 0.162,
    "float_tv_M": null,
    "bolsa": "NasdaqCM",
@@ -163,37 +100,48 @@
    "en_lista": true
   },
   {
-   "ticker": "LAES",
-   "chg": 35.77,
-   "price": 1.86,
-   "volM": 46.586,
-   "float_yahoo_M": 214.952,
-   "float_tv_M": 215.91,
-   "bolsa": "NasdaqGS",
-   "pais": "Switzerland",
-   "en_lista": true
-  },
-  {
-   "ticker": "SEER",
-   "chg": 31.47,
-   "price": 1.88,
-   "volM": 5.418,
-   "float_yahoo_M": 40.484,
-   "float_tv_M": 37.177,
-   "bolsa": "NasdaqGS",
-   "pais": "United States",
-   "en_lista": false
-  },
-  {
    "ticker": "MNDR",
-   "chg": 31.84,
-   "price": 1.215,
-   "volM": 14.079,
+   "chg": 41.6,
+   "price": 1.305,
+   "volM": 14.822,
    "float_yahoo_M": 0.978,
    "float_tv_M": 0.429,
    "bolsa": "NasdaqCM",
    "pais": "Singapore",
    "en_lista": true
+  },
+  {
+   "ticker": "CIRC",
+   "chg": 30.61,
+   "price": 0.1784,
+   "volM": 52.887,
+   "float_yahoo_M": 57.625,
+   "float_tv_M": 62.451,
+   "bolsa": "NasdaqGM",
+   "pais": "United States",
+   "en_lista": true
+  },
+  {
+   "ticker": "CBIO",
+   "chg": 36.61,
+   "price": 17.835,
+   "volM": 0.998,
+   "float_yahoo_M": 21.658,
+   "float_tv_M": 32.37,
+   "bolsa": "NasdaqCM",
+   "pais": "United States",
+   "en_lista": false
+  },
+  {
+   "ticker": "SEER",
+   "chg": 31.63,
+   "price": 1.8823,
+   "volM": 5.609,
+   "float_yahoo_M": 40.484,
+   "float_tv_M": 37.177,
+   "bolsa": "NasdaqGS",
+   "pais": "United States",
+   "en_lista": false
   }
  ],
  "fuentes": {
@@ -204,8 +152,8 @@
   "nivel": "caliente",
   "umbral": "provisional (≥5 caliente, 2–4 tibia, ≤1 fría)",
   "suben_20_float_bajo": 6,
-  "iwm_chg": -0.16,
-  "pausas_hoy_total": 14
+  "iwm_chg": -0.36,
+  "pausas_hoy_total": 18
  },
  "filas": [
   {
@@ -259,7 +207,7 @@
     "precio": 23.77,
     "bid": 24.0,
     "ask": 24.0,
-    "hora": "Nov 30, 2026 9:35 AM ET"
+    "hora": "Nov 30, 2026 9:38 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -504,7 +452,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 92,
+    "edad_s": 272,
     "bolsa": "NasdaqCM",
     "nombre": "Antelope Enterprise Holdings Limited"
    },
@@ -512,7 +460,8 @@
    "no_apto_por": [
     "float en disputa y la regla de 1 M cambia según la fuente (Yahoo 0.217 M / TradingView 16.458 M)",
     "en pausa ahora",
-    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)"
+    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
+    "sin operaciones hace 272 s: poco líquida para entrar"
    ],
    "sin_dato_por": [],
    "cautela": [
@@ -520,7 +469,7 @@
     "país de riesgo (China)",
     "spread desconocido (Nasdaq no respondió)"
    ],
-   "lectura": "NO APTA: float en disputa y la regla de 1 M cambia según la fuente (Yahoo 0.217 M / TradingView 16.458 M) (y 2 motivo(s) más).",
+   "lectura": "NO APTA: float en disputa y la regla de 1 M cambia según la fuente (Yahoo 0.217 M / TradingView 16.458 M) (y 3 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
     "mensajes_1h": 30,
@@ -543,10 +492,10 @@
   },
   {
    "ticker": "HCAI",
-   "price": 4.1,
-   "chg": 70.25,
-   "volM": 13.023,
-   "rvol": 123.98,
+   "price": 3.6,
+   "chg": 50.0,
+   "volM": 13.615,
+   "rvol": 129.61,
    "floatM": 0.052,
    "dayHigh": 9.55,
    "dayLow": 2.47,
@@ -559,9 +508,9 @@
    "unsure": [
     "floatM"
    ],
-   "rvol_hora": 48922.48,
+   "rvol_hora": 51147.55,
    "actividad": 0.0,
-   "rotaciones": 251.42,
+   "rotaciones": 262.85,
    "float_muy_bajo": true,
    "float_confianza": "baja",
    "float_motivos": [
@@ -588,10 +537,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 4.0756,
-    "bid": 4.02,
-    "ask": 4.2,
-    "hora": "Nov 30, 2026 9:35 AM ET"
+    "precio": 3.7068,
+    "bid": 3.55,
+    "ask": 3.8,
+    "hora": "Nov 30, 2026 9:38 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -609,35 +558,11 @@
      "ratio": 0.05
     }
    ],
-   "hod_dist_pct": -57.07,
-   "vwap": 4.1788,
-   "sobre_vwap_pct": -1.88,
-   "surge5m": 1.2,
+   "hod_dist_pct": -62.3,
+   "vwap": 4.1652,
+   "sobre_vwap_pct": -13.57,
+   "surge5m": -8.53,
    "velas15": [
-    [
-     "09:21",
-     4.01,
-     4.06,
-     3.97,
-     3.97,
-     0
-    ],
-    [
-     "09:22",
-     3.98,
-     4.01,
-     3.92,
-     3.9701,
-     0
-    ],
-    [
-     "09:23",
-     3.97,
-     4.06,
-     3.95,
-     3.9562,
-     0
-    ],
     [
      "09:24",
      4.0088,
@@ -728,10 +653,34 @@
     ],
     [
      "09:35",
-     4.1201,
-     4.1201,
-     4.1201,
-     4.1201,
+     4.0986,
+     4.2,
+     3.88,
+     3.88,
+     294836
+    ],
+    [
+     "09:36",
+     3.86,
+     4.0199,
+     3.78,
+     3.91,
+     182087
+    ],
+    [
+     "09:37",
+     3.85,
+     3.98,
+     3.68,
+     3.7212,
+     199066
+    ],
+    [
+     "09:38",
+     3.72,
+     3.72,
+     3.72,
+     3.72,
      0
     ]
    ],
@@ -787,7 +736,7 @@
     "vol": 10833456,
     "fuente": "nasdaq"
    },
-   "spread_pct": 4.38,
+   "spread_pct": 6.8,
    "sec": {
     "dil_motivo": [
      "venta de acciones en 90 días",
@@ -822,7 +771,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 14,
+    "edad_s": 7,
     "bolsa": "NasdaqCM",
     "nombre": "Huachen AI Parking Management Technology Holding Co., Ltd"
    },
@@ -830,7 +779,7 @@
    "no_apto_por": [
     "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.052 M / TradingView None M)",
     "dilución alta según la SEC",
-    "spread 4.38% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "spread 6.8% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
    ],
    "sin_dato_por": [],
    "cautela": [
@@ -858,994 +807,15 @@
    }
   },
   {
-   "ticker": "VESI",
-   "price": 1.0783,
-   "chg": 41.25,
-   "volM": 35.023,
-   "rvol": 127.13,
-   "floatM": null,
-   "dayHigh": 1.43,
-   "dayLow": 0.99,
-   "dayHigh_regular": 1.16,
-   "dayLow_regular": 1.03,
-   "halt": false,
-   "news": false,
-   "headline": null,
-   "dil": "alta",
-   "unsure": [
-    "floatM"
-   ],
-   "rvol_hora": 158.86,
-   "actividad": 0.0,
-   "rotaciones": null,
-   "float_muy_bajo": false,
-   "float_confianza": "sin_dato",
-   "float_motivos": [
-    "Yahoo no informa float"
-   ],
-   "float_cruce": {
-    "yahoo_M": null,
-    "tradingview_M": null,
-    "sec_portada": {
-     "valor": 4153577,
-     "fecha": "2026-10-06",
-     "form": "10-Q"
-    },
-    "chequeo_sec": "sin_dato",
-    "motivos_sec": [
-     "Yahoo no informa float"
-    ],
-    "estado": "sin_dato",
-    "rango_M": null
-   },
-   "nasdaq": {
-    "precio": 1.0392,
-    "bid": 1.03,
-    "ask": 1.04,
-    "hora": "Nov 30, 2026 9:35 AM ET"
-   },
-   "precio_cuadra": false,
-   "acciones_portada_sec": {
-    "valor": 4153577,
-    "fecha": "2026-10-06",
-    "form": "10-Q"
-   },
-   "split_inverso_12m": [],
-   "hod_dist_pct": -24.59,
-   "vwap": 1.1167,
-   "sobre_vwap_pct": -3.44,
-   "surge5m": -7.34,
-   "velas15": [
-    [
-     "09:21",
-     1.17,
-     1.18,
-     1.17,
-     1.17,
-     0
-    ],
-    [
-     "09:22",
-     1.179,
-     1.18,
-     1.17,
-     1.17,
-     0
-    ],
-    [
-     "09:23",
-     1.178,
-     1.18,
-     1.171,
-     1.18,
-     0
-    ],
-    [
-     "09:24",
-     1.17,
-     1.18,
-     1.17,
-     1.1795,
-     0
-    ],
-    [
-     "09:25",
-     1.17,
-     1.18,
-     1.17,
-     1.18,
-     0
-    ],
-    [
-     "09:26",
-     1.17,
-     1.17,
-     1.16,
-     1.17,
-     0
-    ],
-    [
-     "09:27",
-     1.17,
-     1.17,
-     1.15,
-     1.15,
-     0
-    ],
-    [
-     "09:28",
-     1.16,
-     1.16,
-     1.15,
-     1.1597,
-     0
-    ],
-    [
-     "09:29",
-     1.16,
-     1.16,
-     1.14,
-     1.15,
-     0
-    ],
-    [
-     "09:30",
-     1.15,
-     1.16,
-     1.08,
-     1.115,
-     33711243
-    ],
-    [
-     "09:31",
-     1.1199,
-     1.12,
-     1.01,
-     1.06,
-     554852
-    ],
-    [
-     "09:32",
-     1.065,
-     1.1001,
-     1.05,
-     1.0808,
-     323315
-    ],
-    [
-     "09:33",
-     1.085,
-     1.1,
-     1.08,
-     1.095,
-     198633
-    ],
-    [
-     "09:34",
-     1.1,
-     1.105,
-     1.06,
-     1.065,
-     169344
-    ],
-    [
-     "09:35",
-     1.0332,
-     1.0332,
-     1.0332,
-     1.0332,
-     0
-    ]
-   ],
-   "ssr": false,
-   "ssr_motivo": null,
-   "short_pct_float": null,
-   "short_fecha": null,
-   "pais": "United States",
-   "pais_riesgo": false,
-   "split_reciente": [],
-   "halts_hoy": [],
-   "noticias": [],
-   "noticias_eval": {
-    "estado": "no_encontrada",
-    "fuentes": [
-     "google",
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": []
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 0.7634,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": 1.43,
-     "fuente": "Nasdaq"
-    },
-    "pm_min": {
-     "precio": 0.99,
-     "fuente": "Nasdaq"
-    },
-    "ayer_max": {
-     "precio": null,
-     "motivo": "Yahoo no trajo la vela diaria de ayer"
-    },
-    "ayer_min": {
-     "precio": null,
-     "motivo": "Yahoo no trajo la vela diaria de ayer"
-    }
-   },
-   "premarket": {
-    "max": 1.43,
-    "min": 0.99,
-    "vol": 33381887,
-    "fuente": "nasdaq"
-   },
-   "spread_pct": 0.97,
-   "sec": {
-    "dil_motivo": [
-     "venta de acciones en 90 días",
-     "autonomía de caja 0.0 trimestres (sustituto de going concern; dato al 2026-08-31)"
-    ],
-    "veto_venta": false,
-    "veto_quiebra": false,
-    "extranjero": false,
-    "runway_q": 0.0,
-    "caja_periodo": "2026-08-31",
-    "filings_recientes": [
-     {
-      "form": "8-K",
-      "fecha": "2026-11-25",
-      "items": "1.01,2.01,3.03,4.01,5.01,5.02,5.03,5.05,5.06,8.01,9.01"
-     }
-    ],
-    "estado": "ok",
-    "dil_puntaje": "4/7",
-    "dil_factores_si": [
-     "caja para menos de 4 trimestres",
-     "venta de acciones en 6 meses",
-     "deuda convertible",
-     "aviso de la bolsa (8-K 3.01)"
-    ]
-   },
-   "sec_hoy": [],
-   "veto": false,
-   "en_filtro_mesa": true,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 22,
-    "bolsa": "NasdaqCM",
-    "nombre": "Vesicor Therapeutics Holdings, Inc."
-   },
-   "apto": false,
-   "no_apto_por": [
-    "dilución alta según la SEC"
-   ],
-   "sin_dato_por": [
-    "ninguna fuente informa el float (Yahoo, TradingView ni la SEC)"
-   ],
-   "cautela": [
-    "precio de Yahoo y Nasdaq difieren más de 3% (Yahoo 1.0783, Nasdaq 1.0392)"
-   ],
-   "lectura": "NO APTA: dilución alta según la SEC",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "error": "HTTPError: HTTP Error 404: Not Found"
-   },
-   "short_finra": {
-    "fuente": "FINRA",
-    "error": "FINRA no publica short de esta acción"
-   }
-  },
-  {
-   "ticker": "LICN",
-   "price": 1.3698,
-   "chg": 35.62,
-   "volM": 33.024,
-   "rvol": 183.15,
-   "floatM": 0.162,
-   "dayHigh": 2.15,
-   "dayLow": 1.0,
-   "dayHigh_regular": 1.55,
-   "dayLow_regular": 1.25,
-   "halt": false,
-   "news": true,
-   "headline": "Lichen International (LICN) Forms Hong Kong Capital Unit to Purs",
-   "dil": "media",
-   "unsure": [
-    "floatM"
-   ],
-   "rvol_hora": 0.6,
-   "actividad": 0.0,
-   "rotaciones": 203.66,
-   "float_muy_bajo": true,
-   "float_confianza": "baja",
-   "float_motivos": [
-    "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
-    "1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-11-20)"
-   ],
-   "float_cruce": {
-    "yahoo_M": 0.162,
-    "tradingview_M": null,
-    "sec_portada": null,
-    "chequeo_sec": "baja",
-    "motivos_sec": [
-     "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
-     "1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-11-20)"
-    ],
-    "estado": "una_fuente",
-    "rango_M": [
-     0.162,
-     0.162
-    ]
-   },
-   "nasdaq": {
-    "precio": 1.4,
-    "bid": 1.4,
-    "ask": 1.41,
-    "hora": "Nov 30, 2026 9:36 AM ET"
-   },
-   "precio_cuadra": true,
-   "acciones_portada_sec": null,
-   "split_inverso_12m": [
-    {
-     "fecha": "2026-11-20",
-     "ratio": 0.01
-    }
-   ],
-   "hod_dist_pct": -36.29,
-   "vwap": 1.3759,
-   "sobre_vwap_pct": -0.44,
-   "surge5m": -7.46,
-   "velas15": [
-    [
-     "09:22",
-     1.441,
-     1.45,
-     1.42,
-     1.42,
-     0
-    ],
-    [
-     "09:23",
-     1.42,
-     1.44,
-     1.42,
-     1.44,
-     0
-    ],
-    [
-     "09:24",
-     1.439,
-     1.44,
-     1.42,
-     1.429,
-     0
-    ],
-    [
-     "09:25",
-     1.429,
-     1.43,
-     1.41,
-     1.421,
-     0
-    ],
-    [
-     "09:26",
-     1.42,
-     1.42,
-     1.36,
-     1.381,
-     0
-    ],
-    [
-     "09:27",
-     1.39,
-     1.39,
-     1.3603,
-     1.37,
-     0
-    ],
-    [
-     "09:28",
-     1.39,
-     1.4099,
-     1.36,
-     1.4,
-     0
-    ],
-    [
-     "09:29",
-     1.4,
-     1.41,
-     1.35,
-     1.36,
-     0
-    ],
-    [
-     "09:30",
-     1.365,
-     1.39,
-     1.35,
-     1.3799,
-     31075749
-    ],
-    [
-     "09:31",
-     1.3797,
-     1.51,
-     1.3715,
-     1.4912,
-     372783
-    ],
-    [
-     "09:32",
-     1.495,
-     1.55,
-     1.45,
-     1.4715,
-     622913
-    ],
-    [
-     "09:33",
-     1.465,
-     1.47,
-     1.25,
-     1.355,
-     679005
-    ],
-    [
-     "09:34",
-     1.3599,
-     1.37,
-     1.305,
-     1.345,
-     241354
-    ],
-    [
-     "09:35",
-     1.3498,
-     1.38,
-     1.3498,
-     1.37,
-     64740
-    ],
-    [
-     "09:36",
-     1.3799,
-     1.3799,
-     1.3799,
-     1.3799,
-     0
-    ]
-   ],
-   "ssr": false,
-   "ssr_motivo": null,
-   "short_pct_float": 2.32,
-   "short_fecha": "2026-11-12",
-   "pais": "China",
-   "pais_riesgo": true,
-   "split_reciente": [
-    {
-     "fecha": "2026-11-20",
-     "ratio": 0.01
-    }
-   ],
-   "halts_hoy": [],
-   "noticias": [
-    {
-     "titulo": "BC-Most Active Stocks",
-     "fecha": "2026-11-19T15:30:21Z",
-     "fuente": "Associated Press"
-    },
-    {
-     "titulo": "BC-Most Active Stocks",
-     "fecha": "2026-11-18T15:30:23Z",
-     "fuente": "Associated Press"
-    },
-    {
-     "titulo": "BC-Most Active Stocks",
-     "fecha": "2026-11-17T15:30:21Z",
-     "fuente": "Associated Press"
-    }
-   ],
-   "noticias_eval": {
-    "estado": "confirmada",
-    "fuentes": [
-     "google",
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": [
-     {
-      "titulo": "Lichen International (LICN) Forms Hong Kong Capital Unit to Purs",
-      "fuente": "GuruFocus",
-      "fecha": "2026-11-30T11:40:54+00:00",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbDJNdWJEVVNLZ2sxa2dwRjJnNThuYXJ0d2VIdkVyemg4MGxmYTdJOWFsbnVfaVRUUW90YXVTMGJoZHVwQlZqQnJ6cVVNSUQ4T19qRWM3STRGQ3VSeFhxeXRCQ2Z1TmdzWjg3VkFGQ0xYUzZUVEdkZVk1VUFKdE1JNHVZelc1dU50Z3FBTmdaMmcyTFBLcnA5QUV0OGlFSDZCbUU1Yms3d2JDRk9RWVIzZDZNai11LTQ?oc=5",
-      "origen": "google"
-     },
-     {
-      "titulo": "LICN: Lichen incorporates Hong Kong unit, plans SFC licence filings",
-      "fuente": "Quantisnow",
-      "fecha": "2026-11-30T11:36:04+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjVnVE9lakVPcHRPTmt0WFJjaGRYYUUxeldxQjlCSkt1NlhnNU9sZ0RuXzJhOG1BWHFma2txMFFFUTkyeVltMU1pcmR2cDR0UUQ3blhuM2hFWEc1dXhvOUREQmpmTUFsRUdRYWh2eHI4UGg2Yk9NUkl5OTFIUnNJUFZidUNOQk5mX2xwWGp5Zmc1bEZuaGpmSg?oc=5",
-      "origen": "google"
-     },
-     {
-      "titulo": "Lichen International Limited Enters into Hong Kong Financial Market - Applications for SFC Type 1 and Type 6 Licences to Be Filed Shortly",
-      "fuente": "The Manila Times",
-      "fecha": "2026-11-30T11:20:17+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNbk12NDY1VEQtelV6bmF4Zm5OeEJiMmhkMXkxSEtQM2xndGRRUENYWW5kOHUwQzk0eTBpTXJkNmV3WTJnT0k2amtfZDI5ZW1ESk1BWXRWR1V3TmU4QnlJalVRdDhhdS1pM3pXamhTSWJCY0FHdTRKUE9XTG1hd0VManVMSmZ1ZDB1UnVqWFFtZURBcnlMcHpEN2YzN0w2OXJHUXlOdjNGTXMwVXhPd0djdmxSTWNiN3J6SHptUEdDQy1fNmptLXJ3NG5VaE95VGd6Nl83QzFaZUphR2lyQ2V4SzU0LV9pbkE4MDllbXpXTWh6akdVQnlzZUNyaWwwQnJfLWkySmRFYW9jWnhiUWx6bEctRWR6dEpUS0xBR1Q4bjhsNnhreHVFZTBCcVhJWTRvVXFXWDVQc0jSAbgCQVVfeXFMTW5NdjQ2NVRELXpVem5heGZuTnhCYjJoZDF5MUhLUDNsZ3RkUVBDWFluZDh1MEM5NHkwaU1yZDZld1kyZ09JNmprX2QyOWVtREpNQVl0VkdVd05lOEJ5SWpVUXQ4YXUtaTN6V2poU0liQmNBR3U0SlBPV0xtYXdFTGp1TEpmdWQwdVJ1alhRbWVEQXJ5THB6RDdmMzdMNjlyR1F5TnYzRk1zMFV4T3dHY3ZsUk1jYjdyekh6bVBHQ0MtXzZqbS1ydzRuVWhPeVRnejZfN0MxWmVKYUdpckNleEs1NC1faW5BODA5ZW16V01oempHVUJ5c2VDcmlsMEJyXy1pMkpkRWFvY1p4YlFsemxHLUVkenRKVEtMQUdUOG44bDZ4a3h1RWUwQnFYSVk0b1VxV1g1UHNI?oc=5",
-      "origen": "google"
-     }
-    ]
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 1.01,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": 2.15,
-     "fuente": "Nasdaq"
-    },
-    "pm_min": {
-     "precio": 1.0,
-     "fuente": "Nasdaq"
-    },
-    "ayer_max": {
-     "precio": 1.04,
-     "fuente": "vela diaria de Yahoo del 2026-11-27"
-    },
-    "ayer_min": {
-     "precio": 1.0,
-     "fuente": "vela diaria de Yahoo del 2026-11-27"
-    }
-   },
-   "premarket": {
-    "max": 2.15,
-    "min": 1.0,
-    "vol": 30930487,
-    "fuente": "nasdaq"
-   },
-   "spread_pct": 0.71,
-   "sec": {
-    "dil_motivo": [
-     "venta de acciones en 90 días",
-     "registro S-1/S-3/F-1/F-3 en 12 meses",
-     "emisor extranjero: información limitada (no presenta 8-K)"
-    ],
-    "veto_venta": false,
-    "veto_quiebra": false,
-    "extranjero": true,
-    "runway_q": 6.0,
-    "caja_periodo": "2025-12-31",
-    "filings_recientes": [
-     {
-      "form": "424B5",
-      "fecha": "2026-11-10",
-      "items": ""
-     }
-    ],
-    "estado": "ok",
-    "dil_puntaje": "3/7",
-    "dil_factores_si": [
-     "shelf S-3/F-3 vigente",
-     "venta de acciones en 6 meses",
-     "split inverso en 12 meses"
-    ]
-   },
-   "sec_hoy": [
-    {
-     "form": "6-K",
-     "hora": "2026-11-30T06:30:07-05:00",
-     "titulo": "6-K - Lichen International Ltd (0001876766) (Filer)"
-    }
-   ],
-   "veto": false,
-   "en_filtro_mesa": true,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 52,
-    "bolsa": "NasdaqCM",
-    "nombre": "Lichen International Limited"
-   },
-   "apto": false,
-   "no_apto_por": [
-    "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.162 M / TradingView None M)"
-   ],
-   "sin_dato_por": [],
-   "cautela": [
-    "dilución media",
-    "país de riesgo (China)",
-    "split en los últimos 30 días"
-   ],
-   "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.162 M / TradingView None M)",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "mensajes_1h": 17,
-    "muestra": 30,
-    "ritmo_normal_h": 19.69,
-    "horas_cubiertas": 1.5,
-    "cambio": 0.86,
-    "saturado": false,
-    "alcistas": 15,
-    "bajistas": 3,
-    "hora_utc": "2026-11-30T14:36:31+00:00"
-   },
-   "short_finra": {
-    "short": 783474,
-    "anterior": 101080,
-    "fecha": "2026-11-13",
-    "dias_cubrir": 1,
-    "fuente": "FINRA (interés en corto consolidado)"
-   }
-  },
-  {
-   "ticker": "CIRC",
-   "price": 0.1822,
-   "chg": 32.99,
-   "volM": 50.446,
-   "rvol": 44.56,
-   "floatM": 57.625,
-   "dayHigh": 0.1944,
-   "dayLow": 0.131,
-   "dayHigh_regular": 0.1944,
-   "dayLow_regular": 0.15,
-   "halt": false,
-   "news": true,
-   "headline": "Circle8 Group Completes Financial Restructuring Resolving $173 Million in Legacy Debt and Obligations",
-   "dil": "alta",
-   "unsure": [],
-   "rvol_hora": 1616.49,
-   "actividad": 0.0,
-   "rotaciones": 0.88,
-   "float_muy_bajo": false,
-   "float_confianza": "alta",
-   "float_motivos": [
-    "EE.UU., float ≤ acciones de portada SEC (117,608,649 al 2026-11-13, 10-Q)"
-   ],
-   "float_cruce": {
-    "yahoo_M": 57.625,
-    "tradingview_M": 62.451,
-    "sec_portada": {
-     "valor": 117608649,
-     "fecha": "2026-11-13",
-     "form": "10-Q"
-    },
-    "chequeo_sec": "alta",
-    "motivos_sec": [
-     "EE.UU., float ≤ acciones de portada SEC (117,608,649 al 2026-11-13, 10-Q)"
-    ],
-    "estado": "confirmado",
-    "rango_M": [
-     57.625,
-     62.451
-    ]
-   },
-   "nasdaq": {
-    "precio": 0.1807,
-    "bid": 0.1791,
-    "ask": 0.1836,
-    "hora": "Nov 30, 2026 9:36 AM ET"
-   },
-   "precio_cuadra": true,
-   "acciones_portada_sec": {
-    "valor": 117608649,
-    "fecha": "2026-11-13",
-    "form": "10-Q"
-   },
-   "split_inverso_12m": [],
-   "hod_dist_pct": -6.28,
-   "vwap": 0.1551,
-   "sobre_vwap_pct": 17.44,
-   "surge5m": 17.45,
-   "velas15": [
-    [
-     "09:21",
-     0.1455,
-     0.1461,
-     0.1454,
-     0.1461,
-     0
-    ],
-    [
-     "09:22",
-     0.1482,
-     0.1482,
-     0.1454,
-     0.1481,
-     0
-    ],
-    [
-     "09:23",
-     0.1489,
-     0.1513,
-     0.1489,
-     0.1512,
-     0
-    ],
-    [
-     "09:24",
-     0.1504,
-     0.1504,
-     0.148,
-     0.1492,
-     0
-    ],
-    [
-     "09:25",
-     0.1495,
-     0.1529,
-     0.1495,
-     0.1528,
-     0
-    ],
-    [
-     "09:26",
-     0.1519,
-     0.1519,
-     0.1504,
-     0.1512,
-     0
-    ],
-    [
-     "09:27",
-     0.1529,
-     0.1555,
-     0.1529,
-     0.1534,
-     0
-    ],
-    [
-     "09:28",
-     0.1533,
-     0.1533,
-     0.1533,
-     0.1533,
-     0
-    ],
-    [
-     "09:29",
-     0.155,
-     0.1555,
-     0.15,
-     0.15,
-     0
-    ],
-    [
-     "09:30",
-     0.151,
-     0.1551,
-     0.15,
-     0.1536,
-     45544332
-    ],
-    [
-     "09:31",
-     0.1544,
-     0.16,
-     0.1535,
-     0.159,
-     267184
-    ],
-    [
-     "09:32",
-     0.1587,
-     0.1716,
-     0.1587,
-     0.1716,
-     842925
-    ],
-    [
-     "09:33",
-     0.1709,
-     0.193,
-     0.1708,
-     0.1924,
-     1435183
-    ],
-    [
-     "09:34",
-     0.1911,
-     0.1944,
-     0.174,
-     0.1851,
-     1633333
-    ],
-    [
-     "09:35",
-     0.1804,
-     0.1804,
-     0.1804,
-     0.1804,
-     0
-    ]
-   ],
-   "ssr": false,
-   "ssr_motivo": null,
-   "short_pct_float": 0.82,
-   "short_fecha": "2026-11-12",
-   "pais": "United States",
-   "pais_riesgo": false,
-   "split_reciente": [],
-   "halts_hoy": [],
-   "noticias": [
-    {
-     "titulo": "Circle8 Group Completes Financial Restructuring Resolving $173 Million in Legacy Debt and Obligations",
-     "fecha": "2026-11-30T11:38:49Z",
-     "fuente": "InvestorsHub"
-    },
-    {
-     "titulo": "Circle8 Secures $314 Million DUO Groningen Contract for IT Services",
-     "fecha": "2026-10-07T14:04:53Z",
-     "fuente": "InvestorsHub"
-    }
-   ],
-   "noticias_eval": {
-    "estado": "confirmada",
-    "fuentes": [
-     "google",
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": [
-     {
-      "titulo": "Circle8 Group Completes Financial Restructuring Resolving $173 Million in Legacy Debt and Obligations",
-      "fuente": "InvestorsHub",
-      "fecha": "2026-11-30T11:38:49Z",
-      "url": null,
-      "origen": "yahoo"
-     },
-     {
-      "titulo": "Circle8 Announces Debt Extinguishment and Financing Amendments",
-      "fuente": "TipRanks",
-      "fecha": "2026-11-30T11:35:48+00:00",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVVZbDdvMklDa3FJSW9FSzZCdk9DVGZ0YkhJdlVqRXNjSlUwZk1IOGNWRHViWVhGNE11NHZhVW5UYXdUVHp0RmNSS2t2aDNUNnlQUFBFbzF6QWtpNm9MQkFQUG1IbER2eFBWeVVqa19uYTc1NHF2eVlvR0c3YVNVaXRfZUlRaTRuX1NEMy02eVRTR0Vpa2tFLXhmTmx3OGlzQWJFaDhtTk9yYTV0SUZJSmwxME4?oc=5",
-      "origen": "google"
-     },
-     {
-      "titulo": "Circle8 Completes Lyneer Asset Sale, Resolving About $173 Million in Debt",
-      "fuente": "TradingView",
-      "fecha": "2026-11-30T11:13:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSTdvaWw1TlNWQW44SXRvcWktOUs4UWZkWnVwUk9ZaVZwRlJtVmFqSkhFb19keGpKd2ZpLWJSZEE0WlJ0UWVVUUlpcUpaWEN6c0xyVGpCVVgtdndXSVM5bmVlTlRwMjdUTWZjOVBEOUtaUkd4WDZaYlBNcFp6UUM3b0ZVc3ZrRTNKOU1nMEVYQ01KZkQ3b1pNenFEVWdENGpSejlOajNCZjlMWHN2UFRUazdJdnpZMzdncm0zMzEzbGlRYjBBaUxRNVZxdFE0UQ?oc=5",
-      "origen": "google"
-     }
-    ]
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 0.1368,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": 0.1865,
-     "fuente": "Nasdaq"
-    },
-    "pm_min": {
-     "precio": 0.131,
-     "fuente": "Nasdaq"
-    },
-    "ayer_max": {
-     "precio": 0.143,
-     "fuente": "vela diaria de Yahoo del 2026-11-27"
-    },
-    "ayer_min": {
-     "precio": 0.135,
-     "fuente": "vela diaria de Yahoo del 2026-11-27"
-    }
-   },
-   "premarket": {
-    "max": 0.1865,
-    "min": 0.131,
-    "vol": 45429808,
-    "fuente": "nasdaq"
-   },
-   "spread_pct": 2.48,
-   "sec": {
-    "dil_motivo": [
-     "venta de acciones en 90 días",
-     "registro S-1/S-3/F-1/F-3 en 12 meses",
-     "autonomía de caja 3.3 trimestres (sustituto de going concern; dato al 2026-09-30)"
-    ],
-    "veto_venta": false,
-    "veto_quiebra": false,
-    "extranjero": false,
-    "runway_q": 3.3,
-    "caja_periodo": "2026-09-30",
-    "filings_recientes": [
-     {
-      "form": "8-K",
-      "fecha": "2026-11-30",
-      "items": "1.01,2.01,2.03,5.03,7.01,9.01"
-     }
-    ],
-    "estado": "ok",
-    "dil_puntaje": "5/7",
-    "dil_factores_si": [
-     "caja para menos de 4 trimestres",
-     "shelf S-3/F-3 vigente",
-     "venta de acciones en 6 meses",
-     "deuda convertible",
-     "aviso de la bolsa (8-K 3.01)"
-    ]
-   },
-   "sec_hoy": [
-    {
-     "form": "8-K",
-     "hora": "2026-11-30T06:03:53-05:00",
-     "titulo": "8-K - CIRCLE8 GROUP INC (0001605888) (Filer)"
-    }
-   ],
-   "veto": false,
-   "en_filtro_mesa": false,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 39,
-    "bolsa": "NasdaqGM",
-    "nombre": "Circle8 Group, Inc."
-   },
-   "apto": false,
-   "no_apto_por": [
-    "dilución alta según la SEC",
-    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)"
-   ],
-   "sin_dato_por": [],
-   "cautela": [],
-   "lectura": "NO APTA: dilución alta según la SEC (y 1 motivo(s) más).",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "mensajes_1h": 8,
-    "muestra": 30,
-    "ritmo_normal_h": 0.18,
-    "horas_cubiertas": 168.7,
-    "cambio": 44.99,
-    "saturado": false,
-    "alcistas": 12,
-    "bajistas": 2,
-    "hora_utc": "2026-11-30T14:36:31+00:00"
-   },
-   "short_finra": {
-    "short": 470008,
-    "anterior": 756896,
-    "fecha": "2026-11-13",
-    "dias_cubrir": 1.04,
-    "fuente": "FINRA (interés en corto consolidado)"
-   }
-  },
-  {
    "ticker": "MNDR",
-   "price": 1.215,
-   "chg": 31.84,
-   "volM": 14.079,
-   "rvol": 3.1,
+   "price": 1.305,
+   "chg": 41.6,
+   "volM": 14.822,
+   "rvol": 3.26,
    "floatM": 0.978,
    "dayHigh": 1.75,
    "dayLow": 1.01,
-   "dayHigh_regular": 1.22,
+   "dayHigh_regular": 1.335,
    "dayLow_regular": 1.15,
    "halt": false,
    "news": true,
@@ -1854,9 +824,9 @@
    "unsure": [
     "floatM"
    ],
-   "rvol_hora": 4.77,
+   "rvol_hora": 5.02,
    "actividad": 0.0,
-   "rotaciones": 14.39,
+   "rotaciones": 15.15,
    "float_muy_bajo": true,
    "float_confianza": "baja",
    "float_motivos": [
@@ -1885,12 +855,12 @@
     ]
    },
    "nasdaq": {
-    "precio": 1.2688,
-    "bid": 1.26,
-    "ask": 1.27,
-    "hora": "Nov 30, 2026 9:36 AM ET"
+    "precio": 1.3188,
+    "bid": 1.31,
+    "ask": 1.32,
+    "hora": "Nov 30, 2026 9:38 AM ET"
    },
-   "precio_cuadra": false,
+   "precio_cuadra": true,
    "acciones_portada_sec": {
     "valor": 885796,
     "fecha": "2025-06-30",
@@ -1902,27 +872,11 @@
      "ratio": 0.16666666666666666
     }
    ],
-   "hod_dist_pct": -30.57,
-   "vwap": 1.1841,
-   "sobre_vwap_pct": 2.61,
-   "surge5m": 5.83,
+   "hod_dist_pct": -25.43,
+   "vwap": 1.1873,
+   "sobre_vwap_pct": 9.91,
+   "surge5m": 10.2,
    "velas15": [
-    [
-     "09:22",
-     1.19,
-     1.19,
-     1.18,
-     1.19,
-     0
-    ],
-    [
-     "09:23",
-     1.1897,
-     1.19,
-     1.1801,
-     1.1801,
-     0
-    ],
     [
      "09:24",
      1.18,
@@ -2021,10 +975,26 @@
     ],
     [
      "09:36",
-     1.27,
-     1.27,
-     1.27,
-     1.27,
+     1.2498,
+     1.29,
+     1.24,
+     1.2801,
+     156795
+    ],
+    [
+     "09:37",
+     1.285,
+     1.33,
+     1.26,
+     1.3298,
+     269747
+    ],
+    [
+     "09:38",
+     1.3188,
+     1.3188,
+     1.3188,
+     1.3188,
      0
     ]
    ],
@@ -2080,7 +1050,7 @@
     "vol": 13584481,
     "fuente": "nasdaq"
    },
-   "spread_pct": 0.79,
+   "spread_pct": 0.76,
    "sec": {
     "dil_motivo": [
      "registro S-1/S-3/F-1/F-3 en 12 meses",
@@ -2111,7 +1081,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 63,
+    "edad_s": 16,
     "bolsa": "NasdaqCM",
     "nombre": "Mobile-health Network Solutions"
    },
@@ -2122,8 +1092,7 @@
    "sin_dato_por": [],
    "cautela": [
     "dilución media",
-    "país de riesgo (Singapore)",
-    "precio de Yahoo y Nasdaq difieren más de 3% (Yahoo 1.215, Nasdaq 1.2688)"
+    "país de riesgo (Singapore)"
    ],
    "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.978 M / TradingView 0.429 M)",
    "stocktwits": {
@@ -2147,24 +1116,24 @@
    }
   },
   {
-   "ticker": "APUS",
-   "price": 2.8085,
-   "chg": 19.0,
-   "volM": 0.396,
-   "rvol": 0.09,
+   "ticker": "VESI",
+   "price": 1.0693,
+   "chg": 40.56,
+   "volM": 35.736,
+   "rvol": 129.72,
    "floatM": null,
-   "dayHigh": 3.2999,
-   "dayLow": 2.54,
-   "dayHigh_regular": 3.2999,
-   "dayLow_regular": 2.69,
+   "dayHigh": 1.43,
+   "dayLow": 0.99,
+   "dayHigh_regular": 1.16,
+   "dayLow_regular": 1.03,
    "halt": false,
-   "news": true,
-   "headline": "Apimeds subsidiary MindWave partners with Digital Prizm to build trust infrastructure for humanoid robots",
+   "news": false,
+   "headline": null,
    "dil": "alta",
    "unsure": [
     "floatM"
    ],
-   "rvol_hora": 0.39,
+   "rvol_hora": 162.09,
    "actividad": 0.0,
    "rotaciones": null,
    "float_muy_bajo": false,
@@ -2174,179 +1143,465 @@
    ],
    "float_cruce": {
     "yahoo_M": null,
-    "tradingview_M": 0.69,
+    "tradingview_M": null,
     "sec_portada": {
-     "valor": 1847626,
-     "fecha": "2026-11-16",
+     "valor": 4153577,
+     "fecha": "2026-10-06",
      "form": "10-Q"
     },
     "chequeo_sec": "sin_dato",
     "motivos_sec": [
      "Yahoo no informa float"
     ],
-    "estado": "una_fuente",
-    "rango_M": [
-     0.69,
-     0.69
-    ]
+    "estado": "sin_dato",
+    "rango_M": null
    },
    "nasdaq": {
-    "precio": 2.885,
-    "bid": 2.73,
-    "ask": 2.9,
-    "hora": "Nov 30, 2026 9:35 AM ET"
+    "precio": 1.0699,
+    "bid": 1.06,
+    "ask": 1.07,
+    "hora": "Nov 30, 2026 9:38 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
-    "valor": 1847626,
-    "fecha": "2026-11-16",
+    "valor": 4153577,
+    "fecha": "2026-10-06",
     "form": "10-Q"
    },
-   "split_inverso_12m": [
-    {
-     "fecha": "2026-07-24",
-     "ratio": 0.1
-    }
-   ],
-   "hod_dist_pct": -14.89,
-   "vwap": 2.8924,
-   "sobre_vwap_pct": -2.9,
-   "surge5m": 4.78,
+   "split_inverso_12m": [],
+   "hod_dist_pct": -25.22,
+   "vwap": 1.1156,
+   "sobre_vwap_pct": -4.15,
+   "surge5m": -3.2,
    "velas15": [
     [
-     "09:02",
-     2.69,
-     2.69,
-     2.69,
-     2.69,
+     "09:24",
+     1.17,
+     1.18,
+     1.17,
+     1.1795,
      0
     ],
     [
-     "09:06",
-     2.68,
-     2.68,
-     2.68,
-     2.68,
+     "09:25",
+     1.17,
+     1.18,
+     1.17,
+     1.18,
      0
     ],
     [
-     "09:10",
-     2.69,
-     2.69,
-     2.69,
-     2.69,
+     "09:26",
+     1.17,
+     1.17,
+     1.16,
+     1.17,
      0
     ],
     [
-     "09:12",
-     2.64,
-     2.64,
-     2.64,
-     2.64,
+     "09:27",
+     1.17,
+     1.17,
+     1.15,
+     1.15,
      0
     ],
     [
-     "09:13",
-     2.64,
-     2.64,
-     2.64,
-     2.64,
+     "09:28",
+     1.16,
+     1.16,
+     1.15,
+     1.1597,
      0
     ],
     [
-     "09:16",
-     2.64,
-     2.64,
-     2.64,
-     2.64,
-     0
-    ],
-    [
-     "09:17",
-     2.64,
-     2.64,
-     2.64,
-     2.64,
-     0
-    ],
-    [
-     "09:18",
-     2.61,
-     2.61,
-     2.61,
-     2.61,
-     0
-    ],
-    [
-     "09:22",
-     2.62,
-     2.62,
-     2.62,
-     2.62,
+     "09:29",
+     1.16,
+     1.16,
+     1.14,
+     1.15,
      0
     ],
     [
      "09:30",
-     2.7,
-     2.72,
-     2.69,
-     2.72,
-     154453
+     1.15,
+     1.16,
+     1.08,
+     1.115,
+     33711243
     ],
     [
      "09:31",
-     2.7277,
-     2.749,
-     2.705,
-     2.749,
-     514
+     1.1199,
+     1.12,
+     1.01,
+     1.06,
+     554852
     ],
     [
      "09:32",
-     2.705,
-     2.75,
-     2.705,
-     2.725,
-     3017
+     1.065,
+     1.1001,
+     1.05,
+     1.0808,
+     323315
     ],
     [
      "09:33",
-     2.77,
-     2.98,
-     2.77,
-     2.9002,
-     50534
+     1.085,
+     1.1,
+     1.08,
+     1.095,
+     198633
     ],
     [
      "09:34",
-     2.945,
-     3.2999,
-     2.945,
-     3.1554,
-     121182
+     1.1,
+     1.105,
+     1.06,
+     1.065,
+     169344
     ],
     [
      "09:35",
-     2.85,
-     2.85,
-     2.85,
-     2.85,
+     1.065,
+     1.09,
+     1.01,
+     1.03,
+     274459
+    ],
+    [
+     "09:36",
+     1.0318,
+     1.11,
+     1.03,
+     1.11,
+     248128
+    ],
+    [
+     "09:37",
+     1.1048,
+     1.11,
+     1.02,
+     1.0701,
+     208097
+    ],
+    [
+     "09:38",
+     1.06,
+     1.06,
+     1.06,
+     1.06,
      0
     ]
    ],
-   "ssr": true,
-   "ssr_motivo": "arrastrado de ayer",
-   "short_pct_float": 0.95,
-   "short_fecha": "2026-11-12",
+   "ssr": false,
+   "ssr_motivo": null,
+   "short_pct_float": null,
+   "short_fecha": null,
    "pais": "United States",
    "pais_riesgo": false,
    "split_reciente": [],
    "halts_hoy": [],
+   "noticias": [],
+   "noticias_eval": {
+    "estado": "no_encontrada",
+    "fuentes": [
+     "google",
+     "nasdaq",
+     "yahoo"
+    ],
+    "validas": []
+   },
+   "niveles": {
+    "cierre_ayer": {
+     "precio": 0.7634,
+     "fuente": "Yahoo (cierre anterior oficial)"
+    },
+    "pm_max": {
+     "precio": 1.43,
+     "fuente": "Nasdaq"
+    },
+    "pm_min": {
+     "precio": 0.99,
+     "fuente": "Nasdaq"
+    },
+    "ayer_max": {
+     "precio": null,
+     "motivo": "Yahoo no trajo la vela diaria de ayer"
+    },
+    "ayer_min": {
+     "precio": null,
+     "motivo": "Yahoo no trajo la vela diaria de ayer"
+    }
+   },
+   "premarket": {
+    "max": 1.43,
+    "min": 0.99,
+    "vol": 33381887,
+    "fuente": "nasdaq"
+   },
+   "spread_pct": 0.94,
+   "sec": {
+    "dil_motivo": [
+     "venta de acciones en 90 días",
+     "autonomía de caja 0.0 trimestres (sustituto de going concern; dato al 2026-08-31)"
+    ],
+    "veto_venta": false,
+    "veto_quiebra": false,
+    "extranjero": false,
+    "runway_q": 0.0,
+    "caja_periodo": "2026-08-31",
+    "filings_recientes": [
+     {
+      "form": "8-K",
+      "fecha": "2026-11-25",
+      "items": "1.01,2.01,3.03,4.01,5.01,5.02,5.03,5.05,5.06,8.01,9.01"
+     }
+    ],
+    "estado": "ok",
+    "dil_puntaje": "4/7",
+    "dil_factores_si": [
+     "caja para menos de 4 trimestres",
+     "venta de acciones en 6 meses",
+     "deuda convertible",
+     "aviso de la bolsa (8-K 3.01)"
+    ]
+   },
+   "sec_hoy": [],
+   "veto": false,
+   "en_filtro_mesa": true,
+   "calc": [
+    "vwap",
+    "surge5m",
+    "actividad",
+    "rvol_hora",
+    "ssr"
+   ],
+   "meta": {
+    "src": "yahoo-gratis",
+    "edad_s": 12,
+    "bolsa": "NasdaqCM",
+    "nombre": "Vesicor Therapeutics Holdings, Inc."
+   },
+   "apto": false,
+   "no_apto_por": [
+    "dilución alta según la SEC"
+   ],
+   "sin_dato_por": [
+    "ninguna fuente informa el float (Yahoo, TradingView ni la SEC)"
+   ],
+   "cautela": [],
+   "lectura": "NO APTA: dilución alta según la SEC",
+   "stocktwits": {
+    "fuente": "StockTwits",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   "short_finra": {
+    "fuente": "FINRA",
+    "error": "FINRA no publica short de esta acción"
+   }
+  },
+  {
+   "ticker": "LICN",
+   "price": 1.3901,
+   "chg": 37.63,
+   "volM": 33.255,
+   "rvol": 184.43,
+   "floatM": 0.162,
+   "dayHigh": 2.15,
+   "dayLow": 1.0,
+   "dayHigh_regular": 1.55,
+   "dayLow_regular": 1.25,
+   "halt": false,
+   "news": true,
+   "headline": "Lichen International (LICN) Forms Hong Kong Capital Unit to Purs",
+   "dil": "media",
+   "unsure": [
+    "floatM"
+   ],
+   "rvol_hora": 0.61,
+   "actividad": 0.0,
+   "rotaciones": 205.09,
+   "float_muy_bajo": true,
+   "float_confianza": "baja",
+   "float_motivos": [
+    "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
+    "1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-11-20)"
+   ],
+   "float_cruce": {
+    "yahoo_M": 0.162,
+    "tradingview_M": null,
+    "sec_portada": null,
+    "chequeo_sec": "baja",
+    "motivos_sec": [
+     "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
+     "1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-11-20)"
+    ],
+    "estado": "una_fuente",
+    "rango_M": [
+     0.162,
+     0.162
+    ]
+   },
+   "nasdaq": {
+    "precio": 1.37,
+    "bid": 1.38,
+    "ask": 1.39,
+    "hora": "Nov 30, 2026 9:38 AM ET"
+   },
+   "precio_cuadra": true,
+   "acciones_portada_sec": null,
+   "split_inverso_12m": [
+    {
+     "fecha": "2026-11-20",
+     "ratio": 0.01
+    }
+   ],
+   "hod_dist_pct": -35.34,
+   "vwap": 1.376,
+   "sobre_vwap_pct": 1.02,
+   "surge5m": 1.11,
+   "velas15": [
+    [
+     "09:24",
+     1.439,
+     1.44,
+     1.42,
+     1.429,
+     0
+    ],
+    [
+     "09:25",
+     1.429,
+     1.43,
+     1.41,
+     1.421,
+     0
+    ],
+    [
+     "09:26",
+     1.42,
+     1.42,
+     1.36,
+     1.381,
+     0
+    ],
+    [
+     "09:27",
+     1.39,
+     1.39,
+     1.3603,
+     1.37,
+     0
+    ],
+    [
+     "09:28",
+     1.39,
+     1.4099,
+     1.36,
+     1.4,
+     0
+    ],
+    [
+     "09:29",
+     1.4,
+     1.41,
+     1.35,
+     1.36,
+     0
+    ],
+    [
+     "09:30",
+     1.365,
+     1.39,
+     1.35,
+     1.3799,
+     31075749
+    ],
+    [
+     "09:31",
+     1.3797,
+     1.51,
+     1.3715,
+     1.4912,
+     372783
+    ],
+    [
+     "09:32",
+     1.495,
+     1.55,
+     1.45,
+     1.4715,
+     622913
+    ],
+    [
+     "09:33",
+     1.465,
+     1.47,
+     1.25,
+     1.355,
+     679005
+    ],
+    [
+     "09:34",
+     1.3599,
+     1.37,
+     1.305,
+     1.345,
+     241354
+    ],
+    [
+     "09:35",
+     1.3498,
+     1.38,
+     1.3498,
+     1.37,
+     64740
+    ],
+    [
+     "09:36",
+     1.3787,
+     1.41,
+     1.37,
+     1.41,
+     78705
+    ],
+    [
+     "09:37",
+     1.405,
+     1.44,
+     1.37,
+     1.401,
+     93538
+    ],
+    [
+     "09:38",
+     1.37,
+     1.37,
+     1.37,
+     1.37,
+     0
+    ]
+   ],
+   "ssr": false,
+   "ssr_motivo": null,
+   "short_pct_float": 2.32,
+   "short_fecha": "2026-11-12",
+   "pais": "China",
+   "pais_riesgo": true,
+   "split_reciente": [
+    {
+     "fecha": "2026-11-20",
+     "ratio": 0.01
+    }
+   ],
+   "halts_hoy": [],
    "noticias": [
     {
-     "titulo": "Why Is Apimeds Pharmaceuticals Stock Gaining Monday?",
-     "fecha": "2026-10-05T14:08:19Z",
-     "fuente": "Benzinga"
+     "titulo": "BC-Most Active Stocks",
+     "fecha": "2026-11-18T15:30:23Z",
+     "fuente": "Associated Press"
     }
    ],
    "noticias_eval": {
@@ -2358,84 +1613,433 @@
     ],
     "validas": [
      {
-      "titulo": "Apimeds subsidiary MindWave partners with Digital Prizm to build trust infrastructure for humanoid robots",
-      "fuente": "TradingView",
-      "fecha": "2026-11-30T07:15:27+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOaWYxQW4zdHZ1S3BBMGVDOG00VzB0NEJUUk43cERSLTJVdF94Wnl5Vkc0UnF2QWZnLXZWb1RJV0hTNzBzUXlIQWpNYTJRVVlvbFpucnVVVjZlN0lUS1FYRExoWDRFTHVZcUdCSEFSNG05SzFsVGllMHVhR2hSa0ZLUHN2U2ZQc1VMb1A3OWk0V0pGUEJVT1JRUXpsbThFM0pOT1FQSnJyejZoTEVvYmloR3g1VFdNSlhOSTZxYlZpX2JtdnVocmg1NWNfcFNRdVJuOFF2LXJuUzFlUGRsWWNrYWpnaXZKbWZlYmRFeTVMM2VKU2Y5d0txNTJYTkZqc3Q1Q1NJUTZDREZHNGF5dzVzZWtwQVZ6Zw?oc=5",
+      "titulo": "Lichen International (LICN) Forms Hong Kong Capital Unit to Purs",
+      "fuente": "GuruFocus",
+      "fecha": "2026-11-30T11:40:54+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbDJNdWJEVVNLZ2sxa2dwRjJnNThuYXJ0d2VIdkVyemg4MGxmYTdJOWFsbnVfaVRUUW90YXVTMGJoZHVwQlZqQnJ6cVVNSUQ4T19qRWM3STRGQ3VSeFhxeXRCQ2Z1TmdzWjg3VkFGQ0xYUzZUVEdkZVk1VUFKdE1JNHVZelc1dU50Z3FBTmdaMmcyTFBLcnA5QUV0OGlFSDZCbUU1Yms3d2JDRk9RWVIzZDZNai11LTQ?oc=5",
       "origen": "google"
      },
      {
-      "titulo": "MindWave Signs Digital Prizm Contract for VishwasChain Platform (APUS)",
-      "fuente": "GuruFocus",
-      "fecha": "2026-11-29T23:46:42+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTkJHWXlNM1dvdGJnYmtfYXR4Yms1b1VLdGYwamZzbDJTc3VtX1B0MkpCUHJ0ZldQbWZfQmE5STkzVkhsZHExMEt3TmhzVlp0UFNmbnUwTC1mMnczWVA3U3F1NUdMSWF1RWltcWdPcXFkUElFNGRUZ19rSDNab0hZMHNoZHM1OFd2RGxIcjN5U1d6cGF3dkRSdFhuV2VjMnlLQTlwS3lTTE1uNmM?oc=5",
+      "titulo": "LICN: Lichen incorporates Hong Kong unit, plans SFC licence filings",
+      "fuente": "Quantisnow",
+      "fecha": "2026-11-30T11:36:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjVnVE9lakVPcHRPTmt0WFJjaGRYYUUxeldxQjlCSkt1NlhnNU9sZ0RuXzJhOG1BWHFma2txMFFFUTkyeVltMU1pcmR2cDR0UUQ3blhuM2hFWEc1dXhvOUREQmpmTUFsRUdRYWh2eHI4UGg2Yk9NUkl5OTFIUnNJUFZidUNOQk5mX2xwWGp5Zmc1bEZuaGpmSg?oc=5",
+      "origen": "google"
+     },
+     {
+      "titulo": "Lichen International Limited Enters into Hong Kong Financial Market - Applications for SFC Type 1 and Type 6 Licences to Be Filed Shortly",
+      "fuente": "The Manila Times",
+      "fecha": "2026-11-30T11:20:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNbk12NDY1VEQtelV6bmF4Zm5OeEJiMmhkMXkxSEtQM2xndGRRUENYWW5kOHUwQzk0eTBpTXJkNmV3WTJnT0k2amtfZDI5ZW1ESk1BWXRWR1V3TmU4QnlJalVRdDhhdS1pM3pXamhTSWJCY0FHdTRKUE9XTG1hd0VManVMSmZ1ZDB1UnVqWFFtZURBcnlMcHpEN2YzN0w2OXJHUXlOdjNGTXMwVXhPd0djdmxSTWNiN3J6SHptUEdDQy1fNmptLXJ3NG5VaE95VGd6Nl83QzFaZUphR2lyQ2V4SzU0LV9pbkE4MDllbXpXTWh6akdVQnlzZUNyaWwwQnJfLWkySmRFYW9jWnhiUWx6bEctRWR6dEpUS0xBR1Q4bjhsNnhreHVFZTBCcVhJWTRvVXFXWDVQc0jSAbgCQVVfeXFMTW5NdjQ2NVRELXpVem5heGZuTnhCYjJoZDF5MUhLUDNsZ3RkUVBDWFluZDh1MEM5NHkwaU1yZDZld1kyZ09JNmprX2QyOWVtREpNQVl0VkdVd05lOEJ5SWpVUXQ4YXUtaTN6V2poU0liQmNBR3U0SlBPV0xtYXdFTGp1TEpmdWQwdVJ1alhRbWVEQXJ5THB6RDdmMzdMNjlyR1F5TnYzRk1zMFV4T3dHY3ZsUk1jYjdyekh6bVBHQ0MtXzZqbS1ydzRuVWhPeVRnejZfN0MxWmVKYUdpckNleEs1NC1faW5BODA5ZW16V01oempHVUJ5c2VDcmlsMEJyXy1pMkpkRWFvY1p4YlFsemxHLUVkenRKVEtMQUdUOG44bDZ4a3h1RWUwQnFYSVk0b1VxV1g1UHNI?oc=5",
       "origen": "google"
      }
     ]
    },
    "niveles": {
     "cierre_ayer": {
-     "precio": 2.36,
+     "precio": 1.01,
      "fuente": "Yahoo (cierre anterior oficial)"
     },
     "pm_max": {
-     "precio": 2.8745,
+     "precio": 2.15,
      "fuente": "Nasdaq"
     },
     "pm_min": {
-     "precio": 2.54,
+     "precio": 1.0,
      "fuente": "Nasdaq"
     },
     "ayer_max": {
-     "precio": 2.64,
+     "precio": 1.04,
      "fuente": "vela diaria de Yahoo del 2026-11-27"
     },
     "ayer_min": {
-     "precio": 2.195,
+     "precio": 1.0,
      "fuente": "vela diaria de Yahoo del 2026-11-27"
     }
    },
    "premarket": {
-    "max": 2.8745,
-    "min": 2.54,
-    "vol": 141969,
+    "max": 2.15,
+    "min": 1.0,
+    "vol": 30930487,
     "fuente": "nasdaq"
    },
-   "spread_pct": 6.04,
+   "spread_pct": 0.72,
    "sec": {
     "dil_motivo": [
-     "venta de acciones (424B / 8-K 3.02) en 10 días → VETO",
-     "autonomía de caja 0.0 trimestres (sustituto de going concern; dato al 2026-09-30)"
+     "venta de acciones en 90 días",
+     "registro S-1/S-3/F-1/F-3 en 12 meses",
+     "emisor extranjero: información limitada (no presenta 8-K)"
     ],
-    "veto_venta": true,
+    "veto_venta": false,
+    "veto_quiebra": false,
+    "extranjero": true,
+    "runway_q": 6.0,
+    "caja_periodo": "2025-12-31",
+    "filings_recientes": [
+     {
+      "form": "424B5",
+      "fecha": "2026-11-10",
+      "items": ""
+     }
+    ],
+    "estado": "ok",
+    "dil_puntaje": "3/7",
+    "dil_factores_si": [
+     "shelf S-3/F-3 vigente",
+     "venta de acciones en 6 meses",
+     "split inverso en 12 meses"
+    ]
+   },
+   "sec_hoy": [
+    {
+     "form": "6-K",
+     "hora": "2026-11-30T06:30:07-05:00",
+     "titulo": "6-K - Lichen International Ltd (0001876766) (Filer)"
+    }
+   ],
+   "veto": false,
+   "en_filtro_mesa": true,
+   "calc": [
+    "vwap",
+    "surge5m",
+    "actividad",
+    "rvol_hora",
+    "ssr"
+   ],
+   "meta": {
+    "src": "yahoo-gratis",
+    "edad_s": 16,
+    "bolsa": "NasdaqCM",
+    "nombre": "Lichen International Limited"
+   },
+   "apto": false,
+   "no_apto_por": [
+    "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.162 M / TradingView None M)"
+   ],
+   "sin_dato_por": [],
+   "cautela": [
+    "dilución media",
+    "país de riesgo (China)",
+    "split en los últimos 30 días"
+   ],
+   "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.162 M / TradingView None M)",
+   "stocktwits": {
+    "fuente": "StockTwits",
+    "mensajes_1h": 17,
+    "muestra": 30,
+    "ritmo_normal_h": 19.69,
+    "horas_cubiertas": 1.5,
+    "cambio": 0.86,
+    "saturado": false,
+    "alcistas": 15,
+    "bajistas": 3,
+    "hora_utc": "2026-11-30T14:36:31+00:00"
+   },
+   "short_finra": {
+    "short": 783474,
+    "anterior": 101080,
+    "fecha": "2026-11-13",
+    "dias_cubrir": 1,
+    "fuente": "FINRA (interés en corto consolidado)"
+   }
+  },
+  {
+   "ticker": "CIRC",
+   "price": 0.1784,
+   "chg": 30.61,
+   "volM": 52.887,
+   "rvol": 46.72,
+   "floatM": 57.625,
+   "dayHigh": 0.1944,
+   "dayLow": 0.131,
+   "dayHigh_regular": 0.1944,
+   "dayLow_regular": 0.15,
+   "halt": false,
+   "news": true,
+   "headline": "Circle8 Group Completes Financial Restructuring Resolving $173 Million in Legacy Debt and Obligations",
+   "dil": "alta",
+   "unsure": [],
+   "rvol_hora": 1694.71,
+   "actividad": 0.0,
+   "rotaciones": 0.92,
+   "float_muy_bajo": false,
+   "float_confianza": "alta",
+   "float_motivos": [
+    "EE.UU., float ≤ acciones de portada SEC (117,608,649 al 2026-11-13, 10-Q)"
+   ],
+   "float_cruce": {
+    "yahoo_M": 57.625,
+    "tradingview_M": 62.451,
+    "sec_portada": {
+     "valor": 117608649,
+     "fecha": "2026-11-13",
+     "form": "10-Q"
+    },
+    "chequeo_sec": "alta",
+    "motivos_sec": [
+     "EE.UU., float ≤ acciones de portada SEC (117,608,649 al 2026-11-13, 10-Q)"
+    ],
+    "estado": "confirmado",
+    "rango_M": [
+     57.625,
+     62.451
+    ]
+   },
+   "nasdaq": {
+    "precio": 0.1752,
+    "bid": 0.17,
+    "ask": 0.1777,
+    "hora": "Nov 30, 2026 9:38 AM ET"
+   },
+   "precio_cuadra": true,
+   "acciones_portada_sec": {
+    "valor": 117608649,
+    "fecha": "2026-11-13",
+    "form": "10-Q"
+   },
+   "split_inverso_12m": [],
+   "hod_dist_pct": -8.23,
+   "vwap": 0.1565,
+   "sobre_vwap_pct": 13.99,
+   "surge5m": -8.94,
+   "velas15": [
+    [
+     "09:24",
+     0.1504,
+     0.1504,
+     0.148,
+     0.1492,
+     0
+    ],
+    [
+     "09:25",
+     0.1495,
+     0.1529,
+     0.1495,
+     0.1528,
+     0
+    ],
+    [
+     "09:26",
+     0.1519,
+     0.1519,
+     0.1504,
+     0.1512,
+     0
+    ],
+    [
+     "09:27",
+     0.1529,
+     0.1555,
+     0.1529,
+     0.1534,
+     0
+    ],
+    [
+     "09:28",
+     0.1533,
+     0.1533,
+     0.1533,
+     0.1533,
+     0
+    ],
+    [
+     "09:29",
+     0.155,
+     0.1555,
+     0.15,
+     0.15,
+     0
+    ],
+    [
+     "09:30",
+     0.151,
+     0.1551,
+     0.15,
+     0.1536,
+     45544332
+    ],
+    [
+     "09:31",
+     0.1544,
+     0.16,
+     0.1535,
+     0.159,
+     267184
+    ],
+    [
+     "09:32",
+     0.1587,
+     0.1716,
+     0.1587,
+     0.1716,
+     842925
+    ],
+    [
+     "09:33",
+     0.1709,
+     0.193,
+     0.1708,
+     0.1924,
+     1435183
+    ],
+    [
+     "09:34",
+     0.1911,
+     0.1944,
+     0.174,
+     0.1851,
+     1633333
+    ],
+    [
+     "09:35",
+     0.185,
+     0.19,
+     0.178,
+     0.1804,
+     1220934
+    ],
+    [
+     "09:36",
+     0.1807,
+     0.1866,
+     0.1804,
+     0.1845,
+     524682
+    ],
+    [
+     "09:37",
+     0.1846,
+     0.1865,
+     0.1669,
+     0.174,
+     1087979
+    ],
+    [
+     "09:38",
+     0.1752,
+     0.1752,
+     0.1752,
+     0.1752,
+     0
+    ]
+   ],
+   "ssr": false,
+   "ssr_motivo": null,
+   "short_pct_float": 0.82,
+   "short_fecha": "2026-11-12",
+   "pais": "United States",
+   "pais_riesgo": false,
+   "split_reciente": [],
+   "halts_hoy": [],
+   "noticias": [
+    {
+     "titulo": "Circle8 Group Completes Financial Restructuring Resolving $173 Million in Legacy Debt and Obligations",
+     "fecha": "2026-11-30T11:38:49Z",
+     "fuente": "InvestorsHub"
+    },
+    {
+     "titulo": "Circle8 Secures $314 Million DUO Groningen Contract for IT Services",
+     "fecha": "2026-10-07T14:04:53Z",
+     "fuente": "InvestorsHub"
+    }
+   ],
+   "noticias_eval": {
+    "estado": "confirmada",
+    "fuentes": [
+     "google",
+     "nasdaq",
+     "yahoo"
+    ],
+    "validas": [
+     {
+      "titulo": "Circle8 Group Completes Financial Restructuring Resolving $173 Million in Legacy Debt and Obligations",
+      "fuente": "InvestorsHub",
+      "fecha": "2026-11-30T11:38:49Z",
+      "url": null,
+      "origen": "yahoo"
+     },
+     {
+      "titulo": "Circle8 Announces Debt Extinguishment and Financing Amendments",
+      "fuente": "TipRanks",
+      "fecha": "2026-11-30T11:35:48+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVVZbDdvMklDa3FJSW9FSzZCdk9DVGZ0YkhJdlVqRXNjSlUwZk1IOGNWRHViWVhGNE11NHZhVW5UYXdUVHp0RmNSS2t2aDNUNnlQUFBFbzF6QWtpNm9MQkFQUG1IbER2eFBWeVVqa19uYTc1NHF2eVlvR0c3YVNVaXRfZUlRaTRuX1NEMy02eVRTR0Vpa2tFLXhmTmx3OGlzQWJFaDhtTk9yYTV0SUZJSmwxME4?oc=5",
+      "origen": "google"
+     },
+     {
+      "titulo": "Circle8 Completes Lyneer Asset Sale, Resolving About $173 Million in Debt",
+      "fuente": "TradingView",
+      "fecha": "2026-11-30T11:13:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSTdvaWw1TlNWQW44SXRvcWktOUs4UWZkWnVwUk9ZaVZwRlJtVmFqSkhFb19keGpKd2ZpLWJSZEE0WlJ0UWVVUUlpcUpaWEN6c0xyVGpCVVgtdndXSVM5bmVlTlRwMjdUTWZjOVBEOUtaUkd4WDZaYlBNcFp6UUM3b0ZVc3ZrRTNKOU1nMEVYQ01KZkQ3b1pNenFEVWdENGpSejlOajNCZjlMWHN2UFRUazdJdnpZMzdncm0zMzEzbGlRYjBBaUxRNVZxdFE0UQ?oc=5",
+      "origen": "google"
+     }
+    ]
+   },
+   "niveles": {
+    "cierre_ayer": {
+     "precio": 0.1368,
+     "fuente": "Yahoo (cierre anterior oficial)"
+    },
+    "pm_max": {
+     "precio": 0.1865,
+     "fuente": "Nasdaq"
+    },
+    "pm_min": {
+     "precio": 0.131,
+     "fuente": "Nasdaq"
+    },
+    "ayer_max": {
+     "precio": 0.143,
+     "fuente": "vela diaria de Yahoo del 2026-11-27"
+    },
+    "ayer_min": {
+     "precio": 0.135,
+     "fuente": "vela diaria de Yahoo del 2026-11-27"
+    }
+   },
+   "premarket": {
+    "max": 0.1865,
+    "min": 0.131,
+    "vol": 45429808,
+    "fuente": "nasdaq"
+   },
+   "spread_pct": 4.43,
+   "sec": {
+    "dil_motivo": [
+     "venta de acciones en 90 días",
+     "registro S-1/S-3/F-1/F-3 en 12 meses",
+     "autonomía de caja 3.3 trimestres (sustituto de going concern; dato al 2026-09-30)"
+    ],
+    "veto_venta": false,
     "veto_quiebra": false,
     "extranjero": false,
-    "runway_q": 0.0,
+    "runway_q": 3.3,
     "caja_periodo": "2026-09-30",
     "filings_recientes": [
      {
       "form": "8-K",
-      "fecha": "2026-11-24",
-      "items": "8.01,9.01"
-     },
-     {
-      "form": "8-K",
-      "fecha": "2026-11-20",
-      "items": "1.01,3.02,9.01"
+      "fecha": "2026-11-30",
+      "items": "1.01,2.01,2.03,5.03,7.01,9.01"
      }
     ],
     "estado": "ok",
     "dil_puntaje": "5/7",
     "dil_factores_si": [
      "caja para menos de 4 trimestres",
+     "shelf S-3/F-3 vigente",
      "venta de acciones en 6 meses",
      "deuda convertible",
-     "aviso de la bolsa (8-K 3.01)",
-     "split inverso en 12 meses"
+     "aviso de la bolsa (8-K 3.01)"
     ]
    },
-   "sec_hoy": [],
-   "veto": true,
+   "sec_hoy": [
+    {
+     "form": "8-K",
+     "hora": "2026-11-30T06:03:53-05:00",
+     "titulo": "8-K - CIRCLE8 GROUP INC (0001605888) (Filer)"
+    }
+   ],
+   "veto": false,
    "en_filtro_mesa": false,
    "calc": [
     "vwap",
@@ -2446,44 +2050,40 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 31,
-    "bolsa": "NYSE American",
-    "nombre": "Apimeds Pharmaceuticals US, Inc."
+    "edad_s": 18,
+    "bolsa": "NasdaqGM",
+    "nombre": "Circle8 Group, Inc."
    },
    "apto": false,
    "no_apto_por": [
-    "float bajo el mínimo de 1 M de la Mesa (Yahoo None M / TradingView 0.69 M)",
-    "veto SEC: venta de acciones (424B / 8-K 3.02) en 10 días → VETO",
     "dilución alta según la SEC",
     "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "spread 6.04% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "spread 4.43% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
    ],
    "sin_dato_por": [],
-   "cautela": [
-    "SSR activo (no se puede vender en corto a la baja)"
-   ],
-   "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo None M / TradingView 0.69 M) (y 4 motivo(s) más).",
+   "cautela": [],
+   "lectura": "NO APTA: dilución alta según la SEC (y 2 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
-    "mensajes_1h": 4,
+    "mensajes_1h": 8,
     "muestra": 30,
-    "ritmo_normal_h": 0.4,
-    "horas_cubiertas": 74.6,
-    "cambio": 9.94,
+    "ritmo_normal_h": 0.18,
+    "horas_cubiertas": 168.7,
+    "cambio": 44.99,
     "saturado": false,
-    "alcistas": 9,
-    "bajistas": 1,
+    "alcistas": 12,
+    "bajistas": 2,
     "hora_utc": "2026-11-30T14:36:31+00:00"
    },
    "short_finra": {
-    "short": 17472,
-    "anterior": 31812,
+    "short": 470008,
+    "anterior": 756896,
     "fecha": "2026-11-13",
-    "dias_cubrir": 1,
+    "dias_cubrir": 1.04,
     "fuente": "FINRA (interés en corto consolidado)"
    }
   }
  ],
  "errores": [],
- "duracion_s": 78.6
+ "duracion_s": 32.3
 }

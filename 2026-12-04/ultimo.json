@@ -1,18 +1,24 @@
 {
- "hora_ny": "2026-12-04T13:49:00-05:00",
+ "hora_ny": "2026-12-04T13:59:00-05:00",
  "criterio": "top gainers del día sin OTC, precio ≤ 50 USD (hipótesis), volumen ≥ 30 mil y (float < 18 M o volumen ≥ 14 M); deducido del scanner GreenOrDieTrying el 05-11; float desconocido se incluye y queda en unsure",
  "universo_yahoo": 41,
- "con_float_bajo": 27,
+ "con_float_bajo": 28,
  "sin_float_conocido": [
   "EVRL",
   "DPU"
  ],
  "descartadas_rancias": [
   "PBK",
-  "PASW",
-  "TGL"
+  "PASW"
  ],
- "dato_rancio": [],
+ "dato_rancio": [
+  {
+   "ticker": "FDVS",
+   "chg": 23.96,
+   "chg_nasdaq": 15.1,
+   "motivo": "el cambio no calza: Yahoo +24.0%, Nasdaq +15.1%"
+  }
+ ],
  "universo_completo": [
   {
    "ticker": "PBK",
@@ -27,9 +33,9 @@
   },
   {
    "ticker": "GOVX",
-   "chg": 179.3,
-   "price": 15.11,
-   "volM": 15.345,
+   "chg": 141.77,
+   "price": 13.08,
+   "volM": 16.007,
    "float_yahoo_M": 0.521,
    "float_tv_M": null,
    "bolsa": "NasdaqCM",
@@ -38,9 +44,9 @@
   },
   {
    "ticker": "EVRL",
-   "chg": 143.64,
-   "price": 1.1188,
-   "volM": 167.751,
+   "chg": 133.25,
+   "price": 1.0711,
+   "volM": 168.492,
    "float_yahoo_M": null,
    "float_tv_M": null,
    "bolsa": "NasdaqGM",
@@ -49,9 +55,9 @@
   },
   {
    "ticker": "SPWR",
-   "chg": 68.53,
-   "price": 3.91,
-   "volM": 5.668,
+   "chg": 67.46,
+   "price": 3.885,
+   "volM": 5.926,
    "float_yahoo_M": 2.659,
    "float_tv_M": null,
    "bolsa": "NasdaqGM",
@@ -60,9 +66,9 @@
   },
   {
    "ticker": "POLA",
-   "chg": 60.81,
-   "price": 0.316,
-   "volM": 287.228,
+   "chg": 57.79,
+   "price": 0.31,
+   "volM": 288.01,
    "float_yahoo_M": 7.434,
    "float_tv_M": 5.756,
    "bolsa": "NasdaqCM",
@@ -71,9 +77,9 @@
   },
   {
    "ticker": "JAGX",
-   "chg": 49.52,
-   "price": 7.85,
-   "volM": 8.878,
+   "chg": 58.27,
+   "price": 8.309,
+   "volM": 9.015,
    "float_yahoo_M": 0.532,
    "float_tv_M": null,
    "bolsa": "NasdaqCM",
@@ -82,9 +88,9 @@
   },
   {
    "ticker": "EHGO",
-   "chg": 54.17,
-   "price": 2.99,
-   "volM": 35.071,
+   "chg": 44.65,
+   "price": 2.8189,
+   "volM": 35.202,
    "float_yahoo_M": 0.339,
    "float_tv_M": null,
    "bolsa": "NasdaqCM",
@@ -92,32 +98,10 @@
    "en_lista": true
   },
   {
-   "ticker": "GSIW",
-   "chg": 46.68,
-   "price": 15.46,
-   "volM": 0.14,
-   "float_yahoo_M": 1.462,
-   "float_tv_M": 1.462,
-   "bolsa": "NasdaqCM",
-   "pais": "Hong Kong",
-   "en_lista": true
-  },
-  {
-   "ticker": "SXTC",
-   "chg": 41.29,
-   "price": 4.38,
-   "volM": 21.655,
-   "float_yahoo_M": 0.268,
-   "float_tv_M": null,
-   "bolsa": "NasdaqCM",
-   "pais": "China",
-   "en_lista": true
-  },
-  {
    "ticker": "ELPW",
-   "chg": 36.42,
+   "chg": 36.66,
    "price": 1.06,
-   "volM": 40.698,
+   "volM": 40.824,
    "float_yahoo_M": 0.147,
    "float_tv_M": 0.854,
    "bolsa": "NasdaqCM",
@@ -125,10 +109,32 @@
    "en_lista": true
   },
   {
+   "ticker": "SXTC",
+   "chg": 39.37,
+   "price": 4.3204,
+   "volM": 21.74,
+   "float_yahoo_M": 0.268,
+   "float_tv_M": null,
+   "bolsa": "NasdaqCM",
+   "pais": "China",
+   "en_lista": true
+  },
+  {
+   "ticker": "GSIW",
+   "chg": 53.61,
+   "price": 16.19,
+   "volM": 0.168,
+   "float_yahoo_M": 1.462,
+   "float_tv_M": 1.462,
+   "bolsa": "NasdaqCM",
+   "pais": "Hong Kong",
+   "en_lista": true
+  },
+  {
    "ticker": "OXBR",
-   "chg": 27.91,
-   "price": 1.06,
-   "volM": 0.269,
+   "chg": 31.29,
+   "price": 1.085,
+   "volM": 0.313,
    "float_yahoo_M": 7.123,
    "float_tv_M": 7.118,
    "bolsa": "NasdaqCM",
@@ -137,9 +143,9 @@
   },
   {
    "ticker": "DPU",
-   "chg": 33.66,
-   "price": 1.0899,
-   "volM": 25.094,
+   "chg": 33.27,
+   "price": 1.09,
+   "volM": 25.136,
    "float_yahoo_M": null,
    "float_tv_M": 2.673,
    "bolsa": "NasdaqCM",
@@ -148,9 +154,9 @@
   },
   {
    "ticker": "CIGL",
-   "chg": 29.31,
-   "price": 0.4655,
-   "volM": 1.607,
+   "chg": 25.86,
+   "price": 0.4531,
+   "volM": 1.615,
    "float_yahoo_M": 34.91,
    "float_tv_M": 38.416,
    "bolsa": "NasdaqCM",
@@ -159,9 +165,9 @@
   },
   {
    "ticker": "HIHO",
-   "chg": 28.73,
-   "price": 0.8755,
-   "volM": 11.124,
+   "chg": 29.23,
+   "price": 0.8789,
+   "volM": 11.164,
    "float_yahoo_M": 2.967,
    "float_tv_M": 3.235,
    "bolsa": "NasdaqCM",
@@ -169,21 +175,10 @@
    "en_lista": true
   },
   {
-   "ticker": "IZM",
-   "chg": 25.79,
-   "price": 0.5827,
-   "volM": 7.994,
-   "float_yahoo_M": 1.554,
-   "float_tv_M": 1.554,
-   "bolsa": "NasdaqCM",
-   "pais": "China",
-   "en_lista": true
-  },
-  {
    "ticker": "BZFD",
-   "chg": 28.81,
-   "price": 0.5977,
-   "volM": 1.765,
+   "chg": 25.62,
+   "price": 0.586,
+   "volM": 1.774,
    "float_yahoo_M": 31.191,
    "float_tv_M": 24.297,
    "bolsa": "NasdaqCM",
@@ -191,10 +186,21 @@
    "en_lista": false
   },
   {
+   "ticker": "IZM",
+   "chg": 25.37,
+   "price": 0.5807,
+   "volM": 8.004,
+   "float_yahoo_M": 1.554,
+   "float_tv_M": 1.554,
+   "bolsa": "NasdaqCM",
+   "pais": "China",
+   "en_lista": true
+  },
+  {
    "ticker": "VRCA",
-   "chg": 25.0,
-   "price": 4.5,
-   "volM": 0.135,
+   "chg": 24.58,
+   "price": 4.485,
+   "volM": 0.14,
    "float_yahoo_M": 11.519,
    "float_tv_M": 8.762,
    "bolsa": "NasdaqCM",
@@ -202,21 +208,10 @@
    "en_lista": true
   },
   {
-   "ticker": "PSNY",
-   "chg": 24.55,
-   "price": 2.74,
-   "volM": 1.992,
-   "float_yahoo_M": 65.314,
-   "float_tv_M": 163.187,
-   "bolsa": "NasdaqGM",
-   "pais": "Sweden",
-   "en_lista": false
-  },
-  {
    "ticker": "FSP",
-   "chg": 24.86,
-   "price": 0.4731,
-   "volM": 1.366,
+   "chg": 24.39,
+   "price": 0.4713,
+   "volM": 1.385,
    "float_yahoo_M": 68.593,
    "float_tv_M": 84.636,
    "bolsa": "NYSE American",
@@ -225,9 +220,9 @@
   },
   {
    "ticker": "BYND",
-   "chg": 24.54,
-   "price": 8.095,
-   "volM": 4.9,
+   "chg": 23.85,
+   "price": 8.05,
+   "volM": 4.962,
    "float_yahoo_M": 18.101,
    "float_tv_M": 16.918,
    "bolsa": "NasdaqGS",
@@ -235,10 +230,21 @@
    "en_lista": true
   },
   {
+   "ticker": "FDVS",
+   "chg": 23.96,
+   "price": 2.38,
+   "volM": 0.213,
+   "float_yahoo_M": null,
+   "float_tv_M": 16.901,
+   "bolsa": "NasdaqGM",
+   "pais": null,
+   "en_lista": true
+  },
+  {
    "ticker": "AMST",
-   "chg": 23.45,
-   "price": 0.5678,
-   "volM": 0.129,
+   "chg": 22.67,
+   "price": 0.5643,
+   "volM": 0.131,
    "float_yahoo_M": 4.511,
    "float_tv_M": 4.392,
    "bolsa": "NasdaqCM",
@@ -246,21 +252,43 @@
    "en_lista": true
   },
   {
-   "ticker": "FCDH",
-   "chg": 22.32,
-   "price": 2.85,
-   "volM": 1.129,
-   "float_yahoo_M": 0.512,
-   "float_tv_M": null,
+   "ticker": "GRAN",
+   "chg": 22.22,
+   "price": 1.65,
+   "volM": 0.261,
+   "float_yahoo_M": 4.712,
+   "float_tv_M": 4.731,
    "bolsa": "NasdaqCM",
-   "pais": "Singapore",
+   "pais": "Hong Kong",
    "en_lista": true
   },
   {
+   "ticker": "OPTH",
+   "chg": 21.79,
+   "price": 2.85,
+   "volM": 0.181,
+   "float_yahoo_M": 4.64,
+   "float_tv_M": 4.639,
+   "bolsa": "NasdaqCM",
+   "pais": "Canada",
+   "en_lista": true
+  },
+  {
+   "ticker": "PSNY",
+   "chg": 22.28,
+   "price": 2.6901,
+   "volM": 2.037,
+   "float_yahoo_M": 65.314,
+   "float_tv_M": 163.187,
+   "bolsa": "NasdaqGM",
+   "pais": "Sweden",
+   "en_lista": false
+  },
+  {
    "ticker": "BNAI",
-   "chg": 22.2,
-   "price": 12.6604,
-   "volM": 2.169,
+   "chg": 20.81,
+   "price": 12.52,
+   "volM": 2.186,
    "float_yahoo_M": 4.82,
    "float_tv_M": 5.216,
    "bolsa": "NasdaqCM",
@@ -268,76 +296,21 @@
    "en_lista": true
   },
   {
-   "ticker": "CHOW",
-   "chg": 22.22,
-   "price": 4.3972,
-   "volM": 0.124,
-   "float_yahoo_M": 1.161,
-   "float_tv_M": null,
-   "bolsa": "NYSE American",
-   "pais": "Hong Kong",
-   "en_lista": true
-  },
-  {
    "ticker": "EXYN",
-   "chg": 20.37,
-   "price": 1.0407,
-   "volM": 0.183,
+   "chg": 19.71,
+   "price": 1.035,
+   "volM": 0.191,
    "float_yahoo_M": 4.538,
    "float_tv_M": 4.136,
-   "bolsa": "NasdaqCM",
-   "pais": "United States",
-   "en_lista": true
-  },
-  {
-   "ticker": "OPTH",
-   "chg": 20.3,
-   "price": 2.815,
-   "volM": 0.18,
-   "float_yahoo_M": 4.64,
-   "float_tv_M": 4.639,
-   "bolsa": "NasdaqCM",
-   "pais": "Canada",
-   "en_lista": false
-  },
-  {
-   "ticker": "ATRC",
-   "chg": 20.29,
-   "price": 64.105,
-   "volM": 1.469,
-   "float_yahoo_M": 48.935,
-   "float_tv_M": 48.927,
-   "bolsa": "NasdaqGM",
-   "pais": "United States",
-   "en_lista": false
-  },
-  {
-   "ticker": "OFAL",
-   "chg": 18.85,
-   "price": 2.27,
-   "volM": 12.487,
-   "float_yahoo_M": 0.717,
-   "float_tv_M": null,
-   "bolsa": "NasdaqCM",
-   "pais": "United States",
-   "en_lista": false
-  },
-  {
-   "ticker": "SWRD",
-   "chg": 19.75,
-   "price": 1.45,
-   "volM": 0.612,
-   "float_yahoo_M": 92.733,
-   "float_tv_M": 91.734,
    "bolsa": "NasdaqCM",
    "pais": "United States",
    "en_lista": false
   },
   {
    "ticker": "S",
-   "chg": 19.66,
-   "price": 31.805,
-   "volM": 27.054,
+   "chg": 20.69,
+   "price": 32.0801,
+   "volM": 28.219,
    "float_yahoo_M": 311.533,
    "float_tv_M": 325.01,
    "bolsa": "NYSE",
@@ -345,10 +318,21 @@
    "en_lista": false
   },
   {
+   "ticker": "ATRC",
+   "chg": 20.85,
+   "price": 64.4,
+   "volM": 1.487,
+   "float_yahoo_M": 48.935,
+   "float_tv_M": 48.927,
+   "bolsa": "NasdaqGM",
+   "pais": "United States",
+   "en_lista": false
+  },
+  {
    "ticker": "TMS",
-   "chg": 20.28,
-   "price": 4.395,
-   "volM": 0.351,
+   "chg": 20.77,
+   "price": 4.42,
+   "volM": 0.359,
    "float_yahoo_M": 29.857,
    "float_tv_M": 34.222,
    "bolsa": "NasdaqCM",
@@ -356,24 +340,24 @@
    "en_lista": false
   },
   {
-   "ticker": "CHPT",
-   "chg": 19.07,
-   "price": 10.0465,
-   "volM": 8.184,
-   "float_yahoo_M": 27.402,
-   "float_tv_M": 23.722,
-   "bolsa": "NYSE",
-   "pais": "United States",
+   "ticker": "FCDH",
+   "chg": 23.04,
+   "price": 2.8,
+   "volM": 1.132,
+   "float_yahoo_M": 0.512,
+   "float_tv_M": null,
+   "bolsa": "NasdaqCM",
+   "pais": "Singapore",
    "en_lista": false
   },
   {
-   "ticker": "AVZO",
-   "chg": 18.21,
-   "price": 7.14,
-   "volM": 0.185,
-   "float_yahoo_M": null,
-   "float_tv_M": null,
-   "bolsa": "NasdaqCM",
+   "ticker": "CTY",
+   "chg": 17.73,
+   "price": 28.62,
+   "volM": 0.194,
+   "float_yahoo_M": 26.014,
+   "float_tv_M": 32.185,
+   "bolsa": "NasdaqGM",
    "pais": "United States",
    "en_lista": false
   },
@@ -389,21 +373,10 @@
    "en_lista": false
   },
   {
-   "ticker": "TGL",
-   "chg": 17.83,
-   "price": 4.23,
-   "volM": 0.046,
-   "float_yahoo_M": 0.91,
-   "float_tv_M": null,
-   "bolsa": "NasdaqCM",
-   "pais": "United States",
-   "en_lista": false
-  },
-  {
    "ticker": "SPWH",
-   "chg": 17.73,
-   "price": 1.66,
-   "volM": 0.847,
+   "chg": 16.9,
+   "price": 1.65,
+   "volM": 0.877,
    "float_yahoo_M": 34.222,
    "float_tv_M": 35.698,
    "bolsa": "NasdaqGS",
@@ -411,32 +384,54 @@
    "en_lista": false
   },
   {
-   "ticker": "JMIA",
-   "chg": 17.44,
-   "price": 4.2512,
-   "volM": 3.022,
-   "float_yahoo_M": 102.783,
-   "float_tv_M": 124.128,
+   "ticker": "CHPT",
+   "chg": 18.01,
+   "price": 9.96,
+   "volM": 8.232,
+   "float_yahoo_M": 27.402,
+   "float_tv_M": 23.722,
    "bolsa": "NYSE",
-   "pais": "Germany",
+   "pais": "United States",
    "en_lista": false
   },
   {
-   "ticker": "CTY",
-   "chg": 19.38,
-   "price": 29.0201,
-   "volM": 0.191,
-   "float_yahoo_M": 26.014,
-   "float_tv_M": 32.185,
-   "bolsa": "NasdaqGM",
+   "ticker": "SWRD",
+   "chg": 17.36,
+   "price": 1.42,
+   "volM": 0.623,
+   "float_yahoo_M": 92.733,
+   "float_tv_M": 91.734,
+   "bolsa": "NasdaqCM",
+   "pais": "United States",
+   "en_lista": false
+  },
+  {
+   "ticker": "OFAL",
+   "chg": 17.28,
+   "price": 2.24,
+   "volM": 12.507,
+   "float_yahoo_M": 0.717,
+   "float_tv_M": null,
+   "bolsa": "NasdaqCM",
+   "pais": "United States",
+   "en_lista": false
+  },
+  {
+   "ticker": "AVZO",
+   "chg": 17.22,
+   "price": 7.08,
+   "volM": 0.187,
+   "float_yahoo_M": null,
+   "float_tv_M": null,
+   "bolsa": "NasdaqCM",
    "pais": "United States",
    "en_lista": false
   },
   {
    "ticker": "DWSN",
-   "chg": 17.08,
-   "price": 1.8499,
-   "volM": 0.067,
+   "chg": 17.09,
+   "price": 1.85,
+   "volM": 0.072,
    "float_yahoo_M": 6.28,
    "float_tv_M": 30.752,
    "bolsa": "NasdaqGS",
@@ -444,10 +439,21 @@
    "en_lista": false
   },
   {
+   "ticker": "JMIA",
+   "chg": 16.85,
+   "price": 4.23,
+   "volM": 3.066,
+   "float_yahoo_M": 102.783,
+   "float_tv_M": 124.128,
+   "bolsa": "NYSE",
+   "pais": "Germany",
+   "en_lista": false
+  },
+  {
    "ticker": "ASPE",
-   "chg": 16.21,
-   "price": 15.125,
-   "volM": 0.169,
+   "chg": 16.62,
+   "price": 15.178,
+   "volM": 0.17,
    "float_yahoo_M": 13.142,
    "float_tv_M": null,
    "bolsa": "NasdaqGS",
@@ -455,12 +461,12 @@
    "en_lista": false
   },
   {
-   "ticker": "SKYE",
-   "chg": 16.52,
-   "price": 1.806,
-   "volM": 0.099,
-   "float_yahoo_M": 3.14,
-   "float_tv_M": 2.974,
+   "ticker": "BSEM",
+   "chg": 15.78,
+   "price": 0.6626,
+   "volM": 0.12,
+   "float_yahoo_M": 14.973,
+   "float_tv_M": 13.08,
    "bolsa": "NasdaqCM",
    "pais": "United States",
    "en_lista": false
@@ -473,17 +479,17 @@
  "temperatura": {
   "nivel": "caliente",
   "umbral": "provisional (≥5 caliente, 2–4 tibia, ≤1 fría)",
-  "suben_20_float_bajo": 20,
-  "iwm_chg": -0.0,
-  "pausas_hoy_total": 69
+  "suben_20_float_bajo": 19,
+  "iwm_chg": -0.04,
+  "pausas_hoy_total": 71
  },
  "filas": [
   {
    "ticker": "GOVX",
-   "price": 15.11,
-   "chg": 179.3,
-   "volM": 15.345,
-   "rvol": 62.18,
+   "price": 13.08,
+   "chg": 141.77,
+   "volM": 16.007,
+   "rvol": 64.86,
    "floatM": 0.521,
    "dayHigh": 21.49,
    "dayLow": 5.3625,
@@ -493,10 +499,12 @@
    "news": true,
    "headline": "GeoVax Labs Surges as Traders Focus on Mpox Program, Nasdaq Relief, and Thin-Float Momentum",
    "dil": "alta",
-   "unsure": [],
-   "rvol_hora": 142.32,
+   "unsure": [
+    "spread_pct"
+   ],
+   "rvol_hora": 146.59,
    "actividad": 0.0,
-   "rotaciones": 29.42,
+   "rotaciones": 30.7,
    "float_muy_bajo": true,
    "float_confianza": "alta",
    "float_motivos": [
@@ -521,10 +529,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 14.7021,
-    "bid": 14.72,
-    "ask": 14.97,
-    "hora": "Dec 4, 2026 1:49 PM ET"
+    "precio": 13.08,
+    "bid": 12.0,
+    "ask": 12.0,
+    "hora": "Dec 4, 2026 1:59 PM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -542,83 +550,11 @@
      "ratio": 0.041666666666666664
     }
    ],
-   "hod_dist_pct": -29.69,
-   "vwap": 15.3989,
-   "sobre_vwap_pct": -1.88,
-   "surge5m": 18.14,
+   "hod_dist_pct": -39.13,
+   "vwap": 15.351,
+   "sobre_vwap_pct": -14.79,
+   "surge5m": -11.02,
    "velas15": [
-    [
-     "13:18",
-     12.16,
-     13.51,
-     11.8101,
-     13.51,
-     172355
-    ],
-    [
-     "13:19",
-     13.51,
-     13.51,
-     13.51,
-     13.51,
-     12959
-    ],
-    [
-     "13:24",
-     13.92,
-     14.0999,
-     12.3701,
-     12.59,
-     155193
-    ],
-    [
-     "13:25",
-     12.74,
-     14.3,
-     12.5801,
-     13.88,
-     134608
-    ],
-    [
-     "13:26",
-     14.975,
-     15.13,
-     13.6906,
-     14.975,
-     206910
-    ],
-    [
-     "13:27",
-     15.02,
-     15.29,
-     14.3,
-     14.58,
-     128025
-    ],
-    [
-     "13:28",
-     14.62,
-     14.75,
-     13.2701,
-     13.7901,
-     100576
-    ],
-    [
-     "13:29",
-     13.65,
-     14.0,
-     13.3465,
-     13.8608,
-     57793
-    ],
-    [
-     "13:30",
-     13.93,
-     14.3096,
-     13.67,
-     13.9001,
-     67432
-    ],
     [
      "13:31",
      13.98,
@@ -661,10 +597,82 @@
     ],
     [
      "13:49",
-     15.11,
-     15.11,
-     15.11,
-     15.11,
+     14.875,
+     15.82,
+     14.0,
+     14.3501,
+     148642
+    ],
+    [
+     "13:50",
+     14.48,
+     14.48,
+     13.52,
+     13.7202,
+     73987
+    ],
+    [
+     "13:51",
+     13.9,
+     14.185,
+     13.3601,
+     13.854,
+     52414
+    ],
+    [
+     "13:52",
+     13.995,
+     14.37,
+     13.55,
+     13.9101,
+     52036
+    ],
+    [
+     "13:53",
+     14.0495,
+     15.14,
+     13.913,
+     14.7,
+     100151
+    ],
+    [
+     "13:54",
+     14.75,
+     15.18,
+     14.5,
+     14.63,
+     91013
+    ],
+    [
+     "13:55",
+     14.69,
+     14.96,
+     14.2,
+     14.4914,
+     48088
+    ],
+    [
+     "13:56",
+     14.55,
+     14.91,
+     14.3,
+     14.56,
+     40741
+    ],
+    [
+     "13:57",
+     14.7,
+     14.715,
+     13.08,
+     13.08,
+     103202
+    ],
+    [
+     "13:58",
+     13.08,
+     13.08,
+     13.08,
+     13.08,
      0
     ]
    ],
@@ -682,9 +690,15 @@
    ],
    "halts_hoy": [
     {
-     "hora": "13:43:36.966",
+     "hora": "13:58:12.216",
      "codigo": "LUDP",
      "reanuda": null,
+     "direccion": null
+    },
+    {
+     "hora": "13:43:36.966",
+     "codigo": "LUDP",
+     "reanuda": "13:48:36",
      "direccion": null
     },
     {
@@ -852,7 +866,7 @@
     "vol": 524,
     "fuente": "nasdaq"
    },
-   "spread_pct": 1.68,
+   "spread_pct": null,
    "sec": {
     "dil_motivo": [
      "registro S-1/S-3/F-1/F-3 en 12 meses",
@@ -923,7 +937,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 10,
+    "edad_s": 54,
     "bolsa": "NasdaqCM",
     "nombre": "GeoVax Labs, Inc."
    },
@@ -932,24 +946,25 @@
     "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.521 M / TradingView None M)",
     "dilución alta según la SEC",
     "en pausa ahora",
-    "pausa reanudada hace 8 min"
+    "pausa reanudada hace 11 min"
    ],
    "sin_dato_por": [],
    "cautela": [
-    "split en los últimos 30 días"
+    "split en los últimos 30 días",
+    "spread desconocido (Nasdaq no respondió)"
    ],
    "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.521 M / TradingView None M) (y 3 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
     "mensajes_1h": 30,
     "muestra": 30,
-    "ritmo_normal_h": 99.93,
+    "ritmo_normal_h": 103.59,
     "horas_cubiertas": 0.3,
     "cambio": null,
     "saturado": true,
-    "alcistas": 18,
-    "bajistas": 1,
-    "hora_utc": "2026-12-04T18:41:16+00:00"
+    "alcistas": 8,
+    "bajistas": 2,
+    "hora_utc": "2026-12-04T19:00:19+00:00"
    },
    "short_finra": {
     "short": 93946,
@@ -961,10 +976,10 @@
   },
   {
    "ticker": "EVRL",
-   "price": 1.1188,
-   "chg": 143.64,
-   "volM": 167.751,
-   "rvol": 583.97,
+   "price": 1.0711,
+   "chg": 133.25,
+   "volM": 168.492,
+   "rvol": 586.55,
    "floatM": null,
    "dayHigh": 2.23,
    "dayLow": 0.6449,
@@ -977,7 +992,7 @@
    "unsure": [
     "floatM"
    ],
-   "rvol_hora": 101.65,
+   "rvol_hora": 101.0,
    "actividad": 0.0,
    "rotaciones": null,
    "float_muy_bajo": false,
@@ -997,91 +1012,19 @@
     "rango_M": null
    },
    "nasdaq": {
-    "precio": 1.09,
-    "bid": 1.08,
-    "ask": 1.1,
-    "hora": "Dec 4, 2026 1:49 PM ET"
+    "precio": 1.0799,
+    "bid": 1.07,
+    "ask": 1.08,
+    "hora": "Dec 4, 2026 1:59 PM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": null,
    "split_inverso_12m": [],
-   "hod_dist_pct": -49.83,
-   "vwap": 1.4688,
-   "sobre_vwap_pct": -23.83,
-   "surge5m": -2.29,
+   "hod_dist_pct": -51.97,
+   "vwap": 1.4671,
+   "sobre_vwap_pct": -26.99,
+   "surge5m": -0.36,
    "velas15": [
-    [
-     "13:35",
-     1.12,
-     1.13,
-     1.1,
-     1.125,
-     183385
-    ],
-    [
-     "13:36",
-     1.12,
-     1.13,
-     1.11,
-     1.1101,
-     86544
-    ],
-    [
-     "13:37",
-     1.11,
-     1.12,
-     1.11,
-     1.1101,
-     62022
-    ],
-    [
-     "13:38",
-     1.1115,
-     1.14,
-     1.1101,
-     1.1399,
-     139600
-    ],
-    [
-     "13:39",
-     1.135,
-     1.14,
-     1.1212,
-     1.1397,
-     155287
-    ],
-    [
-     "13:40",
-     1.135,
-     1.14,
-     1.12,
-     1.1399,
-     135303
-    ],
-    [
-     "13:41",
-     1.1304,
-     1.14,
-     1.12,
-     1.1385,
-     99223
-    ],
-    [
-     "13:42",
-     1.135,
-     1.14,
-     1.12,
-     1.125,
-     60566
-    ],
-    [
-     "13:43",
-     1.13,
-     1.13,
-     1.11,
-     1.12,
-     79716
-    ],
     [
      "13:44",
      1.1138,
@@ -1124,10 +1067,82 @@
     ],
     [
      "13:49",
+     1.115,
      1.1188,
-     1.1188,
-     1.1188,
-     1.1188,
+     1.05,
+     1.0593,
+     230650
+    ],
+    [
+     "13:50",
+     1.06,
+     1.08,
+     1.05,
+     1.0785,
+     104257
+    ],
+    [
+     "13:51",
+     1.07,
+     1.07,
+     1.05,
+     1.059,
+     79496
+    ],
+    [
+     "13:52",
+     1.055,
+     1.0898,
+     1.055,
+     1.0798,
+     84523
+    ],
+    [
+     "13:53",
+     1.075,
+     1.08,
+     1.06,
+     1.075,
+     76528
+    ],
+    [
+     "13:54",
+     1.08,
+     1.08,
+     1.07,
+     1.077,
+     39636
+    ],
+    [
+     "13:55",
+     1.075,
+     1.08,
+     1.07,
+     1.0788,
+     16190
+    ],
+    [
+     "13:56",
+     1.0704,
+     1.08,
+     1.07,
+     1.0792,
+     45855
+    ],
+    [
+     "13:57",
+     1.0751,
+     1.0799,
+     1.07,
+     1.075,
+     26739
+    ],
+    [
+     "13:58",
+     1.0711,
+     1.0711,
+     1.0711,
+     1.0711,
      0
     ]
    ],
@@ -1227,7 +1242,7 @@
     "vol": 90711287,
     "fuente": "nasdaq"
    },
-   "spread_pct": 1.83,
+   "spread_pct": 0.93,
    "sec": {
     "dil_motivo": [
      "venta de acciones (424B / 8-K 3.02) en 10 días → VETO",
@@ -1269,7 +1284,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 18,
+    "edad_s": 8,
     "bolsa": "NasdaqGM",
     "nombre": "Everli Global Holdings, Inc."
    },
@@ -1302,10 +1317,10 @@
   },
   {
    "ticker": "SPWR",
-   "price": 3.91,
-   "chg": 68.53,
-   "volM": 5.668,
-   "rvol": 37.48,
+   "price": 3.885,
+   "chg": 67.46,
+   "volM": 5.926,
+   "rvol": 39.18,
    "floatM": 2.659,
    "dayHigh": 4.3,
    "dayLow": 2.31,
@@ -1318,9 +1333,9 @@
    "unsure": [
     "floatM"
    ],
-   "rvol_hora": 24.76,
+   "rvol_hora": 25.16,
    "actividad": 0.0,
-   "rotaciones": 2.13,
+   "rotaciones": 2.23,
    "float_muy_bajo": false,
    "float_confianza": "baja",
    "float_motivos": [
@@ -1346,9 +1361,9 @@
    },
    "nasdaq": {
     "precio": 3.89,
-    "bid": 3.88,
+    "bid": 3.87,
     "ask": 3.9,
-    "hora": "Dec 4, 2026 1:49 PM ET"
+    "hora": "Dec 4, 2026 1:59 PM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -1362,91 +1377,11 @@
      "ratio": 0.02857142857142857
     }
    ],
-   "hod_dist_pct": -9.07,
-   "vwap": 3.6399,
-   "sobre_vwap_pct": 7.42,
-   "surge5m": 2.09,
+   "hod_dist_pct": -9.65,
+   "vwap": 3.6504,
+   "sobre_vwap_pct": 6.43,
+   "surge5m": 0.0,
    "velas15": [
-    [
-     "13:35",
-     3.8105,
-     3.87,
-     3.8105,
-     3.87,
-     8940
-    ],
-    [
-     "13:36",
-     3.88,
-     3.8885,
-     3.85,
-     3.8516,
-     9412
-    ],
-    [
-     "13:37",
-     3.86,
-     3.86,
-     3.84,
-     3.845,
-     4285
-    ],
-    [
-     "13:38",
-     3.84,
-     3.85,
-     3.82,
-     3.85,
-     11630
-    ],
-    [
-     "13:39",
-     3.83,
-     3.86,
-     3.83,
-     3.8316,
-     15372
-    ],
-    [
-     "13:40",
-     3.8413,
-     3.86,
-     3.8386,
-     3.855,
-     3703
-    ],
-    [
-     "13:41",
-     3.8585,
-     3.88,
-     3.85,
-     3.8738,
-     8730
-    ],
-    [
-     "13:42",
-     3.88,
-     3.89,
-     3.865,
-     3.875,
-     9656
-    ],
-    [
-     "13:43",
-     3.88,
-     3.89,
-     3.841,
-     3.8776,
-     10727
-    ],
-    [
-     "13:44",
-     3.8776,
-     3.8776,
-     3.81,
-     3.82,
-     16505
-    ],
     [
      "13:45",
      3.84,
@@ -1481,10 +1416,90 @@
     ],
     [
      "13:49",
+     3.88,
+     3.93,
+     3.86,
      3.8999,
-     3.8999,
-     3.8999,
-     3.8999,
+     10549
+    ],
+    [
+     "13:50",
+     3.9228,
+     3.9293,
+     3.88,
+     3.88,
+     8705
+    ],
+    [
+     "13:51",
+     3.89,
+     3.9597,
+     3.863,
+     3.9351,
+     18431
+    ],
+    [
+     "13:52",
+     3.92,
+     3.9699,
+     3.9148,
+     3.9435,
+     11145
+    ],
+    [
+     "13:53",
+     3.958,
+     4.01,
+     3.95,
+     3.99,
+     39607
+    ],
+    [
+     "13:54",
+     3.983,
+     3.9969,
+     3.88,
+     3.89,
+     37969
+    ],
+    [
+     "13:55",
+     3.8901,
+     3.9,
+     3.76,
+     3.8,
+     55302
+    ],
+    [
+     "13:56",
+     3.79,
+     3.8,
+     3.7616,
+     3.795,
+     29107
+    ],
+    [
+     "13:57",
+     3.8,
+     3.855,
+     3.78,
+     3.8401,
+     41088
+    ],
+    [
+     "13:58",
+     3.855,
+     3.89,
+     3.855,
+     3.88,
+     11223
+    ],
+    [
+     "13:59",
+     3.89,
+     3.89,
+     3.89,
+     3.89,
      0
     ]
    ],
@@ -1555,7 +1570,7 @@
     "vol": 5618,
     "fuente": "nasdaq"
    },
-   "spread_pct": 0.51,
+   "spread_pct": 0.77,
    "sec": {
     "dil_motivo": [
      "venta de acciones en 90 días",
@@ -1617,7 +1632,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 25,
+    "edad_s": 10,
     "bolsa": "NasdaqGM",
     "nombre": "SunPower Inc."
    },
@@ -1635,13 +1650,13 @@
     "fuente": "StockTwits",
     "mensajes_1h": 19,
     "muestra": 30,
-    "ritmo_normal_h": 20.66,
-    "horas_cubiertas": 1.5,
-    "cambio": 0.92,
+    "ritmo_normal_h": 17.83,
+    "horas_cubiertas": 1.7,
+    "cambio": 1.07,
     "saturado": false,
-    "alcistas": 13,
+    "alcistas": 15,
     "bajistas": 0,
-    "hora_utc": "2026-12-04T18:41:16+00:00"
+    "hora_utc": "2026-12-04T19:00:19+00:00"
    },
    "short_finra": {
     "short": 19702514,
@@ -1652,11 +1667,424 @@
    }
   },
   {
+   "ticker": "JAGX",
+   "price": 8.309,
+   "chg": 58.27,
+   "volM": 9.015,
+   "rvol": 27.98,
+   "floatM": 0.532,
+   "dayHigh": 11.73,
+   "dayLow": 4.97,
+   "dayHigh_regular": 11.73,
+   "dayLow_regular": 4.97,
+   "halt": false,
+   "news": true,
+   "headline": "Jaguar Health, Inc. Enters Into Amendments to Reduce Warrant Exercise Prices",
+   "dil": "media",
+   "unsure": [
+    "floatM"
+   ],
+   "rvol_hora": 6.94,
+   "actividad": 0.0,
+   "rotaciones": 16.94,
+   "float_muy_bajo": true,
+   "float_confianza": "baja",
+   "float_motivos": [
+    "3 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-11-24)"
+   ],
+   "float_cruce": {
+    "yahoo_M": 0.532,
+    "tradingview_M": null,
+    "sec_portada": {
+     "valor": 171350166,
+     "fecha": "2018-05-15",
+     "form": "10-Q"
+    },
+    "chequeo_sec": "baja",
+    "motivos_sec": [
+     "3 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-11-24)"
+    ],
+    "estado": "una_fuente",
+    "rango_M": [
+     0.532,
+     0.532
+    ]
+   },
+   "nasdaq": {
+    "precio": 8.5125,
+    "bid": 8.5,
+    "ask": 8.62,
+    "hora": "Dec 4, 2026 1:59 PM ET"
+   },
+   "precio_cuadra": true,
+   "acciones_portada_sec": {
+    "valor": 171350166,
+    "fecha": "2018-05-15",
+    "form": "10-Q"
+   },
+   "split_inverso_12m": [
+    {
+     "fecha": "2026-04-30",
+     "ratio": 0.02857142857142857
+    },
+    {
+     "fecha": "2026-09-17",
+     "ratio": 0.06666666666666667
+    },
+    {
+     "fecha": "2026-11-24",
+     "ratio": 0.04
+    }
+   ],
+   "hod_dist_pct": -29.16,
+   "vwap": 8.9498,
+   "sobre_vwap_pct": -7.16,
+   "surge5m": 8.54,
+   "velas15": [
+    [
+     "13:45",
+     7.8,
+     7.9126,
+     7.7492,
+     7.8501,
+     7888
+    ],
+    [
+     "13:46",
+     7.83,
+     7.83,
+     7.8,
+     7.8001,
+     3226
+    ],
+    [
+     "13:47",
+     7.8077,
+     7.92,
+     7.7601,
+     7.92,
+     1584
+    ],
+    [
+     "13:48",
+     7.89,
+     8.07,
+     7.89,
+     7.9,
+     17741
+    ],
+    [
+     "13:49",
+     7.85,
+     8.2494,
+     7.85,
+     8.1401,
+     22905
+    ],
+    [
+     "13:50",
+     8.11,
+     8.21,
+     8.06,
+     8.1,
+     15323
+    ],
+    [
+     "13:51",
+     8.16,
+     8.25,
+     8.13,
+     8.2217,
+     10519
+    ],
+    [
+     "13:52",
+     8.2227,
+     8.34,
+     8.19,
+     8.203,
+     12699
+    ],
+    [
+     "13:53",
+     8.17,
+     8.17,
+     7.97,
+     7.9701,
+     9318
+    ],
+    [
+     "13:54",
+     7.99,
+     8.11,
+     7.8075,
+     7.85,
+     21987
+    ],
+    [
+     "13:55",
+     7.9,
+     7.95,
+     7.81,
+     7.88,
+     6052
+    ],
+    [
+     "13:56",
+     7.85,
+     7.9,
+     7.811,
+     7.82,
+     7802
+    ],
+    [
+     "13:57",
+     7.8601,
+     8.0487,
+     7.8601,
+     7.98,
+     3380
+    ],
+    [
+     "13:58",
+     8.01,
+     8.6,
+     8.01,
+     8.291,
+     30123
+    ],
+    [
+     "13:59",
+     8.52,
+     8.52,
+     8.52,
+     8.52,
+     0
+    ]
+   ],
+   "ssr": true,
+   "ssr_motivo": "arrastrado de ayer",
+   "short_pct_float": 3.22,
+   "short_fecha": "2026-11-12",
+   "pais": "United States",
+   "pais_riesgo": false,
+   "split_reciente": [
+    {
+     "fecha": "2026-11-24",
+     "ratio": 0.04
+    }
+   ],
+   "halts_hoy": [
+    {
+     "hora": "12:54:34.766",
+     "codigo": "LUDP",
+     "reanuda": "12:59:34",
+     "direccion": null
+    },
+    {
+     "hora": "12:22:32.063",
+     "codigo": "LUDP",
+     "reanuda": "12:27:32",
+     "direccion": null
+    },
+    {
+     "hora": "12:12:21.876",
+     "codigo": "LUDP",
+     "reanuda": "12:17:21",
+     "direccion": null
+    },
+    {
+     "hora": "11:33:35.366",
+     "codigo": "LUDP",
+     "reanuda": "11:43:35",
+     "direccion": null
+    },
+    {
+     "hora": "11:21:12.623",
+     "codigo": "LUDP",
+     "reanuda": "11:26:12",
+     "direccion": null
+    },
+    {
+     "hora": "11:05:50.230",
+     "codigo": "LUDP",
+     "reanuda": "11:15:51",
+     "direccion": null
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Jaguar Health Shares Fall 18.8% Following 109% Rally After Reverse Stock Split",
+     "fecha": "2026-11-25T13:18:17Z",
+     "fuente": "InvestorsHub"
+    },
+    {
+     "titulo": "Top Midday Gainers",
+     "fecha": "2026-11-24T19:20:35Z",
+     "fuente": "MT Newswires"
+    },
+    {
+     "titulo": "Jaguar Health Inc (JAGX) Q3 2026 Earnings Call Highlights: Debt Cut by $10 Million as Rare ...",
+     "fecha": "2026-11-17T21:01:21Z",
+     "fuente": "GuruFocus.com"
+    }
+   ],
+   "noticias_eval": {
+    "estado": "confirmada",
+    "fuentes": [
+     "google",
+     "nasdaq",
+     "yahoo"
+    ],
+    "validas": [
+     {
+      "titulo": "Jaguar Health, Inc. Enters Into Amendments to Reduce Warrant Exercise Prices",
+      "fuente": "Fintel",
+      "fecha": "2026-12-04T02:59:13.776446+00:00",
+      "url": "https://www.nasdaq.com/articles/jaguar-health-inc-enters-amendments-reduce-warrant-exercise-prices",
+      "origen": "nasdaq"
+     }
+    ]
+   },
+   "niveles": {
+    "cierre_ayer": {
+     "precio": 5.25,
+     "fuente": "Yahoo (cierre anterior oficial)"
+    },
+    "pm_max": {
+     "precio": 5.4726,
+     "fuente": "Nasdaq"
+    },
+    "pm_min": {
+     "precio": 5.0,
+     "fuente": "Nasdaq"
+    },
+    "ayer_max": {
+     "precio": 6.0,
+     "fuente": "vela diaria de Yahoo del 2026-12-03"
+    },
+    "ayer_min": {
+     "precio": 5.25,
+     "fuente": "vela diaria de Yahoo del 2026-12-03"
+    }
+   },
+   "premarket": {
+    "max": 5.4726,
+    "min": 5.0,
+    "vol": 4902,
+    "fuente": "nasdaq"
+   },
+   "spread_pct": 1.4,
+   "sec": {
+    "dil_motivo": [
+     "venta de acciones (424B / 8-K 3.02) en 10 días → VETO",
+     "registro S-1/S-3/F-1/F-3 en 12 meses"
+    ],
+    "veto_venta": true,
+    "veto_quiebra": false,
+    "extranjero": false,
+    "runway_q": 11.5,
+    "caja_periodo": "2026-09-30",
+    "filings_recientes": [
+     {
+      "form": "8-K",
+      "fecha": "2026-12-03",
+      "items": "1.01,3.02,9.01"
+     },
+     {
+      "form": "8-K",
+      "fecha": "2026-11-27",
+      "items": "3.01"
+     },
+     {
+      "form": "8-K",
+      "fecha": "2026-11-20",
+      "items": "3.03,5.03,7.01,9.01"
+     },
+     {
+      "form": "8-K",
+      "fecha": "2026-11-16",
+      "items": "2.02,9.01"
+     },
+     {
+      "form": "424B5",
+      "fecha": "2026-11-09",
+      "items": ""
+     },
+     {
+      "form": "424B3",
+      "fecha": "2026-11-09",
+      "items": ""
+     },
+     {
+      "form": "8-K",
+      "fecha": "2026-11-06",
+      "items": "5.07,7.01,9.01"
+     }
+    ],
+    "estado": "ok",
+    "dil_puntaje": "4/7",
+    "dil_factores_si": [
+     "shelf S-3/F-3 vigente",
+     "venta de acciones en 6 meses",
+     "aviso de la bolsa (8-K 3.01)",
+     "split inverso en 12 meses"
+    ]
+   },
+   "sec_hoy": [],
+   "veto": true,
+   "en_filtro_mesa": true,
+   "calc": [
+    "vwap",
+    "surge5m",
+    "actividad",
+    "rvol_hora",
+    "ssr"
+   ],
+   "meta": {
+    "src": "yahoo-gratis",
+    "edad_s": 13,
+    "bolsa": "NasdaqCM",
+    "nombre": "Jaguar Health, Inc."
+   },
+   "apto": false,
+   "no_apto_por": [
+    "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.532 M / TradingView None M)",
+    "veto SEC: venta de acciones (424B / 8-K 3.02) en 10 días → VETO"
+   ],
+   "sin_dato_por": [],
+   "cautela": [
+    "dilución media",
+    "SSR activo (no se puede vender en corto a la baja)",
+    "split en los últimos 30 días"
+   ],
+   "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.532 M / TradingView None M) (y 1 motivo(s) más).",
+   "stocktwits": {
+    "fuente": "StockTwits",
+    "mensajes_1h": 30,
+    "muestra": 30,
+    "ritmo_normal_h": 43.33,
+    "horas_cubiertas": 0.7,
+    "cambio": null,
+    "saturado": true,
+    "alcistas": 7,
+    "bajistas": 5,
+    "hora_utc": "2026-12-04T18:51:21+00:00"
+   },
+   "short_finra": {
+    "short": 428001,
+    "anterior": 200775,
+    "fecha": "2026-11-13",
+    "dias_cubrir": 1,
+    "fuente": "FINRA (interés en corto consolidado)"
+   }
+  },
+  {
    "ticker": "POLA",
-   "price": 0.316,
-   "chg": 60.81,
-   "volM": 287.228,
-   "rvol": 58.2,
+   "price": 0.31,
+   "chg": 57.79,
+   "volM": 288.01,
+   "rvol": 58.36,
    "floatM": 7.434,
    "dayHigh": 0.4467,
    "dayLow": 0.2783,
@@ -1667,9 +2095,9 @@
    "headline": "Polar Power, T3 Defense surge after signing MoU to jointly pursue defense contracts (POLA:NASDAQ)",
    "dil": "alta",
    "unsure": [],
-   "rvol_hora": 572.73,
+   "rvol_hora": 563.5,
    "actividad": 0.0,
-   "rotaciones": 38.64,
+   "rotaciones": 38.74,
    "float_muy_bajo": false,
    "float_confianza": "alta",
    "float_motivos": [
@@ -1694,10 +2122,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 0.316,
-    "bid": 0.314,
-    "ask": 0.316,
-    "hora": "Dec 4, 2026 1:49 PM ET"
+    "precio": 0.3097,
+    "bid": 0.3096,
+    "ask": 0.3131,
+    "hora": "Dec 4, 2026 1:59 PM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -1706,91 +2134,11 @@
     "form": "10-Q"
    },
    "split_inverso_12m": [],
-   "hod_dist_pct": -29.26,
-   "vwap": 0.3809,
-   "sobre_vwap_pct": -17.03,
-   "surge5m": 0.62,
+   "hod_dist_pct": -30.6,
+   "vwap": 0.3807,
+   "sobre_vwap_pct": -18.57,
+   "surge5m": -1.43,
    "velas15": [
-    [
-     "13:35",
-     0.3298,
-     0.3299,
-     0.3264,
-     0.3266,
-     175137
-    ],
-    [
-     "13:36",
-     0.327,
-     0.3335,
-     0.3267,
-     0.3293,
-     224067
-    ],
-    [
-     "13:37",
-     0.3274,
-     0.3298,
-     0.327,
-     0.3287,
-     130098
-    ],
-    [
-     "13:38",
-     0.3293,
-     0.3293,
-     0.327,
-     0.3279,
-     144717
-    ],
-    [
-     "13:39",
-     0.3283,
-     0.3283,
-     0.327,
-     0.328,
-     74618
-    ],
-    [
-     "13:40",
-     0.3278,
-     0.3299,
-     0.327,
-     0.3271,
-     260662
-    ],
-    [
-     "13:41",
-     0.3267,
-     0.3272,
-     0.325,
-     0.3262,
-     123036
-    ],
-    [
-     "13:42",
-     0.3263,
-     0.3299,
-     0.3262,
-     0.3284,
-     55540
-    ],
-    [
-     "13:43",
-     0.3279,
-     0.3299,
-     0.3127,
-     0.3128,
-     424447
-    ],
-    [
-     "13:44",
-     0.3127,
-     0.319,
-     0.3125,
-     0.314,
-     353474
-    ],
     [
      "13:45",
      0.3141,
@@ -1825,10 +2173,90 @@
     ],
     [
      "13:49",
+     0.3151,
+     0.317,
+     0.3151,
      0.316,
+     71244
+    ],
+    [
+     "13:50",
      0.316,
+     0.317,
+     0.3153,
+     0.3155,
+     68949
+    ],
+    [
+     "13:51",
+     0.3155,
+     0.3155,
+     0.3131,
+     0.3134,
+     57621
+    ],
+    [
+     "13:52",
+     0.3131,
+     0.3153,
+     0.313,
+     0.3142,
+     91341
+    ],
+    [
+     "13:53",
+     0.3143,
      0.316,
-     0.316,
+     0.3142,
+     0.3151,
+     106857
+    ],
+    [
+     "13:54",
+     0.3144,
+     0.3152,
+     0.3142,
+     0.3142,
+     21791
+    ],
+    [
+     "13:55",
+     0.3142,
+     0.3143,
+     0.3141,
+     0.3141,
+     49313
+    ],
+    [
+     "13:56",
+     0.3141,
+     0.3142,
+     0.3139,
+     0.3139,
+     18207
+    ],
+    [
+     "13:57",
+     0.3138,
+     0.3139,
+     0.312,
+     0.3121,
+     48330
+    ],
+    [
+     "13:58",
+     0.313,
+     0.3142,
+     0.3097,
+     0.3099,
+     276013
+    ],
+    [
+     "13:59",
+     0.3097,
+     0.3097,
+     0.3097,
+     0.3097,
      0
     ]
    ],
@@ -1911,7 +2339,7 @@
     "vol": 157619899,
     "fuente": "nasdaq"
    },
-   "spread_pct": 0.63,
+   "spread_pct": 1.12,
    "sec": {
     "dil_motivo": [
      "venta de acciones en 90 días",
@@ -1952,7 +2380,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 31,
+    "edad_s": 11,
     "bolsa": "NasdaqCM",
     "nombre": "Polar Power, Inc."
    },
@@ -1987,748 +2415,26 @@
    }
   },
   {
-   "ticker": "EHGO",
-   "price": 2.99,
-   "chg": 54.17,
-   "volM": 35.071,
-   "rvol": 72.11,
-   "floatM": 0.339,
-   "dayHigh": 5.29,
-   "dayLow": 1.99,
-   "dayHigh_regular": 4.4699,
-   "dayLow_regular": 2.8,
-   "halt": false,
-   "news": true,
-   "headline": "Eshallgo Secures Exclusive North American Distribution Partnership With Zhongshan Senwei",
-   "dil": "alta",
-   "unsure": [
-    "floatM"
-   ],
-   "rvol_hora": 1744.05,
-   "actividad": 0.0,
-   "rotaciones": 103.52,
-   "float_muy_bajo": true,
-   "float_confianza": "baja",
-   "float_motivos": [
-    "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
-    "2 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-10-21)"
-   ],
-   "float_cruce": {
-    "yahoo_M": 0.339,
-    "tradingview_M": null,
-    "sec_portada": null,
-    "chequeo_sec": "baja",
-    "motivos_sec": [
-     "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
-     "2 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-10-21)"
-    ],
-    "estado": "una_fuente",
-    "rango_M": [
-     0.339,
-     0.339
-    ]
-   },
-   "nasdaq": {
-    "precio": 2.9608,
-    "bid": 2.96,
-    "ask": 2.99,
-    "hora": "Dec 4, 2026 1:49 PM ET"
-   },
-   "precio_cuadra": true,
-   "acciones_portada_sec": null,
-   "split_inverso_12m": [
-    {
-     "fecha": "2026-04-20",
-     "ratio": 0.0625
-    },
-    {
-     "fecha": "2026-10-21",
-     "ratio": 0.2
-    }
-   ],
-   "hod_dist_pct": -43.48,
-   "vwap": 3.6999,
-   "sobre_vwap_pct": -19.19,
-   "surge5m": 2.05,
-   "velas15": [
-    [
-     "13:35",
-     3.025,
-     3.025,
-     3.01,
-     3.0183,
-     4763
-    ],
-    [
-     "13:36",
-     3.06,
-     3.06,
-     3.0201,
-     3.03,
-     3700
-    ],
-    [
-     "13:37",
-     3.0477,
-     3.05,
-     2.95,
-     2.95,
-     12600
-    ],
-    [
-     "13:38",
-     2.96,
-     3.0137,
-     2.9512,
-     3.0,
-     15051
-    ],
-    [
-     "13:39",
-     3.0,
-     3.07,
-     2.98,
-     3.0671,
-     23018
-    ],
-    [
-     "13:40",
-     3.0505,
-     3.0505,
-     3.0019,
-     3.005,
-     3701
-    ],
-    [
-     "13:41",
-     3.01,
-     3.02,
-     2.98,
-     2.98,
-     7812
-    ],
-    [
-     "13:42",
-     3.0,
-     3.0,
-     2.92,
-     2.95,
-     11257
-    ],
-    [
-     "13:43",
-     2.94,
-     2.9737,
-     2.91,
-     2.965,
-     5501
-    ],
-    [
-     "13:44",
-     2.965,
-     3.0,
-     2.93,
-     2.93,
-     10587
-    ],
-    [
-     "13:45",
-     2.955,
-     3.0,
-     2.955,
-     3.0,
-     4231
-    ],
-    [
-     "13:46",
-     2.98,
-     2.9996,
-     2.97,
-     2.9806,
-     6309
-    ],
-    [
-     "13:47",
-     2.9741,
-     2.9741,
-     2.9363,
-     2.9363,
-     7253
-    ],
-    [
-     "13:48",
-     2.9462,
-     2.97,
-     2.9462,
-     2.97,
-     911
-    ],
-    [
-     "13:49",
-     2.99,
-     2.99,
-     2.99,
-     2.99,
-     0
-    ]
-   ],
-   "ssr": false,
-   "ssr_motivo": null,
-   "short_pct_float": 2.91,
-   "short_fecha": "2026-11-12",
-   "pais": "China",
-   "pais_riesgo": true,
-   "split_reciente": [],
-   "halts_hoy": [],
-   "noticias": [
-    {
-     "titulo": "Eshallgo Secures Exclusive North American Distribution Partnership With Zhongshan Senwei",
-     "fecha": "2026-08-19T14:33:50Z",
-     "fuente": "InvestorsHub"
-    },
-    {
-     "titulo": "Eshallgo Locks Up Exclusive North America Rights For Chinese Printing Supplies Maker",
-     "fecha": "2026-08-19T12:13:46Z",
-     "fuente": "Benzinga"
-    }
-   ],
-   "noticias_eval": {
-    "estado": "no_encontrada",
-    "fuentes": [
-     "google",
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": []
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 1.95,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": 5.29,
-     "fuente": "Nasdaq"
-    },
-    "pm_min": {
-     "precio": 1.99,
-     "fuente": "Nasdaq"
-    },
-    "ayer_max": {
-     "precio": 2.1,
-     "fuente": "vela diaria de Yahoo del 2026-12-03"
-    },
-    "ayer_min": {
-     "precio": 1.61,
-     "fuente": "vela diaria de Yahoo del 2026-12-03"
-    }
-   },
-   "premarket": {
-    "max": 5.29,
-    "min": 1.99,
-    "vol": 21980470,
-    "fuente": "nasdaq"
-   },
-   "spread_pct": 1.01,
-   "sec": {
-    "dil_motivo": [
-     "registro S-1/S-3/F-1/F-3 en 12 meses",
-     "autonomía de caja 2.7 trimestres (sustituto de going concern; dato al 2026-03-31)",
-     "emisor extranjero: información limitada (no presenta 8-K)"
-    ],
-    "veto_venta": false,
-    "veto_quiebra": false,
-    "extranjero": true,
-    "runway_q": 2.7,
-    "caja_periodo": "2026-03-31",
-    "filings_recientes": [],
-    "estado": "ok",
-    "dil_puntaje": "4/7",
-    "dil_factores_si": [
-     "caja para menos de 4 trimestres",
-     "shelf S-3/F-3 vigente",
-     "venta de acciones en 6 meses",
-     "split inverso en 12 meses"
-    ]
-   },
-   "sec_hoy": [],
-   "veto": false,
-   "en_filtro_mesa": true,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 43,
-    "bolsa": "NasdaqCM",
-    "nombre": "Eshallgo Inc."
-   },
-   "apto": false,
-   "no_apto_por": [
-    "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.339 M / TradingView None M)",
-    "dilución alta según la SEC"
-   ],
-   "sin_dato_por": [],
-   "cautela": [
-    "país de riesgo (China)"
-   ],
-   "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.339 M / TradingView None M) (y 1 motivo(s) más).",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "mensajes_1h": 15,
-    "muestra": 30,
-    "ritmo_normal_h": 8.68,
-    "horas_cubiertas": 3.5,
-    "cambio": 1.73,
-    "saturado": false,
-    "alcistas": 18,
-    "bajistas": 0,
-    "hora_utc": "2026-12-04T18:41:16+00:00"
-   },
-   "short_finra": {
-    "short": 31969,
-    "anterior": 20329,
-    "fecha": "2026-11-13",
-    "dias_cubrir": 1,
-    "fuente": "FINRA (interés en corto consolidado)"
-   }
-  },
-  {
-   "ticker": "JAGX",
-   "price": 7.85,
-   "chg": 49.52,
-   "volM": 8.878,
-   "rvol": 27.55,
-   "floatM": 0.532,
-   "dayHigh": 11.73,
-   "dayLow": 4.97,
-   "dayHigh_regular": 11.73,
-   "dayLow_regular": 4.97,
-   "halt": false,
-   "news": true,
-   "headline": "Jaguar Health, Inc. Enters Into Amendments to Reduce Warrant Exercise Prices",
-   "dil": "media",
-   "unsure": [
-    "floatM"
-   ],
-   "rvol_hora": 7.12,
-   "actividad": 0.0,
-   "rotaciones": 16.68,
-   "float_muy_bajo": true,
-   "float_confianza": "baja",
-   "float_motivos": [
-    "3 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-11-24)"
-   ],
-   "float_cruce": {
-    "yahoo_M": 0.532,
-    "tradingview_M": null,
-    "sec_portada": {
-     "valor": 171350166,
-     "fecha": "2018-05-15",
-     "form": "10-Q"
-    },
-    "chequeo_sec": "baja",
-    "motivos_sec": [
-     "3 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-11-24)"
-    ],
-    "estado": "una_fuente",
-    "rango_M": [
-     0.532,
-     0.532
-    ]
-   },
-   "nasdaq": {
-    "precio": 8.0788,
-    "bid": 7.96,
-    "ask": 8.1,
-    "hora": "Dec 4, 2026 1:49 PM ET"
-   },
-   "precio_cuadra": true,
-   "acciones_portada_sec": {
-    "valor": 171350166,
-    "fecha": "2018-05-15",
-    "form": "10-Q"
-   },
-   "split_inverso_12m": [
-    {
-     "fecha": "2026-04-30",
-     "ratio": 0.02857142857142857
-    },
-    {
-     "fecha": "2026-09-17",
-     "ratio": 0.06666666666666667
-    },
-    {
-     "fecha": "2026-11-24",
-     "ratio": 0.04
-    }
-   ],
-   "hod_dist_pct": -33.08,
-   "vwap": 8.9631,
-   "sobre_vwap_pct": -12.42,
-   "surge5m": 1.02,
-   "velas15": [
-    [
-     "13:35",
-     8.14,
-     8.25,
-     8.0679,
-     8.1709,
-     26038
-    ],
-    [
-     "13:36",
-     8.2035,
-     8.209,
-     7.93,
-     8.0191,
-     8670
-    ],
-    [
-     "13:37",
-     8.098,
-     8.165,
-     8.02,
-     8.1,
-     4340
-    ],
-    [
-     "13:38",
-     8.0999,
-     8.15,
-     8.0,
-     8.08,
-     8738
-    ],
-    [
-     "13:39",
-     8.105,
-     8.2,
-     8.05,
-     8.1212,
-     4497
-    ],
-    [
-     "13:40",
-     8.065,
-     8.065,
-     8.01,
-     8.03,
-     6415
-    ],
-    [
-     "13:41",
-     8.017,
-     8.0391,
-     7.9018,
-     7.9018,
-     9117
-    ],
-    [
-     "13:42",
-     7.9902,
-     8.05,
-     7.91,
-     8.0299,
-     9279
-    ],
-    [
-     "13:43",
-     7.92,
-     7.9306,
-     7.7502,
-     7.875,
-     11634
-    ],
-    [
-     "13:44",
-     7.85,
-     7.8999,
-     7.74,
-     7.86,
-     8468
-    ],
-    [
-     "13:45",
-     7.8,
-     7.9126,
-     7.7492,
-     7.8501,
-     7888
-    ],
-    [
-     "13:46",
-     7.83,
-     7.83,
-     7.8,
-     7.8001,
-     3226
-    ],
-    [
-     "13:47",
-     7.8077,
-     7.92,
-     7.7601,
-     7.92,
-     1584
-    ],
-    [
-     "13:48",
-     7.89,
-     8.07,
-     7.89,
-     7.9,
-     17741
-    ],
-    [
-     "13:49",
-     7.94,
-     7.94,
-     7.94,
-     7.94,
-     0
-    ]
-   ],
-   "ssr": true,
-   "ssr_motivo": "arrastrado de ayer",
-   "short_pct_float": 3.22,
-   "short_fecha": "2026-11-12",
-   "pais": "United States",
-   "pais_riesgo": false,
-   "split_reciente": [
-    {
-     "fecha": "2026-11-24",
-     "ratio": 0.04
-    }
-   ],
-   "halts_hoy": [
-    {
-     "hora": "12:54:34.766",
-     "codigo": "LUDP",
-     "reanuda": "12:59:34",
-     "direccion": null
-    },
-    {
-     "hora": "12:22:32.063",
-     "codigo": "LUDP",
-     "reanuda": "12:27:32",
-     "direccion": null
-    },
-    {
-     "hora": "12:12:21.876",
-     "codigo": "LUDP",
-     "reanuda": "12:17:21",
-     "direccion": null
-    },
-    {
-     "hora": "11:33:35.366",
-     "codigo": "LUDP",
-     "reanuda": "11:43:35",
-     "direccion": null
-    },
-    {
-     "hora": "11:21:12.623",
-     "codigo": "LUDP",
-     "reanuda": "11:26:12",
-     "direccion": null
-    },
-    {
-     "hora": "11:05:50.230",
-     "codigo": "LUDP",
-     "reanuda": "11:15:51",
-     "direccion": null
-    }
-   ],
-   "noticias": [
-    {
-     "titulo": "Jaguar Health Shares Fall 18.8% Following 109% Rally After Reverse Stock Split",
-     "fecha": "2026-11-25T13:18:17Z",
-     "fuente": "InvestorsHub"
-    },
-    {
-     "titulo": "Top Midday Gainers",
-     "fecha": "2026-11-24T19:20:35Z",
-     "fuente": "MT Newswires"
-    },
-    {
-     "titulo": "Jaguar Health Inc (JAGX) Q3 2026 Earnings Call Highlights: Debt Cut by $10 Million as Rare ...",
-     "fecha": "2026-11-17T21:01:21Z",
-     "fuente": "GuruFocus.com"
-    }
-   ],
-   "noticias_eval": {
-    "estado": "confirmada",
-    "fuentes": [
-     "google",
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": [
-     {
-      "titulo": "Jaguar Health, Inc. Enters Into Amendments to Reduce Warrant Exercise Prices",
-      "fuente": "Fintel",
-      "fecha": "2026-12-04T03:39:56.115826+00:00",
-      "url": "https://www.nasdaq.com/articles/jaguar-health-inc-enters-amendments-reduce-warrant-exercise-prices",
-      "origen": "nasdaq"
-     }
-    ]
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 5.25,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": 5.4726,
-     "fuente": "Nasdaq"
-    },
-    "pm_min": {
-     "precio": 5.0,
-     "fuente": "Nasdaq"
-    },
-    "ayer_max": {
-     "precio": 6.0,
-     "fuente": "vela diaria de Yahoo del 2026-12-03"
-    },
-    "ayer_min": {
-     "precio": 5.25,
-     "fuente": "vela diaria de Yahoo del 2026-12-03"
-    }
-   },
-   "premarket": {
-    "max": 5.4726,
-    "min": 5.0,
-    "vol": 4902,
-    "fuente": "nasdaq"
-   },
-   "spread_pct": 1.74,
-   "sec": {
-    "dil_motivo": [
-     "venta de acciones (424B / 8-K 3.02) en 10 días → VETO",
-     "registro S-1/S-3/F-1/F-3 en 12 meses"
-    ],
-    "veto_venta": true,
-    "veto_quiebra": false,
-    "extranjero": false,
-    "runway_q": 11.5,
-    "caja_periodo": "2026-09-30",
-    "filings_recientes": [
-     {
-      "form": "8-K",
-      "fecha": "2026-12-03",
-      "items": "1.01,3.02,9.01"
-     },
-     {
-      "form": "8-K",
-      "fecha": "2026-11-27",
-      "items": "3.01"
-     },
-     {
-      "form": "8-K",
-      "fecha": "2026-11-20",
-      "items": "3.03,5.03,7.01,9.01"
-     },
-     {
-      "form": "8-K",
-      "fecha": "2026-11-16",
-      "items": "2.02,9.01"
-     },
-     {
-      "form": "424B5",
-      "fecha": "2026-11-09",
-      "items": ""
-     },
-     {
-      "form": "424B3",
-      "fecha": "2026-11-09",
-      "items": ""
-     },
-     {
-      "form": "8-K",
-      "fecha": "2026-11-06",
-      "items": "5.07,7.01,9.01"
-     }
-    ],
-    "estado": "ok",
-    "dil_puntaje": "4/7",
-    "dil_factores_si": [
-     "shelf S-3/F-3 vigente",
-     "venta de acciones en 6 meses",
-     "aviso de la bolsa (8-K 3.01)",
-     "split inverso en 12 meses"
-    ]
-   },
-   "sec_hoy": [],
-   "veto": true,
-   "en_filtro_mesa": true,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 36,
-    "bolsa": "NasdaqCM",
-    "nombre": "Jaguar Health, Inc."
-   },
-   "apto": false,
-   "no_apto_por": [
-    "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.532 M / TradingView None M)",
-    "veto SEC: venta de acciones (424B / 8-K 3.02) en 10 días → VETO"
-   ],
-   "sin_dato_por": [],
-   "cautela": [
-    "dilución media",
-    "SSR activo (no se puede vender en corto a la baja)",
-    "split en los últimos 30 días"
-   ],
-   "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.532 M / TradingView None M) (y 1 motivo(s) más).",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "mensajes_1h": 30,
-    "muestra": 30,
-    "ritmo_normal_h": 43.33,
-    "horas_cubiertas": 0.7,
-    "cambio": null,
-    "saturado": true,
-    "alcistas": 7,
-    "bajistas": 5,
-    "hora_utc": "2026-12-04T18:51:21+00:00"
-   },
-   "short_finra": {
-    "short": 428001,
-    "anterior": 200775,
-    "fecha": "2026-11-13",
-    "dias_cubrir": 1,
-    "fuente": "FINRA (interés en corto consolidado)"
-   }
-  },
-  {
    "ticker": "GSIW",
-   "price": 15.46,
-   "chg": 46.68,
-   "volM": 0.14,
-   "rvol": 8.54,
+   "price": 16.19,
+   "chg": 53.61,
+   "volM": 0.168,
+   "rvol": 10.24,
    "floatM": 1.462,
    "dayHigh": 26.48,
    "dayLow": 9.35,
    "dayHigh_regular": 26.48,
    "dayLow_regular": 9.35,
-   "halt": true,
+   "halt": false,
    "news": false,
    "headline": null,
    "dil": "media",
-   "unsure": [],
-   "rvol_hora": 177.11,
+   "unsure": [
+    "spread_pct"
+   ],
+   "rvol_hora": 212.44,
    "actividad": 0.0,
-   "rotaciones": 0.1,
+   "rotaciones": 0.11,
    "float_muy_bajo": true,
    "float_confianza": "baja",
    "float_motivos": [
@@ -2755,12 +2461,12 @@
     ]
    },
    "nasdaq": {
-    "precio": 16.43,
-    "bid": 15.6,
-    "ask": 17.0,
-    "hora": "Dec 4, 2026 1:49 PM ET"
+    "precio": 16.19,
+    "bid": 16.2,
+    "ask": 16.2,
+    "hora": "Dec 4, 2026 1:59 PM ET"
    },
-   "precio_cuadra": false,
+   "precio_cuadra": true,
    "acciones_portada_sec": {
     "valor": 15625000,
     "fecha": "2025-03-31",
@@ -2772,51 +2478,11 @@
      "ratio": 0.005
     }
    ],
-   "hod_dist_pct": -41.62,
-   "vwap": 19.7652,
-   "sobre_vwap_pct": -21.78,
-   "surge5m": -15.06,
+   "hod_dist_pct": -38.86,
+   "vwap": 19.1563,
+   "sobre_vwap_pct": -15.48,
+   "surge5m": -1.46,
    "velas15": [
-    [
-     "13:11",
-     17.0,
-     18.14,
-     17.0,
-     18.14,
-     10474
-    ],
-    [
-     "13:12",
-     18.7,
-     18.7,
-     18.7,
-     18.7,
-     872
-    ],
-    [
-     "13:17",
-     19.5,
-     21.44,
-     19.5,
-     20.2201,
-     10104
-    ],
-    [
-     "13:18",
-     20.03,
-     20.03,
-     18.49,
-     18.49,
-     5751
-    ],
-    [
-     "13:29",
-     18.49,
-     19.51,
-     18.49,
-     19.5,
-     7153
-    ],
     [
      "13:30",
      20.8,
@@ -2891,10 +2557,50 @@
     ],
     [
      "13:49",
+     15.46,
+     17.0099,
+     15.46,
      16.43,
-     16.43,
-     16.43,
-     16.43,
+     6942
+    ],
+    [
+     "13:50",
+     15.0,
+     15.5154,
+     14.69,
+     15.5154,
+     6412
+    ],
+    [
+     "13:51",
+     15.59,
+     15.59,
+     14.697,
+     14.697,
+     2736
+    ],
+    [
+     "13:52",
+     15.52,
+     15.58,
+     14.01,
+     14.02,
+     4819
+    ],
+    [
+     "13:57",
+     14.99,
+     14.99,
+     14.9865,
+     14.9865,
+     1244
+    ],
+    [
+     "13:58",
+     16.19,
+     16.19,
+     16.19,
+     16.19,
      0
     ]
    ],
@@ -2907,9 +2613,15 @@
    "split_reciente": [],
    "halts_hoy": [
     {
+     "hora": "13:52:52.650",
+     "codigo": "LUDP",
+     "reanuda": "13:57:52",
+     "direccion": null
+    },
+    {
      "hora": "13:44:10.230",
      "codigo": "LUDP",
-     "reanuda": null,
+     "reanuda": "13:49:10",
      "direccion": null
     },
     {
@@ -3018,7 +2730,7 @@
     }
    },
    "premarket": null,
-   "spread_pct": 8.59,
+   "spread_pct": null,
    "sec": {
     "dil_motivo": [
      "emisor extranjero: información limitada (no presenta 8-K)"
@@ -3048,25 +2760,23 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 54,
+    "edad_s": 25,
     "bolsa": "NasdaqCM",
     "nombre": "Garden Stage Limited"
    },
    "apto": false,
    "no_apto_por": [
-    "en pausa ahora",
-    "pausa reanudada hace 6 min",
-    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "spread 8.59% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "pausa reanudada hace 2 min",
+    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)"
    ],
    "sin_dato_por": [],
    "cautela": [
     "dilución media",
     "SSR activo (no se puede vender en corto a la baja)",
     "país de riesgo (Hong Kong)",
-    "precio de Yahoo y Nasdaq difieren más de 3% (Yahoo 15.46, Nasdaq 16.43)"
+    "spread desconocido (Nasdaq no respondió)"
    ],
-   "lectura": "NO APTA: en pausa ahora (y 3 motivo(s) más).",
+   "lectura": "NO APTA: pausa reanudada hace 2 min (y 1 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
     "mensajes_1h": 9,
@@ -3088,11 +2798,323 @@
    }
   },
   {
+   "ticker": "EHGO",
+   "price": 2.8189,
+   "chg": 44.65,
+   "volM": 35.202,
+   "rvol": 72.38,
+   "floatM": 0.339,
+   "dayHigh": 5.29,
+   "dayLow": 1.99,
+   "dayHigh_regular": 4.4699,
+   "dayLow_regular": 2.72,
+   "halt": false,
+   "news": true,
+   "headline": "Eshallgo Secures Exclusive North American Distribution Partnership With Zhongshan Senwei",
+   "dil": "alta",
+   "unsure": [
+    "floatM"
+   ],
+   "rvol_hora": 1739.86,
+   "actividad": 0.0,
+   "rotaciones": 103.91,
+   "float_muy_bajo": true,
+   "float_confianza": "baja",
+   "float_motivos": [
+    "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
+    "2 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-10-21)"
+   ],
+   "float_cruce": {
+    "yahoo_M": 0.339,
+    "tradingview_M": null,
+    "sec_portada": null,
+    "chequeo_sec": "baja",
+    "motivos_sec": [
+     "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
+     "2 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-10-21)"
+    ],
+    "estado": "una_fuente",
+    "rango_M": [
+     0.339,
+     0.339
+    ]
+   },
+   "nasdaq": {
+    "precio": 2.8106,
+    "bid": 2.79,
+    "ask": 2.95,
+    "hora": "Dec 4, 2026 1:59 PM ET"
+   },
+   "precio_cuadra": true,
+   "acciones_portada_sec": null,
+   "split_inverso_12m": [
+    {
+     "fecha": "2026-04-20",
+     "ratio": 0.0625
+    },
+    {
+     "fecha": "2026-10-21",
+     "ratio": 0.2
+    }
+   ],
+   "hod_dist_pct": -46.71,
+   "vwap": 3.6966,
+   "sobre_vwap_pct": -23.74,
+   "surge5m": -1.04,
+   "velas15": [
+    [
+     "13:45",
+     2.955,
+     3.0,
+     2.955,
+     3.0,
+     4231
+    ],
+    [
+     "13:46",
+     2.98,
+     2.9996,
+     2.97,
+     2.9806,
+     6309
+    ],
+    [
+     "13:47",
+     2.9741,
+     2.9741,
+     2.9363,
+     2.9363,
+     7253
+    ],
+    [
+     "13:48",
+     2.9462,
+     2.97,
+     2.9462,
+     2.97,
+     911
+    ],
+    [
+     "13:49",
+     2.9598,
+     2.99,
+     2.95,
+     2.9849,
+     7210
+    ],
+    [
+     "13:50",
+     2.9775,
+     3.0,
+     2.9775,
+     3.0,
+     5756
+    ],
+    [
+     "13:51",
+     2.9896,
+     2.9899,
+     2.98,
+     2.9899,
+     3090
+    ],
+    [
+     "13:52",
+     2.95,
+     2.97,
+     2.95,
+     2.9507,
+     4852
+    ],
+    [
+     "13:53",
+     2.9699,
+     2.97,
+     2.72,
+     2.8001,
+     68098
+    ],
+    [
+     "13:54",
+     2.7302,
+     2.84,
+     2.73,
+     2.84,
+     20908
+    ],
+    [
+     "13:55",
+     2.84,
+     2.92,
+     2.8101,
+     2.8999,
+     8600
+    ],
+    [
+     "13:56",
+     2.9,
+     2.9,
+     2.8106,
+     2.83,
+     9168
+    ],
+    [
+     "13:57",
+     2.81,
+     2.845,
+     2.7901,
+     2.84,
+     6670
+    ],
+    [
+     "13:58",
+     2.83,
+     2.83,
+     2.8103,
+     2.8189,
+     2019
+    ],
+    [
+     "13:59",
+     2.8106,
+     2.8106,
+     2.8106,
+     2.8106,
+     0
+    ]
+   ],
+   "ssr": false,
+   "ssr_motivo": null,
+   "short_pct_float": 2.91,
+   "short_fecha": "2026-11-12",
+   "pais": "China",
+   "pais_riesgo": true,
+   "split_reciente": [],
+   "halts_hoy": [],
+   "noticias": [
+    {
+     "titulo": "Eshallgo Secures Exclusive North American Distribution Partnership With Zhongshan Senwei",
+     "fecha": "2026-08-19T14:33:50Z",
+     "fuente": "InvestorsHub"
+    },
+    {
+     "titulo": "Eshallgo Locks Up Exclusive North America Rights For Chinese Printing Supplies Maker",
+     "fecha": "2026-08-19T12:13:46Z",
+     "fuente": "Benzinga"
+    }
+   ],
+   "noticias_eval": {
+    "estado": "no_encontrada",
+    "fuentes": [
+     "google",
+     "nasdaq",
+     "yahoo"
+    ],
+    "validas": []
+   },
+   "niveles": {
+    "cierre_ayer": {
+     "precio": 1.95,
+     "fuente": "Yahoo (cierre anterior oficial)"
+    },
+    "pm_max": {
+     "precio": 5.29,
+     "fuente": "Nasdaq"
+    },
+    "pm_min": {
+     "precio": 1.99,
+     "fuente": "Nasdaq"
+    },
+    "ayer_max": {
+     "precio": 2.1,
+     "fuente": "vela diaria de Yahoo del 2026-12-03"
+    },
+    "ayer_min": {
+     "precio": 1.61,
+     "fuente": "vela diaria de Yahoo del 2026-12-03"
+    }
+   },
+   "premarket": {
+    "max": 5.29,
+    "min": 1.99,
+    "vol": 21980470,
+    "fuente": "nasdaq"
+   },
+   "spread_pct": 5.57,
+   "sec": {
+    "dil_motivo": [
+     "registro S-1/S-3/F-1/F-3 en 12 meses",
+     "autonomía de caja 2.7 trimestres (sustituto de going concern; dato al 2026-03-31)",
+     "emisor extranjero: información limitada (no presenta 8-K)"
+    ],
+    "veto_venta": false,
+    "veto_quiebra": false,
+    "extranjero": true,
+    "runway_q": 2.7,
+    "caja_periodo": "2026-03-31",
+    "filings_recientes": [],
+    "estado": "ok",
+    "dil_puntaje": "4/7",
+    "dil_factores_si": [
+     "caja para menos de 4 trimestres",
+     "shelf S-3/F-3 vigente",
+     "venta de acciones en 6 meses",
+     "split inverso en 12 meses"
+    ]
+   },
+   "sec_hoy": [],
+   "veto": false,
+   "en_filtro_mesa": true,
+   "calc": [
+    "vwap",
+    "surge5m",
+    "actividad",
+    "rvol_hora",
+    "ssr"
+   ],
+   "meta": {
+    "src": "yahoo-gratis",
+    "edad_s": 20,
+    "bolsa": "NasdaqCM",
+    "nombre": "Eshallgo Inc."
+   },
+   "apto": false,
+   "no_apto_por": [
+    "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.339 M / TradingView None M)",
+    "dilución alta según la SEC",
+    "spread 5.57% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+   ],
+   "sin_dato_por": [],
+   "cautela": [
+    "país de riesgo (China)"
+   ],
+   "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.339 M / TradingView None M) (y 2 motivo(s) más).",
+   "stocktwits": {
+    "fuente": "StockTwits",
+    "mensajes_1h": 7,
+    "muestra": 30,
+    "ritmo_normal_h": 8.03,
+    "horas_cubiertas": 3.7,
+    "cambio": 0.87,
+    "saturado": false,
+    "alcistas": 17,
+    "bajistas": 0,
+    "hora_utc": "2026-12-04T19:00:19+00:00"
+   },
+   "short_finra": {
+    "short": 31969,
+    "anterior": 20329,
+    "fecha": "2026-11-13",
+    "dias_cubrir": 1,
+    "fuente": "FINRA (interés en corto consolidado)"
+   }
+  },
+  {
    "ticker": "SXTC",
-   "price": 4.38,
-   "chg": 41.29,
-   "volM": 21.655,
-   "rvol": 72.24,
+   "price": 4.3204,
+   "chg": 39.37,
+   "volM": 21.74,
+   "rvol": 72.52,
    "floatM": 0.268,
    "dayHigh": 6.44,
    "dayLow": 3.35,
@@ -3105,9 +3127,9 @@
    "unsure": [
     "floatM"
    ],
-   "rvol_hora": 507.21,
-   "actividad": 0.07,
-   "rotaciones": 80.74,
+   "rvol_hora": 490.41,
+   "actividad": 0.0,
+   "rotaciones": 81.06,
    "float_muy_bajo": true,
    "float_confianza": "baja",
    "float_motivos": [
@@ -3134,10 +3156,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 4.355,
-    "bid": 4.32,
-    "ask": 4.4,
-    "hora": "Dec 4, 2026 1:50 PM ET"
+    "precio": 4.27,
+    "bid": 4.2,
+    "ask": 4.39,
+    "hora": "Dec 4, 2026 1:59 PM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -3159,91 +3181,11 @@
      "ratio": 0.01
     }
    ],
-   "hod_dist_pct": -31.99,
-   "vwap": 4.9341,
-   "sobre_vwap_pct": -11.23,
-   "surge5m": -2.46,
+   "hod_dist_pct": -32.91,
+   "vwap": 4.9318,
+   "sobre_vwap_pct": -12.4,
+   "surge5m": -0.23,
    "velas15": [
-    [
-     "13:35",
-     4.73,
-     4.77,
-     4.73,
-     4.76,
-     3565
-    ],
-    [
-     "13:36",
-     4.77,
-     4.77,
-     4.7,
-     4.77,
-     1498
-    ],
-    [
-     "13:37",
-     4.76,
-     4.76,
-     4.7599,
-     4.7599,
-     689
-    ],
-    [
-     "13:38",
-     4.78,
-     4.7999,
-     4.7373,
-     4.78,
-     1988
-    ],
-    [
-     "13:39",
-     4.74,
-     4.75,
-     4.5801,
-     4.625,
-     14238
-    ],
-    [
-     "13:40",
-     4.6262,
-     4.6485,
-     4.605,
-     4.605,
-     2583
-    ],
-    [
-     "13:41",
-     4.625,
-     4.65,
-     4.53,
-     4.5399,
-     13196
-    ],
-    [
-     "13:42",
-     4.5399,
-     4.58,
-     4.52,
-     4.55,
-     6932
-    ],
-    [
-     "13:43",
-     4.53,
-     4.5801,
-     4.3006,
-     4.3399,
-     29866
-    ],
-    [
-     "13:44",
-     4.37,
-     4.4799,
-     4.3201,
-     4.43,
-     22063
-    ],
     [
      "13:45",
      4.48,
@@ -3283,6 +3225,86 @@
      4.321,
      4.321,
      5786
+    ],
+    [
+     "13:50",
+     4.355,
+     4.355,
+     4.2517,
+     4.2517,
+     14537
+    ],
+    [
+     "13:51",
+     4.27,
+     4.3475,
+     4.26,
+     4.2995,
+     8088
+    ],
+    [
+     "13:52",
+     4.28,
+     4.3399,
+     4.28,
+     4.3399,
+     8603
+    ],
+    [
+     "13:53",
+     4.3,
+     4.303,
+     4.26,
+     4.2601,
+     7780
+    ],
+    [
+     "13:54",
+     4.27,
+     4.3,
+     4.2601,
+     4.28,
+     6846
+    ],
+    [
+     "13:55",
+     4.3099,
+     4.33,
+     4.281,
+     4.31,
+     9681
+    ],
+    [
+     "13:56",
+     4.31,
+     4.42,
+     4.2701,
+     4.3406,
+     11646
+    ],
+    [
+     "13:57",
+     4.4699,
+     4.4699,
+     4.26,
+     4.3,
+     9712
+    ],
+    [
+     "13:58",
+     4.3,
+     4.32,
+     4.3,
+     4.31,
+     2205
+    ],
+    [
+     "13:59",
+     4.27,
+     4.27,
+     4.27,
+     4.27,
+     0
     ]
    ],
    "ssr": false,
@@ -3347,7 +3369,7 @@
     "vol": 12401109,
     "fuente": "nasdaq"
    },
-   "spread_pct": 1.83,
+   "spread_pct": 4.42,
    "sec": {
     "dil_motivo": [
      "venta de acciones en 90 días",
@@ -3381,20 +3403,21 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 71,
+    "edad_s": 18,
     "bolsa": "NasdaqCM",
     "nombre": "China SXT Pharmaceuticals, Inc."
    },
    "apto": false,
    "no_apto_por": [
-    "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.268 M / TradingView None M)"
+    "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.268 M / TradingView None M)",
+    "spread 4.42% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
    ],
    "sin_dato_por": [],
    "cautela": [
     "dilución media",
     "país de riesgo (China)"
    ],
-   "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.268 M / TradingView None M)",
+   "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.268 M / TradingView None M) (y 1 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
     "mensajes_1h": 5,
@@ -3418,9 +3441,9 @@
   {
    "ticker": "ELPW",
    "price": 1.06,
-   "chg": 36.42,
-   "volM": 40.698,
-   "rvol": 17.74,
+   "chg": 36.66,
+   "volM": 40.824,
+   "rvol": 17.79,
    "floatM": 0.147,
    "dayHigh": 1.49,
    "dayLow": 0.7025,
@@ -3433,9 +3456,9 @@
    "unsure": [
     "floatM"
    ],
-   "rvol_hora": 23.82,
+   "rvol_hora": 23.76,
    "actividad": 0.0,
-   "rotaciones": 277.05,
+   "rotaciones": 277.91,
    "float_muy_bajo": true,
    "float_confianza": "baja",
    "float_motivos": [
@@ -3462,10 +3485,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 1.06,
+    "precio": 1.055,
     "bid": 1.05,
     "ask": 1.06,
-    "hora": "Dec 4, 2026 1:50 PM ET"
+    "hora": "Dec 4, 2026 1:59 PM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -3490,80 +3513,8 @@
    "hod_dist_pct": -28.86,
    "vwap": 1.0613,
    "sobre_vwap_pct": -0.12,
-   "surge5m": 1.43,
+   "surge5m": -1.42,
    "velas15": [
-    [
-     "13:36",
-     1.045,
-     1.06,
-     1.04,
-     1.05,
-     35344
-    ],
-    [
-     "13:37",
-     1.06,
-     1.0601,
-     1.0,
-     1.038,
-     121598
-    ],
-    [
-     "13:38",
-     1.04,
-     1.05,
-     1.0399,
-     1.04,
-     11097
-    ],
-    [
-     "13:39",
-     1.04,
-     1.06,
-     1.04,
-     1.04,
-     13551
-    ],
-    [
-     "13:40",
-     1.05,
-     1.05,
-     1.03,
-     1.03,
-     26400
-    ],
-    [
-     "13:41",
-     1.0302,
-     1.05,
-     1.03,
-     1.0401,
-     22725
-    ],
-    [
-     "13:42",
-     1.05,
-     1.06,
-     1.05,
-     1.05,
-     19573
-    ],
-    [
-     "13:43",
-     1.0469,
-     1.05,
-     1.04,
-     1.045,
-     6293
-    ],
-    [
-     "13:44",
-     1.045,
-     1.045,
-     1.04,
-     1.04,
-     5064
-    ],
     [
      "13:45",
      1.04,
@@ -3606,6 +3557,78 @@
     ],
     [
      "13:50",
+     1.05,
+     1.06,
+     1.05,
+     1.0599,
+     8024
+    ],
+    [
+     "13:51",
+     1.055,
+     1.08,
+     1.055,
+     1.0683,
+     35902
+    ],
+    [
+     "13:52",
+     1.0697,
+     1.07,
+     1.06,
+     1.06,
+     3304
+    ],
+    [
+     "13:53",
+     1.06,
+     1.065,
+     1.055,
+     1.055,
+     2780
+    ],
+    [
+     "13:54",
+     1.06,
+     1.08,
+     1.0598,
+     1.0702,
+     20584
+    ],
+    [
+     "13:55",
+     1.0799,
+     1.08,
+     1.0701,
+     1.0799,
+     18779
+    ],
+    [
+     "13:56",
+     1.0798,
+     1.0798,
+     1.07,
+     1.0701,
+     6569
+    ],
+    [
+     "13:57",
+     1.08,
+     1.08,
+     1.0701,
+     1.08,
+     10032
+    ],
+    [
+     "13:58",
+     1.075,
+     1.08,
+     1.055,
+     1.055,
+     19175
+    ],
+    [
+     "13:59",
      1.055,
      1.055,
      1.055,
@@ -3752,7 +3775,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 61,
+    "edad_s": 17,
     "bolsa": "NasdaqCM",
     "nombre": "Elong Power Holding Limited"
    },
@@ -3789,10 +3812,10 @@
   },
   {
    "ticker": "DPU",
-   "price": 1.0899,
-   "chg": 33.66,
-   "volM": 25.094,
-   "rvol": 47.42,
+   "price": 1.09,
+   "chg": 33.27,
+   "volM": 25.136,
+   "rvol": 47.5,
    "floatM": null,
    "dayHigh": 1.89,
    "dayLow": 0.787,
@@ -3805,8 +3828,8 @@
    "unsure": [
     "floatM"
    ],
-   "rvol_hora": 768.01,
-   "actividad": 0.04,
+   "rvol_hora": 733.35,
+   "actividad": 0.0,
    "rotaciones": null,
    "float_muy_bajo": false,
    "float_confianza": "sin_dato",
@@ -3828,83 +3851,19 @@
     ]
    },
    "nasdaq": {
-    "precio": 1.0701,
-    "bid": 1.07,
-    "ask": 1.09,
-    "hora": "Dec 4, 2026 1:50 PM ET"
+    "precio": 1.08,
+    "bid": 1.08,
+    "ask": 1.12,
+    "hora": "Dec 4, 2026 1:59 PM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": null,
    "split_inverso_12m": [],
    "hod_dist_pct": -42.33,
-   "vwap": 1.0004,
+   "vwap": 1.0005,
    "sobre_vwap_pct": 8.94,
-   "surge5m": 3.81,
+   "surge5m": 1.05,
    "velas15": [
-    [
-     "13:31",
-     1.06,
-     1.06,
-     1.06,
-     1.06,
-     362
-    ],
-    [
-     "13:32",
-     1.07,
-     1.08,
-     1.07,
-     1.0727,
-     1024
-    ],
-    [
-     "13:33",
-     1.07,
-     1.07,
-     1.07,
-     1.07,
-     3034
-    ],
-    [
-     "13:34",
-     1.07,
-     1.07,
-     1.06,
-     1.06,
-     1095
-    ],
-    [
-     "13:35",
-     1.06,
-     1.06,
-     1.06,
-     1.06,
-     323
-    ],
-    [
-     "13:36",
-     1.06,
-     1.06,
-     1.06,
-     1.06,
-     3535
-    ],
-    [
-     "13:37",
-     1.044,
-     1.07,
-     1.044,
-     1.06,
-     4916
-    ],
-    [
-     "13:38",
-     1.07,
-     1.0816,
-     1.0685,
-     1.0685,
-     12308
-    ],
     [
      "13:41",
      1.07,
@@ -3960,6 +3919,70 @@
      1.08,
      1.09,
      3853
+    ],
+    [
+     "13:50",
+     1.09,
+     1.09,
+     1.0701,
+     1.0899,
+     2350
+    ],
+    [
+     "13:51",
+     1.08,
+     1.08,
+     1.07,
+     1.07,
+     9788
+    ],
+    [
+     "13:53",
+     1.0589,
+     1.0688,
+     1.0586,
+     1.0688,
+     1032
+    ],
+    [
+     "13:54",
+     1.065,
+     1.09,
+     1.065,
+     1.09,
+     6790
+    ],
+    [
+     "13:55",
+     1.09,
+     1.0939,
+     1.06,
+     1.08,
+     7306
+    ],
+    [
+     "13:57",
+     1.09,
+     1.11,
+     1.09,
+     1.1,
+     8604
+    ],
+    [
+     "13:58",
+     1.08,
+     1.09,
+     1.08,
+     1.09,
+     4275
+    ],
+    [
+     "13:59",
+     1.08,
+     1.08,
+     1.08,
+     1.08,
+     0
     ]
    ],
    "ssr": false,
@@ -4008,7 +4031,7 @@
     "vol": 21095358,
     "fuente": "nasdaq"
    },
-   "spread_pct": 1.85,
+   "spread_pct": 3.64,
    "sec": {
     "dil_motivo": [
      "emisor extranjero: información limitada (no presenta 8-K)"
@@ -4037,28 +4060,30 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 70,
+    "edad_s": 31,
     "bolsa": "NasdaqCM",
     "nombre": "DB Commodity Long ETN"
    },
-   "apto": true,
-   "no_apto_por": [],
+   "apto": false,
+   "no_apto_por": [
+    "spread 3.64% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+   ],
    "sin_dato_por": [],
    "cautela": [
     "float de una sola fuente (Yahoo None M / TradingView 2.673 M; Yahoo no informa float)"
    ],
-   "lectura": "APTA para evaluar con las reglas de la Mesa.",
+   "lectura": "NO APTA: spread 3.64% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado",
    "stocktwits": {
     "fuente": "StockTwits",
-    "mensajes_1h": 2,
+    "mensajes_1h": 0,
     "muestra": 30,
     "ritmo_normal_h": 0.06,
-    "horas_cubiertas": 501.4,
-    "cambio": 33.43,
+    "horas_cubiertas": 501.7,
+    "cambio": 0.0,
     "saturado": false,
     "alcistas": 10,
     "bajistas": 0,
-    "hora_utc": "2026-12-04T18:41:16+00:00"
+    "hora_utc": "2026-12-04T19:00:19+00:00"
    },
    "short_finra": {
     "short": 190154,
@@ -4069,11 +4094,323 @@
    }
   },
   {
+   "ticker": "OXBR",
+   "price": 1.085,
+   "chg": 31.29,
+   "volM": 0.313,
+   "rvol": 0.5,
+   "floatM": 7.123,
+   "dayHigh": 1.0985,
+   "dayLow": 0.7563,
+   "dayHigh_regular": 1.0985,
+   "dayLow_regular": 0.7563,
+   "halt": false,
+   "news": true,
+   "headline": "Oxbridge Re Shares Fall Nearly 12% After Q3 Revenue Misses Estimates Despite In-Line Loss",
+   "dil": "media",
+   "unsure": [],
+   "rvol_hora": 0.12,
+   "actividad": 0.0,
+   "rotaciones": 0.04,
+   "float_muy_bajo": false,
+   "float_confianza": "alta",
+   "float_motivos": [
+    "EE.UU., float ≤ acciones de portada SEC (8,178,577 al 2026-11-09, 10-Q)"
+   ],
+   "float_cruce": {
+    "yahoo_M": 7.123,
+    "tradingview_M": 7.118,
+    "sec_portada": {
+     "valor": 8178577,
+     "fecha": "2026-11-09",
+     "form": "10-Q"
+    },
+    "chequeo_sec": "alta",
+    "motivos_sec": [
+     "EE.UU., float ≤ acciones de portada SEC (8,178,577 al 2026-11-09, 10-Q)"
+    ],
+    "estado": "confirmado",
+    "rango_M": [
+     7.118,
+     7.123
+    ]
+   },
+   "nasdaq": {
+    "precio": 1.0896,
+    "bid": 1.08,
+    "ask": 1.09,
+    "hora": "Dec 4, 2026 1:59 PM ET"
+   },
+   "precio_cuadra": true,
+   "acciones_portada_sec": {
+    "valor": 8178577,
+    "fecha": "2026-11-09",
+    "form": "10-Q"
+   },
+   "split_inverso_12m": [],
+   "hod_dist_pct": -1.23,
+   "vwap": 0.921,
+   "sobre_vwap_pct": 17.81,
+   "surge5m": 0.88,
+   "velas15": [
+    [
+     "13:44",
+     1.01,
+     1.01,
+     1.01,
+     1.01,
+     101
+    ],
+    [
+     "13:45",
+     1.02,
+     1.02,
+     1.02,
+     1.02,
+     866
+    ],
+    [
+     "13:47",
+     1.01,
+     1.08,
+     1.01,
+     1.07,
+     5725
+    ],
+    [
+     "13:48",
+     1.08,
+     1.08,
+     1.06,
+     1.06,
+     1224
+    ],
+    [
+     "13:49",
+     1.0419,
+     1.0985,
+     1.0419,
+     1.065,
+     5466
+    ],
+    [
+     "13:50",
+     1.0878,
+     1.09,
+     1.08,
+     1.09,
+     4395
+    ],
+    [
+     "13:51",
+     1.09,
+     1.09,
+     1.07,
+     1.0797,
+     7004
+    ],
+    [
+     "13:52",
+     1.0704,
+     1.08,
+     1.055,
+     1.055,
+     7896
+    ],
+    [
+     "13:53",
+     1.08,
+     1.08,
+     1.08,
+     1.08,
+     559
+    ],
+    [
+     "13:54",
+     1.08,
+     1.09,
+     1.0723,
+     1.0801,
+     3203
+    ],
+    [
+     "13:55",
+     1.0712,
+     1.08,
+     1.0712,
+     1.08,
+     5378
+    ],
+    [
+     "13:56",
+     1.0798,
+     1.09,
+     1.07,
+     1.09,
+     5330
+    ],
+    [
+     "13:57",
+     1.0899,
+     1.0899,
+     1.0888,
+     1.0888,
+     2071
+    ],
+    [
+     "13:58",
+     1.085,
+     1.09,
+     1.085,
+     1.085,
+     5436
+    ],
+    [
+     "13:59",
+     1.0896,
+     1.0896,
+     1.0896,
+     1.0896,
+     0
+    ]
+   ],
+   "ssr": true,
+   "ssr_motivo": "arrastrado de ayer",
+   "short_pct_float": 0.67,
+   "short_fecha": "2026-11-12",
+   "pais": "Cayman Islands",
+   "pais_riesgo": false,
+   "split_reciente": [],
+   "halts_hoy": [],
+   "noticias": [
+    {
+     "titulo": "Oxbridge Re Shares Fall Nearly 12% After Q3 Revenue Misses Estimates Despite In-Line Loss",
+     "fecha": "2026-11-10T13:00:23Z",
+     "fuente": "InvestorsHub"
+    },
+    {
+     "titulo": "Oxbridge Re Holdings Limited Q3 2026 Earnings Call Summary",
+     "fecha": "2026-11-10T03:23:37Z",
+     "fuente": "Moby"
+    },
+    {
+     "titulo": "Oxbridge Re Holdings Limited (OXBR) Reports Q3 Loss, Lags Revenue Estimates",
+     "fecha": "2026-11-09T22:35:07Z",
+     "fuente": "Zacks"
+    }
+   ],
+   "noticias_eval": {
+    "estado": "no_encontrada",
+    "fuentes": [
+     "google",
+     "nasdaq",
+     "yahoo"
+    ],
+    "validas": []
+   },
+   "niveles": {
+    "cierre_ayer": {
+     "precio": 0.8252,
+     "fuente": "Yahoo (cierre anterior oficial)"
+    },
+    "pm_max": {
+     "precio": 0.8267,
+     "fuente": "Nasdaq"
+    },
+    "pm_min": {
+     "precio": 0.7566,
+     "fuente": "Nasdaq"
+    },
+    "ayer_max": {
+     "precio": 0.85,
+     "fuente": "vela diaria de Yahoo del 2026-12-03"
+    },
+    "ayer_min": {
+     "precio": 0.62,
+     "fuente": "vela diaria de Yahoo del 2026-12-03"
+    }
+   },
+   "premarket": {
+    "max": 0.8267,
+    "min": 0.7566,
+    "vol": 14231,
+    "fuente": "nasdaq"
+   },
+   "spread_pct": 0.92,
+   "sec": {
+    "dil_motivo": [],
+    "veto_venta": false,
+    "veto_quiebra": false,
+    "extranjero": false,
+    "runway_q": 33.2,
+    "caja_periodo": "2026-09-30",
+    "filings_recientes": [
+     {
+      "form": "8-K",
+      "fecha": "2026-11-09",
+      "items": "2.02,9.01"
+     }
+    ],
+    "estado": "ok",
+    "dil_puntaje": "3/7",
+    "dil_factores_si": [
+     "shelf S-3/F-3 vigente",
+     "venta de acciones en 6 meses",
+     "deuda convertible"
+    ]
+   },
+   "sec_hoy": [],
+   "veto": false,
+   "en_filtro_mesa": false,
+   "calc": [
+    "vwap",
+    "surge5m",
+    "actividad",
+    "rvol_hora",
+    "ssr"
+   ],
+   "meta": {
+    "src": "yahoo-gratis",
+    "edad_s": 35,
+    "bolsa": "NasdaqCM",
+    "nombre": "Oxbridge Re Holdings Limited"
+   },
+   "apto": false,
+   "no_apto_por": [
+    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)"
+   ],
+   "sin_dato_por": [],
+   "cautela": [
+    "dilución media",
+    "SSR activo (no se puede vender en corto a la baja)"
+   ],
+   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
+   "stocktwits": {
+    "fuente": "StockTwits",
+    "mensajes_1h": 6,
+    "muestra": 30,
+    "ritmo_normal_h": 1.2,
+    "horas_cubiertas": 25.1,
+    "cambio": 5.02,
+    "saturado": false,
+    "alcistas": 13,
+    "bajistas": 1,
+    "hora_utc": "2026-12-04T18:51:21+00:00"
+   },
+   "short_finra": {
+    "short": 47693,
+    "anterior": 52742,
+    "fecha": "2026-11-13",
+    "dias_cubrir": 5.61,
+    "fuente": "FINRA (interés en corto consolidado)"
+   }
+  },
+  {
    "ticker": "HIHO",
-   "price": 0.8755,
-   "chg": 28.73,
-   "volM": 11.124,
-   "rvol": 3.92,
+   "price": 0.8789,
+   "chg": 29.23,
+   "volM": 11.164,
+   "rvol": 3.93,
    "floatM": 2.967,
    "dayHigh": 0.92,
    "dayLow": 0.66,
@@ -4084,9 +4421,9 @@
    "headline": "Highway Holdings Regains Nasdaq Minimum Bid-Price Compliance",
    "dil": "baja",
    "unsure": [],
-   "rvol_hora": 26.28,
+   "rvol_hora": 26.18,
    "actividad": 0.0,
-   "rotaciones": 3.75,
+   "rotaciones": 3.76,
    "float_muy_bajo": false,
    "float_confianza": "baja",
    "float_motivos": [
@@ -4111,10 +4448,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 0.88,
-    "bid": 0.862,
-    "ask": 0.8888,
-    "hora": "Dec 4, 2026 1:50 PM ET"
+    "precio": 0.8789,
+    "bid": 0.8737,
+    "ask": 0.9001,
+    "hora": "Dec 4, 2026 1:59 PM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -4123,83 +4460,11 @@
     "form": "20-F"
    },
    "split_inverso_12m": [],
-   "hod_dist_pct": -4.84,
-   "vwap": 0.7771,
-   "sobre_vwap_pct": 12.66,
-   "surge5m": -0.53,
+   "hod_dist_pct": -4.47,
+   "vwap": 0.7774,
+   "sobre_vwap_pct": 13.05,
+   "surge5m": -0.95,
    "velas15": [
-    [
-     "13:36",
-     0.9005,
-     0.9032,
-     0.8906,
-     0.8906,
-     9574
-    ],
-    [
-     "13:37",
-     0.8906,
-     0.8918,
-     0.882,
-     0.887,
-     21382
-    ],
-    [
-     "13:38",
-     0.8879,
-     0.8953,
-     0.882,
-     0.882,
-     27915
-    ],
-    [
-     "13:39",
-     0.882,
-     0.892,
-     0.8624,
-     0.8872,
-     46168
-    ],
-    [
-     "13:40",
-     0.8904,
-     0.8923,
-     0.8863,
-     0.8863,
-     2768
-    ],
-    [
-     "13:41",
-     0.892,
-     0.8933,
-     0.8685,
-     0.8739,
-     41389
-    ],
-    [
-     "13:42",
-     0.8863,
-     0.8871,
-     0.881,
-     0.881,
-     5952
-    ],
-    [
-     "13:43",
-     0.881,
-     0.8871,
-     0.8708,
-     0.88,
-     14028
-    ],
-    [
-     "13:44",
-     0.8882,
-     0.8882,
-     0.8879,
-     0.8879,
-     3617
-    ],
     [
      "13:45",
      0.8793,
@@ -4242,10 +4507,82 @@
     ],
     [
      "13:50",
+     0.8786,
      0.88,
-     0.88,
-     0.88,
-     0.88,
+     0.871,
+     0.871,
+     4438
+    ],
+    [
+     "13:51",
+     0.885,
+     0.885,
+     0.871,
+     0.8844,
+     3282
+    ],
+    [
+     "13:52",
+     0.885,
+     0.885,
+     0.8782,
+     0.8839,
+     1033
+    ],
+    [
+     "13:53",
+     0.8844,
+     0.8844,
+     0.8819,
+     0.8844,
+     1394
+    ],
+    [
+     "13:54",
+     0.883,
+     0.8878,
+     0.883,
+     0.8874,
+     11270
+    ],
+    [
+     "13:55",
+     0.8857,
+     0.8857,
+     0.8857,
+     0.8857,
+     1797
+    ],
+    [
+     "13:56",
+     0.883,
+     0.883,
+     0.862,
+     0.8621,
+     7913
+    ],
+    [
+     "13:57",
+     0.8751,
+     0.8789,
+     0.873,
+     0.8759,
+     3748
+    ],
+    [
+     "13:58",
+     0.873,
+     0.89,
+     0.873,
+     0.8789,
+     2955
+    ],
+    [
+     "13:59",
+     0.8789,
+     0.8789,
+     0.8789,
+     0.8789,
      0
     ]
    ],
@@ -4333,7 +4670,7 @@
     "vol": 7997396,
     "fuente": "nasdaq"
    },
-   "spread_pct": 3.06,
+   "spread_pct": 2.98,
    "sec": {
     "dil_motivo": [
      "emisor extranjero: información limitada (no presenta 8-K)"
@@ -4360,31 +4697,30 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 97,
+    "edad_s": 40,
     "bolsa": "NasdaqCM",
     "nombre": "Highway Holdings Limited"
    },
    "apto": false,
    "no_apto_por": [
-    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "spread 3.06% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)"
    ],
    "sin_dato_por": [],
    "cautela": [
     "país de riesgo (Hong Kong)"
    ],
-   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 1 motivo(s) más).",
+   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
    "stocktwits": {
     "fuente": "StockTwits",
-    "mensajes_1h": 9,
+    "mensajes_1h": 8,
     "muestra": 30,
-    "ritmo_normal_h": 7.13,
-    "horas_cubiertas": 4.2,
-    "cambio": 1.26,
+    "ritmo_normal_h": 6.71,
+    "horas_cubiertas": 4.5,
+    "cambio": 1.19,
     "saturado": false,
     "alcistas": 21,
     "bajistas": 0,
-    "hora_utc": "2026-12-04T18:41:16+00:00"
+    "hora_utc": "2026-12-04T19:00:19+00:00"
    },
    "short_finra": {
     "short": 2544,
@@ -4395,324 +4731,11 @@
    }
   },
   {
-   "ticker": "OXBR",
-   "price": 1.06,
-   "chg": 27.91,
-   "volM": 0.269,
-   "rvol": 0.43,
-   "floatM": 7.123,
-   "dayHigh": 1.05,
-   "dayLow": 0.7563,
-   "dayHigh_regular": 1.05,
-   "dayLow_regular": 0.7563,
-   "halt": false,
-   "news": true,
-   "headline": "Oxbridge Re Shares Fall Nearly 12% After Q3 Revenue Misses Estimates Despite In-Line Loss",
-   "dil": "media",
-   "unsure": [],
-   "rvol_hora": 0.11,
-   "actividad": 0.0,
-   "rotaciones": 0.04,
-   "float_muy_bajo": false,
-   "float_confianza": "alta",
-   "float_motivos": [
-    "EE.UU., float ≤ acciones de portada SEC (8,178,577 al 2026-11-09, 10-Q)"
-   ],
-   "float_cruce": {
-    "yahoo_M": 7.123,
-    "tradingview_M": 7.118,
-    "sec_portada": {
-     "valor": 8178577,
-     "fecha": "2026-11-09",
-     "form": "10-Q"
-    },
-    "chequeo_sec": "alta",
-    "motivos_sec": [
-     "EE.UU., float ≤ acciones de portada SEC (8,178,577 al 2026-11-09, 10-Q)"
-    ],
-    "estado": "confirmado",
-    "rango_M": [
-     7.118,
-     7.123
-    ]
-   },
-   "nasdaq": {
-    "precio": 1.065,
-    "bid": 0.98,
-    "ask": 1.09,
-    "hora": "Dec 4, 2026 1:50 PM ET"
-   },
-   "precio_cuadra": true,
-   "acciones_portada_sec": {
-    "valor": 8178577,
-    "fecha": "2026-11-09",
-    "form": "10-Q"
-   },
-   "split_inverso_12m": [],
-   "hod_dist_pct": 0.95,
-   "vwap": 0.8942,
-   "sobre_vwap_pct": 18.54,
-   "surge5m": 5.45,
-   "velas15": [
-    [
-     "13:33",
-     1.0004,
-     1.01,
-     1.0004,
-     1.01,
-     2104
-    ],
-    [
-     "13:34",
-     1.005,
-     1.01,
-     1.0014,
-     1.0014,
-     1219
-    ],
-    [
-     "13:35",
-     1.0226,
-     1.03,
-     1.01,
-     1.01,
-     3841
-    ],
-    [
-     "13:36",
-     1.01,
-     1.01,
-     1.01,
-     1.01,
-     1003
-    ],
-    [
-     "13:37",
-     1.01,
-     1.01,
-     1.0013,
-     1.01,
-     13398
-    ],
-    [
-     "13:38",
-     1.01,
-     1.01,
-     1.01,
-     1.01,
-     270
-    ],
-    [
-     "13:39",
-     1.015,
-     1.02,
-     1.015,
-     1.02,
-     200
-    ],
-    [
-     "13:40",
-     1.02,
-     1.02,
-     1.01,
-     1.01,
-     2821
-    ],
-    [
-     "13:41",
-     1.01,
-     1.01,
-     1.01,
-     1.01,
-     100
-    ],
-    [
-     "13:42",
-     1.01,
-     1.01,
-     1.01,
-     1.01,
-     1153
-    ],
-    [
-     "13:44",
-     1.01,
-     1.01,
-     1.01,
-     1.01,
-     101
-    ],
-    [
-     "13:45",
-     1.02,
-     1.02,
-     1.02,
-     1.02,
-     866
-    ],
-    [
-     "13:47",
-     1.01,
-     1.08,
-     1.01,
-     1.07,
-     5725
-    ],
-    [
-     "13:48",
-     1.08,
-     1.08,
-     1.06,
-     1.06,
-     1224
-    ],
-    [
-     "13:49",
-     1.065,
-     1.065,
-     1.065,
-     1.065,
-     0
-    ]
-   ],
-   "ssr": true,
-   "ssr_motivo": "arrastrado de ayer",
-   "short_pct_float": 0.67,
-   "short_fecha": "2026-11-12",
-   "pais": "Cayman Islands",
-   "pais_riesgo": false,
-   "split_reciente": [],
-   "halts_hoy": [],
-   "noticias": [
-    {
-     "titulo": "Oxbridge Re Shares Fall Nearly 12% After Q3 Revenue Misses Estimates Despite In-Line Loss",
-     "fecha": "2026-11-10T13:00:23Z",
-     "fuente": "InvestorsHub"
-    },
-    {
-     "titulo": "Oxbridge Re Holdings Limited Q3 2026 Earnings Call Summary",
-     "fecha": "2026-11-10T03:23:37Z",
-     "fuente": "Moby"
-    },
-    {
-     "titulo": "Oxbridge Re Holdings Limited (OXBR) Reports Q3 Loss, Lags Revenue Estimates",
-     "fecha": "2026-11-09T22:35:07Z",
-     "fuente": "Zacks"
-    }
-   ],
-   "noticias_eval": {
-    "estado": "no_encontrada",
-    "fuentes": [
-     "google",
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": []
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 0.8252,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": 0.8267,
-     "fuente": "Nasdaq"
-    },
-    "pm_min": {
-     "precio": 0.7566,
-     "fuente": "Nasdaq"
-    },
-    "ayer_max": {
-     "precio": 0.85,
-     "fuente": "vela diaria de Yahoo del 2026-12-03"
-    },
-    "ayer_min": {
-     "precio": 0.62,
-     "fuente": "vela diaria de Yahoo del 2026-12-03"
-    }
-   },
-   "premarket": {
-    "max": 0.8267,
-    "min": 0.7566,
-    "vol": 14231,
-    "fuente": "nasdaq"
-   },
-   "spread_pct": 10.63,
-   "sec": {
-    "dil_motivo": [],
-    "veto_venta": false,
-    "veto_quiebra": false,
-    "extranjero": false,
-    "runway_q": 33.2,
-    "caja_periodo": "2026-09-30",
-    "filings_recientes": [
-     {
-      "form": "8-K",
-      "fecha": "2026-11-09",
-      "items": "2.02,9.01"
-     }
-    ],
-    "estado": "ok",
-    "dil_puntaje": "3/7",
-    "dil_factores_si": [
-     "shelf S-3/F-3 vigente",
-     "venta de acciones en 6 meses",
-     "deuda convertible"
-    ]
-   },
-   "sec_hoy": [],
-   "veto": false,
-   "en_filtro_mesa": false,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 62,
-    "bolsa": "NasdaqCM",
-    "nombre": "Oxbridge Re Holdings Limited"
-   },
-   "apto": false,
-   "no_apto_por": [
-    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "spread 10.63% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
-   ],
-   "sin_dato_por": [],
-   "cautela": [
-    "dilución media",
-    "SSR activo (no se puede vender en corto a la baja)"
-   ],
-   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 1 motivo(s) más).",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "mensajes_1h": 6,
-    "muestra": 30,
-    "ritmo_normal_h": 1.2,
-    "horas_cubiertas": 25.1,
-    "cambio": 5.02,
-    "saturado": false,
-    "alcistas": 13,
-    "bajistas": 1,
-    "hora_utc": "2026-12-04T18:51:21+00:00"
-   },
-   "short_finra": {
-    "short": 47693,
-    "anterior": 52742,
-    "fecha": "2026-11-13",
-    "dias_cubrir": 5.61,
-    "fuente": "FINRA (interés en corto consolidado)"
-   }
-  },
-  {
    "ticker": "IZM",
-   "price": 0.5827,
-   "chg": 25.79,
-   "volM": 7.994,
-   "rvol": 18.05,
+   "price": 0.5807,
+   "chg": 25.37,
+   "volM": 8.004,
+   "rvol": 18.07,
    "floatM": 1.554,
    "dayHigh": 0.7369,
    "dayLow": 0.37,
@@ -4723,9 +4746,9 @@
    "headline": "BC-Most Active Stocks",
    "dil": "media",
    "unsure": [],
-   "rvol_hora": 117.48,
+   "rvol_hora": 115.91,
    "actividad": 0.0,
-   "rotaciones": 5.14,
+   "rotaciones": 5.15,
    "float_muy_bajo": true,
    "float_confianza": "baja",
    "float_motivos": [
@@ -4748,12 +4771,12 @@
     ]
    },
    "nasdaq": {
-    "precio": 0.5587,
-    "bid": 0.5173,
-    "ask": 0.5821,
-    "hora": "Dec 4, 2026 1:50 PM ET"
+    "precio": 0.5808,
+    "bid": 0.5186,
+    "ask": 0.5807,
+    "hora": "Dec 4, 2026 1:59 PM ET"
    },
-   "precio_cuadra": false,
+   "precio_cuadra": true,
    "acciones_portada_sec": null,
    "split_inverso_12m": [
     {
@@ -4761,51 +4784,11 @@
      "ratio": 0.2
     }
    ],
-   "hod_dist_pct": -20.93,
-   "vwap": 0.443,
-   "sobre_vwap_pct": 31.53,
-   "surge5m": -4.85,
+   "hod_dist_pct": -21.2,
+   "vwap": 0.4431,
+   "sobre_vwap_pct": 31.04,
+   "surge5m": 3.96,
    "velas15": [
-    [
-     "13:27",
-     0.5613,
-     0.5756,
-     0.5613,
-     0.5756,
-     9105
-    ],
-    [
-     "13:28",
-     0.5806,
-     0.5806,
-     0.5806,
-     0.5806,
-     790
-    ],
-    [
-     "13:30",
-     0.56,
-     0.57,
-     0.56,
-     0.57,
-     2117
-    ],
-    [
-     "13:31",
-     0.5724,
-     0.5849,
-     0.5724,
-     0.58,
-     4367
-    ],
-    [
-     "13:32",
-     0.5674,
-     0.5699,
-     0.5674,
-     0.5699,
-     1915
-    ],
     [
      "13:33",
      0.571,
@@ -4880,10 +4863,50 @@
     ],
     [
      "13:50",
+     0.582,
+     0.582,
      0.5587,
      0.5587,
-     0.5587,
-     0.5587,
+     2709
+    ],
+    [
+     "13:52",
+     0.5809,
+     0.5809,
+     0.5808,
+     0.5809,
+     325
+    ],
+    [
+     "13:54",
+     0.5807,
+     0.5807,
+     0.569,
+     0.569,
+     2077
+    ],
+    [
+     "13:56",
+     0.5807,
+     0.5807,
+     0.5798,
+     0.5798,
+     1360
+    ],
+    [
+     "13:57",
+     0.5807,
+     0.5807,
+     0.5807,
+     0.5807,
+     800
+    ],
+    [
+     "13:59",
+     0.5808,
+     0.5808,
+     0.5808,
+     0.5808,
      0
     ]
    ],
@@ -4939,7 +4962,7 @@
     "vol": 6880213,
     "fuente": "nasdaq"
    },
-   "spread_pct": 11.79,
+   "spread_pct": 11.3,
    "sec": {
     "dil_motivo": [
      "emisor extranjero: información limitada (no presenta 8-K)"
@@ -4969,21 +4992,20 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 120,
+    "edad_s": 105,
     "bolsa": "NasdaqCM",
     "nombre": "ICZOOM Group Inc."
    },
    "apto": false,
    "no_apto_por": [
     "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "spread 11.79% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "spread 11.3% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
    ],
    "sin_dato_por": [],
    "cautela": [
     "dilución media",
     "SSR activo (no se puede vender en corto a la baja)",
-    "país de riesgo (China)",
-    "precio de Yahoo y Nasdaq difieren más de 3% (Yahoo 0.5827, Nasdaq 0.5587)"
+    "país de riesgo (China)"
    ],
    "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 1 motivo(s) más).",
    "stocktwits": {
@@ -5008,10 +5030,10 @@
   },
   {
    "ticker": "VRCA",
-   "price": 4.5,
-   "chg": 25.0,
-   "volM": 0.135,
-   "rvol": 2.33,
+   "price": 4.485,
+   "chg": 24.58,
+   "volM": 0.14,
+   "rvol": 2.42,
    "floatM": 11.519,
    "dayHigh": 4.53,
    "dayLow": 3.58,
@@ -5022,7 +5044,7 @@
    "headline": "What Does Enrollment Completion in COVE-3 Mean for Verrica Pharmaceuticals (NASDAQ:VRCA)' YCANTH Common Warts Programme?",
    "dil": "alta",
    "unsure": [],
-   "rvol_hora": 3.76,
+   "rvol_hora": 3.54,
    "actividad": 0.0,
    "rotaciones": 0.01,
    "float_muy_bajo": false,
@@ -5049,10 +5071,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 4.465,
+    "precio": 4.4,
     "bid": 4.36,
     "ask": 4.57,
-    "hora": "Dec 4, 2026 1:50 PM ET"
+    "hora": "Dec 4, 2026 1:59 PM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -5061,67 +5083,11 @@
     "form": "10-Q"
    },
    "split_inverso_12m": [],
-   "hod_dist_pct": -0.66,
-   "vwap": 4.1127,
-   "sobre_vwap_pct": 9.42,
-   "surge5m": -0.78,
+   "hod_dist_pct": -0.99,
+   "vwap": 4.1263,
+   "sobre_vwap_pct": 8.69,
+   "surge5m": 0.88,
    "velas15": [
-    [
-     "13:29",
-     4.29,
-     4.31,
-     4.29,
-     4.31,
-     2041
-    ],
-    [
-     "13:30",
-     4.47,
-     4.47,
-     4.4182,
-     4.42,
-     2204
-    ],
-    [
-     "13:31",
-     4.36,
-     4.43,
-     4.36,
-     4.43,
-     1943
-    ],
-    [
-     "13:32",
-     4.3473,
-     4.3473,
-     4.3473,
-     4.3473,
-     285
-    ],
-    [
-     "13:33",
-     4.35,
-     4.35,
-     4.35,
-     4.35,
-     969
-    ],
-    [
-     "13:38",
-     4.3996,
-     4.3996,
-     4.3996,
-     4.3996,
-     372
-    ],
-    [
-     "13:39",
-     4.34,
-     4.35,
-     4.34,
-     4.345,
-     4184
-    ],
     [
      "13:40",
      4.3474,
@@ -5180,10 +5146,66 @@
     ],
     [
      "13:49",
+     4.5,
+     4.5179,
+     4.465,
+     4.465,
+     743
+    ],
+    [
+     "13:51",
+     4.43,
+     4.43,
+     4.43,
+     4.43,
+     498
+    ],
+    [
+     "13:53",
+     4.3618,
+     4.3618,
+     4.3618,
+     4.3618,
+     298
+    ],
+    [
+     "13:54",
      4.465,
      4.465,
      4.465,
      4.465,
+     500
+    ],
+    [
+     "13:55",
+     4.412,
+     4.5,
+     4.412,
+     4.485,
+     1708
+    ],
+    [
+     "13:56",
+     4.485,
+     4.485,
+     4.485,
+     4.485,
+     1532
+    ],
+    [
+     "13:58",
+     4.485,
+     4.485,
+     4.485,
+     4.485,
+     100
+    ],
+    [
+     "13:59",
+     4.4,
+     4.4,
+     4.4,
+     4.4,
      0
     ]
    ],
@@ -5294,7 +5316,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 94,
+    "edad_s": 89,
     "bolsa": "NasdaqCM",
     "nombre": "Verrica Pharmaceuticals Inc."
    },
@@ -5329,10 +5351,10 @@
   },
   {
    "ticker": "BYND",
-   "price": 8.095,
-   "chg": 24.54,
-   "volM": 4.9,
-   "rvol": 3.81,
+   "price": 8.05,
+   "chg": 23.85,
+   "volM": 4.962,
+   "rvol": 3.85,
    "floatM": 18.101,
    "dayHigh": 8.5,
    "dayLow": 6.38,
@@ -5343,7 +5365,7 @@
    "headline": "Beyond Meat (BYND) Crossed Above the 50-Day Moving Average: What That Means for Investors",
    "dil": "media",
    "unsure": [],
-   "rvol_hora": 3.51,
+   "rvol_hora": 3.48,
    "actividad": 0.0,
    "rotaciones": 0.27,
    "float_muy_bajo": false,
@@ -5370,10 +5392,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 8.135,
-    "bid": 8.14,
-    "ask": 8.15,
-    "hora": "Dec 4, 2026 1:50 PM ET"
+    "precio": 8.05,
+    "bid": 8.02,
+    "ask": 8.1,
+    "hora": "Dec 4, 2026 1:59 PM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -5387,83 +5409,11 @@
      "ratio": 0.03333333333333333
     }
    ],
-   "hod_dist_pct": -4.76,
-   "vwap": 7.6512,
-   "sobre_vwap_pct": 5.8,
-   "surge5m": 1.37,
+   "hod_dist_pct": -5.29,
+   "vwap": 7.656,
+   "sobre_vwap_pct": 5.15,
+   "surge5m": 0.09,
    "velas15": [
-    [
-     "13:36",
-     8.5,
-     8.5,
-     8.2486,
-     8.265,
-     118680
-    ],
-    [
-     "13:37",
-     8.27,
-     8.27,
-     8.1,
-     8.21,
-     52320
-    ],
-    [
-     "13:38",
-     8.1901,
-     8.1901,
-     8.123,
-     8.16,
-     17311
-    ],
-    [
-     "13:39",
-     8.14,
-     8.1572,
-     8.07,
-     8.07,
-     18751
-    ],
-    [
-     "13:40",
-     8.0866,
-     8.105,
-     8.07,
-     8.1,
-     9888
-    ],
-    [
-     "13:41",
-     8.0742,
-     8.1255,
-     8.0742,
-     8.11,
-     13769
-    ],
-    [
-     "13:42",
-     8.11,
-     8.16,
-     8.105,
-     8.155,
-     12664
-    ],
-    [
-     "13:43",
-     8.158,
-     8.2,
-     8.13,
-     8.19,
-     9398
-    ],
-    [
-     "13:44",
-     8.17,
-     8.21,
-     8.105,
-     8.13,
-     35153
-    ],
     [
      "13:45",
      8.1262,
@@ -5506,10 +5456,82 @@
     ],
     [
      "13:50",
-     8.135,
-     8.135,
-     8.135,
-     8.135,
+     8.1287,
+     8.19,
+     8.1,
+     8.19,
+     9991
+    ],
+    [
+     "13:51",
+     8.1611,
+     8.1699,
+     8.14,
+     8.14,
+     7241
+    ],
+    [
+     "13:52",
+     8.1483,
+     8.1483,
+     8.0633,
+     8.0633,
+     9743
+    ],
+    [
+     "13:53",
+     8.0728,
+     8.0728,
+     8.03,
+     8.03,
+     3269
+    ],
+    [
+     "13:54",
+     8.04,
+     8.06,
+     8.03,
+     8.0424,
+     4555
+    ],
+    [
+     "13:55",
+     8.04,
+     8.05,
+     8.0,
+     8.05,
+     9119
+    ],
+    [
+     "13:56",
+     8.05,
+     8.051,
+     8.0201,
+     8.04,
+     3698
+    ],
+    [
+     "13:57",
+     8.0277,
+     8.055,
+     8.0277,
+     8.0401,
+     2983
+    ],
+    [
+     "13:58",
+     8.0695,
+     8.0695,
+     8.04,
+     8.05,
+     3958
+    ],
+    [
+     "13:59",
+     8.05,
+     8.05,
+     8.05,
+     8.05,
      0
     ]
    ],
@@ -5597,7 +5619,7 @@
     "vol": 63365,
     "fuente": "nasdaq"
    },
-   "spread_pct": 0.12,
+   "spread_pct": 0.99,
    "sec": {
     "dil_motivo": [
      "venta de acciones en 90 días",
@@ -5653,7 +5675,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 100,
+    "edad_s": 68,
     "bolsa": "NasdaqGS",
     "nombre": "Beyond Meat, Inc."
    },
@@ -5686,10 +5708,10 @@
   },
   {
    "ticker": "AMST",
-   "price": 0.5678,
-   "chg": 23.45,
-   "volM": 0.129,
-   "rvol": 0.35,
+   "price": 0.5643,
+   "chg": 22.67,
+   "volM": 0.131,
+   "rvol": 0.36,
    "floatM": 4.511,
    "dayHigh": 0.5999,
    "dayLow": 0.4669,
@@ -5700,8 +5722,8 @@
    "headline": "Amesite Stock Soars 150% on New Enterprise Deal. What to Know.",
    "dil": "alta",
    "unsure": [],
-   "rvol_hora": 4.88,
-   "actividad": 0.06,
+   "rvol_hora": 4.93,
+   "actividad": 0.0,
    "rotaciones": 0.03,
    "float_muy_bajo": false,
    "float_confianza": "alta",
@@ -5727,10 +5749,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 0.5679,
-    "bid": 0.495,
-    "ask": 0.5998,
-    "hora": "Dec 4, 2026 1:50 PM ET"
+    "precio": 0.5643,
+    "bid": 0.5343,
+    "ask": 0.5949,
+    "hora": "Dec 4, 2026 2:00 PM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -5739,35 +5761,11 @@
     "form": "10-Q"
    },
    "split_inverso_12m": [],
-   "hod_dist_pct": -5.34,
-   "vwap": 0.57,
-   "sobre_vwap_pct": -0.37,
-   "surge5m": 2.33,
+   "hod_dist_pct": -5.93,
+   "vwap": 0.5701,
+   "sobre_vwap_pct": -1.02,
+   "surge5m": -0.22,
    "velas15": [
-    [
-     "11:33",
-     0.5799,
-     0.5799,
-     0.5799,
-     0.5799,
-     787
-    ],
-    [
-     "11:41",
-     0.5684,
-     0.5684,
-     0.5684,
-     0.5684,
-     6307
-    ],
-    [
-     "11:56",
-     0.5683,
-     0.5683,
-     0.5683,
-     0.5683,
-     543
-    ],
     [
      "11:59",
      0.5632,
@@ -5863,6 +5861,30 @@
      0.5928,
      0.5928,
      112
+    ],
+    [
+     "13:39",
+     0.5678,
+     0.5678,
+     0.5678,
+     0.5678,
+     1937
+    ],
+    [
+     "13:55",
+     0.5998,
+     0.5998,
+     0.5997,
+     0.5997,
+     803
+    ],
+    [
+     "13:57",
+     0.5643,
+     0.5643,
+     0.5643,
+     0.5643,
+     0
     ]
    ],
    "ssr": false,
@@ -5922,7 +5944,7 @@
     }
    },
    "premarket": null,
-   "spread_pct": 19.15,
+   "spread_pct": 10.73,
    "sec": {
     "dil_motivo": [
      "registro S-1/S-3/F-1/F-3 en 12 meses",
@@ -5967,7 +5989,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 715,
+    "edad_s": 176,
     "bolsa": "NasdaqCM",
     "nombre": "Amesite Inc."
    },
@@ -5975,8 +5997,8 @@
    "no_apto_por": [
     "dilución alta según la SEC",
     "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "sin operaciones hace 715 s: poco líquida para entrar",
-    "spread 19.15% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "sin operaciones hace 176 s: poco líquida para entrar",
+    "spread 10.73% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
    ],
    "sin_dato_por": [],
    "cautela": [],
@@ -5986,12 +6008,12 @@
     "mensajes_1h": 0,
     "muestra": 30,
     "ritmo_normal_h": 0.03,
-    "horas_cubiertas": 1073.3,
+    "horas_cubiertas": 1073.6,
     "cambio": 0.0,
     "saturado": false,
     "alcistas": 13,
     "bajistas": 0,
-    "hora_utc": "2026-12-04T18:41:16+00:00"
+    "hora_utc": "2026-12-04T19:00:19+00:00"
    },
    "short_finra": {
     "short": 13239,
@@ -6002,211 +6024,185 @@
    }
   },
   {
-   "ticker": "FCDH",
-   "price": 2.85,
-   "chg": 22.32,
-   "volM": 1.129,
-   "rvol": 7.34,
-   "floatM": 0.512,
-   "dayHigh": 3.88,
-   "dayLow": 1.94,
-   "dayHigh_regular": 2.885,
-   "dayLow_regular": 2.2,
+   "ticker": "GRAN",
+   "price": 1.65,
+   "chg": 22.22,
+   "volM": 0.261,
+   "rvol": 1.49,
+   "floatM": 4.712,
+   "dayHigh": 2.0,
+   "dayLow": 1.4,
+   "dayHigh_regular": 2.0,
+   "dayLow_regular": 1.46,
    "halt": false,
    "news": false,
    "headline": null,
-   "dil": "alta",
-   "unsure": [
-    "floatM"
-   ],
-   "rvol_hora": 274.1,
-   "actividad": 0.0,
-   "rotaciones": 2.21,
-   "float_muy_bajo": true,
+   "dil": "baja",
+   "unsure": [],
+   "rvol_hora": 11.01,
+   "actividad": 0.38,
+   "rotaciones": 0.06,
+   "float_muy_bajo": false,
    "float_confianza": "baja",
    "float_motivos": [
-    "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
-    "2 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-11-17)"
+    "emisor extranjero o sin CIK: sin portada trimestral en la SEC"
    ],
    "float_cruce": {
-    "yahoo_M": 0.512,
-    "tradingview_M": null,
-    "sec_portada": {
-     "valor": 55013689,
-     "fecha": "2025-12-31",
-     "form": "20-F"
-    },
+    "yahoo_M": 4.712,
+    "tradingview_M": 4.731,
+    "sec_portada": null,
     "chequeo_sec": "baja",
     "motivos_sec": [
-     "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
-     "2 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-11-17)"
+     "emisor extranjero o sin CIK: sin portada trimestral en la SEC"
     ],
-    "estado": "una_fuente",
+    "estado": "confirmado",
     "rango_M": [
-     0.512,
-     0.512
+     4.712,
+     4.731
     ]
    },
    "nasdaq": {
-    "precio": 2.85,
-    "bid": 2.73,
-    "ask": 2.85,
-    "hora": "Dec 4, 2026 1:51 PM ET"
+    "precio": 1.65,
+    "bid": 1.48,
+    "ask": 1.65,
+    "hora": "Dec 4, 2026 2:00 PM ET"
    },
    "precio_cuadra": true,
-   "acciones_portada_sec": {
-    "valor": 55013689,
-    "fecha": "2025-12-31",
-    "form": "20-F"
-   },
-   "split_inverso_12m": [
-    {
-     "fecha": "2026-01-12",
-     "ratio": 0.05
-    },
-    {
-     "fecha": "2026-11-17",
-     "ratio": 0.2
-    }
-   ],
-   "hod_dist_pct": -26.55,
-   "vwap": 2.3132,
-   "sobre_vwap_pct": 23.2,
-   "surge5m": 0.35,
+   "acciones_portada_sec": null,
+   "split_inverso_12m": [],
+   "hod_dist_pct": -17.5,
+   "vwap": 1.7351,
+   "sobre_vwap_pct": -4.91,
+   "surge5m": -3.11,
    "velas15": [
     [
-     "13:11",
-     2.65,
-     2.65,
-     2.65,
-     2.65,
-     461
+     "10:50",
+     1.595,
+     1.595,
+     1.595,
+     1.595,
+     617
     ],
     [
-     "13:19",
-     2.66,
-     2.66,
-     2.66,
-     2.66,
-     662
+     "10:53",
+     1.5429,
+     1.5429,
+     1.5429,
+     1.5429,
+     1094
     ],
     [
-     "13:21",
-     2.69,
-     2.69,
-     2.69,
-     2.69,
-     1185
+     "11:07",
+     1.52,
+     1.52,
+     1.52,
+     1.52,
+     864
     ],
     [
-     "13:25",
-     2.675,
-     2.675,
-     2.675,
-     2.675,
-     300
+     "11:24",
+     1.53,
+     1.53,
+     1.52,
+     1.52,
+     562
     ],
     [
-     "13:26",
-     2.68,
-     2.68,
-     2.68,
-     2.68,
-     309
+     "11:25",
+     1.53,
+     1.53,
+     1.5202,
+     1.5202,
+     418
     ],
     [
-     "13:31",
-     2.71,
-     2.71,
-     2.71,
-     2.71,
-     345
+     "11:27",
+     1.53,
+     1.53,
+     1.53,
+     1.53,
+     360
     ],
     [
-     "13:32",
-     2.705,
-     2.83,
-     2.705,
-     2.83,
-     1628
+     "11:30",
+     1.52,
+     1.52,
+     1.52,
+     1.52,
+     481
     ],
     [
-     "13:33",
-     2.84,
-     2.885,
-     2.84,
-     2.885,
-     805
+     "11:35",
+     1.595,
+     1.595,
+     1.595,
+     1.595,
+     390
     ],
     [
-     "13:39",
-     2.745,
-     2.745,
-     2.745,
-     2.745,
-     121
+     "11:48",
+     1.58,
+     1.6,
+     1.58,
+     1.6,
+     316
     ],
     [
-     "13:40",
-     2.84,
-     2.84,
-     2.84,
-     2.84,
-     572
+     "11:50",
+     1.575,
+     1.61,
+     1.575,
+     1.61,
+     1493
     ],
     [
-     "13:43",
-     2.79,
-     2.79,
-     2.79,
-     2.79,
-     187
+     "12:02",
+     1.59,
+     1.61,
+     1.59,
+     1.61,
+     1591
     ],
     [
-     "13:44",
-     2.87,
-     2.87,
-     2.87,
-     2.87,
-     622
+     "12:08",
+     1.62,
+     1.62,
+     1.62,
+     1.62,
+     1240
     ],
     [
-     "13:46",
-     2.85,
-     2.8589,
-     2.85,
-     2.8589,
-     497
+     "12:22",
+     1.605,
+     1.605,
+     1.605,
+     1.605,
+     175
     ],
     [
-     "13:47",
-     2.85,
-     2.85,
-     2.85,
-     2.85,
-     195
+     "12:23",
+     1.605,
+     1.605,
+     1.605,
+     1.605,
+     478
     ],
     [
-     "13:48",
-     2.85,
-     2.85,
-     2.85,
-     2.85,
-     0
+     "12:50",
+     1.56,
+     1.56,
+     1.56,
+     1.56,
+     1467
     ]
    ],
-   "ssr": false,
-   "ssr_motivo": null,
-   "short_pct_float": 0.7,
+   "ssr": true,
+   "ssr_motivo": "arrastrado de ayer",
+   "short_pct_float": 0.38,
    "short_fecha": "2026-11-12",
-   "pais": "Singapore",
+   "pais": "Hong Kong",
    "pais_riesgo": true,
-   "split_reciente": [
-    {
-     "fecha": "2026-11-17",
-     "ratio": 0.2
-    }
-   ],
+   "split_reciente": [],
    "halts_hoy": [],
    "noticias": [],
    "noticias_eval": {
@@ -6220,56 +6216,57 @@
    },
    "niveles": {
     "cierre_ayer": {
-     "precio": 2.33,
+     "precio": 1.35,
      "fuente": "Yahoo (cierre anterior oficial)"
     },
     "pm_max": {
-     "precio": 3.88,
+     "precio": 1.66,
      "fuente": "Nasdaq"
     },
     "pm_min": {
-     "precio": 1.94,
+     "precio": 1.4,
      "fuente": "Nasdaq"
     },
     "ayer_max": {
-     "precio": 2.338,
+     "precio": 1.78,
      "fuente": "vela diaria de Yahoo del 2026-12-03"
     },
     "ayer_min": {
-     "precio": 2.16,
+     "precio": 1.32,
      "fuente": "vela diaria de Yahoo del 2026-12-03"
     }
    },
    "premarket": {
-    "max": 3.88,
-    "min": 1.94,
-    "vol": 988060,
+    "max": 1.66,
+    "min": 1.4,
+    "vol": 20914,
     "fuente": "nasdaq"
    },
-   "spread_pct": 4.3,
+   "spread_pct": 10.86,
    "sec": {
     "dil_motivo": [
      "registro S-1/S-3/F-1/F-3 en 12 meses",
-     "autonomía de caja 1.1 trimestres (sustituto de going concern; dato al 2025-12-31)",
      "emisor extranjero: información limitada (no presenta 8-K)"
     ],
     "veto_venta": false,
     "veto_quiebra": false,
     "extranjero": true,
-    "runway_q": 1.1,
-    "caja_periodo": "2025-12-31",
+    "runway_q": 7.9,
+    "caja_periodo": "2026-03-31",
     "filings_recientes": [],
     "estado": "ok",
-    "dil_puntaje": "3/7",
-    "dil_factores_si": [
-     "caja para menos de 4 trimestres",
-     "shelf S-3/F-3 vigente",
-     "split inverso en 12 meses"
-    ]
+    "dil_puntaje": "0/7",
+    "dil_factores_si": []
    },
-   "sec_hoy": [],
+   "sec_hoy": [
+    {
+     "form": "6-K",
+     "hora": "2026-12-04T06:44:01-05:00",
+     "titulo": "6-K - Grande Group Ltd/HK (0002027722) (Filer)"
+    }
+   ],
    "veto": false,
-   "en_filtro_mesa": true,
+   "en_filtro_mesa": false,
    "calc": [
     "vwap",
     "surge5m",
@@ -6279,238 +6276,238 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 150,
+    "edad_s": 608,
     "bolsa": "NasdaqCM",
-    "nombre": "Forcendra Holding Limited"
+    "nombre": "Grande Group Limited"
    },
    "apto": false,
    "no_apto_por": [
-    "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.512 M / TradingView None M)",
-    "dilución alta según la SEC",
-    "sin operaciones hace 150 s: poco líquida para entrar",
-    "spread 4.3% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
+    "sin operaciones hace 608 s: poco líquida para entrar",
+    "spread 10.86% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
    ],
    "sin_dato_por": [],
    "cautela": [
-    "país de riesgo (Singapore)",
-    "split en los últimos 30 días"
+    "SSR activo (no se puede vender en corto a la baja)",
+    "país de riesgo (Hong Kong)"
    ],
-   "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.512 M / TradingView None M) (y 3 motivo(s) más).",
+   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 2 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
-    "error": "HTTPError: HTTP Error 404: Not Found"
+    "mensajes_1h": 0,
+    "muestra": 30,
+    "ritmo_normal_h": 0.01,
+    "horas_cubiertas": 3075.1,
+    "cambio": 0.0,
+    "saturado": false,
+    "alcistas": 9,
+    "bajistas": 1,
+    "hora_utc": "2026-12-04T19:00:19+00:00"
    },
    "short_finra": {
-    "short": 32033,
-    "anterior": 32428,
+    "short": 75749,
+    "anterior": 55117,
     "fecha": "2026-11-13",
-    "dias_cubrir": 1,
+    "dias_cubrir": 5.29,
     "fuente": "FINRA (interés en corto consolidado)"
    }
   },
   {
-   "ticker": "CHOW",
-   "price": 4.3972,
-   "chg": 22.22,
-   "volM": 0.124,
-   "rvol": 0.08,
-   "floatM": 1.161,
-   "dayHigh": 4.69,
-   "dayLow": 3.6,
-   "dayHigh_regular": 4.69,
-   "dayLow_regular": 3.6,
+   "ticker": "OPTH",
+   "price": 2.85,
+   "chg": 21.79,
+   "volM": 0.181,
+   "rvol": 4.11,
+   "floatM": 4.64,
+   "dayHigh": 3.0,
+   "dayLow": 2.3682,
+   "dayHigh_regular": 3.0,
+   "dayLow_regular": 2.3682,
    "halt": false,
    "news": true,
-   "headline": "Top Midday Decliners",
-   "dil": "alta",
-   "unsure": [
-    "floatM"
-   ],
-   "rvol_hora": 6.88,
+   "headline": "Weekly Roundup on the Cannabis Sector & Psychedelic Sector",
+   "dil": "baja",
+   "unsure": [],
+   "rvol_hora": 12.86,
    "actividad": 0.0,
-   "rotaciones": 0.11,
-   "float_muy_bajo": true,
+   "rotaciones": 0.04,
+   "float_muy_bajo": false,
    "float_confianza": "baja",
    "float_motivos": [
-    "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
-    "1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-10-26)"
+    "emisor extranjero o sin CIK: sin portada trimestral en la SEC"
    ],
    "float_cruce": {
-    "yahoo_M": 1.161,
-    "tradingview_M": null,
-    "sec_portada": {
-     "valor": 35490000,
-     "fecha": "2025-12-31",
-     "form": "20-F"
-    },
+    "yahoo_M": 4.64,
+    "tradingview_M": 4.639,
+    "sec_portada": null,
     "chequeo_sec": "baja",
     "motivos_sec": [
-     "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
-     "1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-10-26)"
+     "emisor extranjero o sin CIK: sin portada trimestral en la SEC"
     ],
-    "estado": "una_fuente",
+    "estado": "confirmado",
     "rango_M": [
-     1.161,
-     1.161
+     4.639,
+     4.64
     ]
    },
    "nasdaq": {
-    "precio": 4.425,
-    "bid": 4.25,
-    "ask": 4.69,
-    "hora": "Dec 4, 2026 1:51 PM ET"
+    "precio": 2.85,
+    "bid": 2.79,
+    "ask": 2.93,
+    "hora": "Dec 4, 2026 2:00 PM ET"
    },
    "precio_cuadra": true,
-   "acciones_portada_sec": {
-    "valor": 35490000,
-    "fecha": "2025-12-31",
-    "form": "20-F"
-   },
-   "split_inverso_12m": [
-    {
-     "fecha": "2026-10-26",
-     "ratio": 0.1
-    }
-   ],
-   "hod_dist_pct": -6.24,
-   "vwap": 4.032,
-   "sobre_vwap_pct": 9.06,
-   "surge5m": 1.03,
+   "acciones_portada_sec": null,
+   "split_inverso_12m": [],
+   "hod_dist_pct": -5.0,
+   "vwap": 2.5843,
+   "sobre_vwap_pct": 10.28,
+   "surge5m": -2.7,
    "velas15": [
     [
-     "13:35",
-     4.3999,
-     4.4132,
-     4.36,
-     4.375,
-     0
+     "12:47",
+     2.8,
+     2.8,
+     2.8,
+     2.8,
+     323
     ],
     [
-     "13:36",
-     4.42,
-     4.45,
-     4.3795,
-     4.4495,
-     9496
+     "12:52",
+     2.85,
+     2.85,
+     2.85,
+     2.85,
+     232
     ],
     [
-     "13:37",
-     4.4499,
-     4.54,
-     4.435,
-     4.54,
-     4951
+     "12:55",
+     2.86,
+     2.86,
+     2.86,
+     2.86,
+     100
     ],
     [
-     "13:38",
-     4.52,
-     4.69,
-     4.5,
-     4.5,
-     7881
+     "12:57",
+     2.85,
+     2.85,
+     2.85,
+     2.85,
+     1636
     ],
     [
-     "13:39",
-     4.5001,
-     4.5001,
-     4.3399,
-     4.3464,
-     4480
+     "12:58",
+     2.9,
+     2.9,
+     2.9,
+     2.9,
+     330
+    ],
+    [
+     "12:59",
+     3.0,
+     3.0,
+     2.92,
+     2.92,
+     1005
+    ],
+    [
+     "13:00",
+     2.93,
+     2.93,
+     2.93,
+     2.93,
+     452
+    ],
+    [
+     "13:04",
+     2.77,
+     2.77,
+     2.77,
+     2.77,
+     401
+    ],
+    [
+     "13:05",
+     2.77,
+     2.77,
+     2.77,
+     2.77,
+     349
+    ],
+    [
+     "13:07",
+     2.929,
+     2.929,
+     2.929,
+     2.929,
+     1006
+    ],
+    [
+     "13:10",
+     2.78,
+     2.78,
+     2.78,
+     2.78,
+     117
+    ],
+    [
+     "13:12",
+     2.73,
+     2.73,
+     2.73,
+     2.73,
+     1027
+    ],
+    [
+     "13:15",
+     2.7,
+     2.7,
+     2.7,
+     2.7,
+     220
     ],
     [
      "13:40",
-     4.35,
-     4.35,
-     4.3499,
-     4.3499,
-     1508
+     2.815,
+     2.815,
+     2.815,
+     2.815,
+     389
     ],
     [
-     "13:42",
-     4.3372,
-     4.3372,
-     4.3372,
-     4.3372,
-     260
-    ],
-    [
-     "13:43",
-     4.39,
-     4.45,
-     4.375,
-     4.375,
-     930
-    ],
-    [
-     "13:44",
-     4.44,
-     4.44,
-     4.37,
-     4.37,
-     505
-    ],
-    [
-     "13:45",
-     4.38,
-     4.38,
-     4.38,
-     4.38,
-     350
-    ],
-    [
-     "13:46",
-     4.38,
-     4.38,
-     4.38,
-     4.38,
-     940
-    ],
-    [
-     "13:47",
-     4.351,
-     4.351,
-     4.351,
-     4.351,
-     600
-    ],
-    [
-     "13:48",
-     4.295,
-     4.3972,
-     4.295,
-     4.3972,
-     2147
-    ],
-    [
-     "13:49",
-     4.41,
-     4.41,
-     4.295,
-     4.295,
-     1473
-    ],
-    [
-     "13:50",
-     4.425,
-     4.425,
-     4.425,
-     4.425,
+     "13:55",
+     2.85,
+     2.85,
+     2.85,
+     2.85,
      0
     ]
    ],
    "ssr": false,
    "ssr_motivo": null,
-   "short_pct_float": 6.51,
+   "short_pct_float": 0.22,
    "short_fecha": "2026-11-12",
-   "pais": "Hong Kong",
-   "pais_riesgo": true,
+   "pais": "Canada",
+   "pais_riesgo": false,
    "split_reciente": [],
    "halts_hoy": [],
    "noticias": [
     {
-     "titulo": "Top Midday Decliners",
-     "fecha": "2025-12-11T19:19:07Z",
-     "fuente": "MT Newswires"
+     "titulo": "Weekly Roundup on the Cannabis Sector & Psychedelic Sector",
+     "fecha": "2026-11-16T14:38:53Z",
+     "fuente": "Market Exclusive"
+    },
+    {
+     "titulo": "Weekly Roundup on the Cannabis Sector & Psychedelic Sector",
+     "fecha": "2026-11-08T20:56:27Z",
+     "fuente": "Market Exclusive"
+    },
+    {
+     "titulo": "Weekly Roundup on the Cannabis Sector & Psychedelic Sector",
+     "fecha": "2026-10-26T22:02:16Z",
+     "fuente": "Market Exclusive"
     }
    ],
    "noticias_eval": {
@@ -6524,49 +6521,48 @@
    },
    "niveles": {
     "cierre_ayer": {
-     "precio": 3.61,
+     "precio": 2.34,
      "fuente": "Yahoo (cierre anterior oficial)"
     },
     "pm_max": {
-     "precio": 3.78,
+     "precio": 2.5,
      "fuente": "Nasdaq"
     },
     "pm_min": {
-     "precio": 3.78,
+     "precio": 2.44,
      "fuente": "Nasdaq"
     },
     "ayer_max": {
-     "precio": 3.7,
+     "precio": 2.44,
      "fuente": "vela diaria de Yahoo del 2026-12-03"
     },
     "ayer_min": {
-     "precio": 3.4,
+     "precio": 2.0,
      "fuente": "vela diaria de Yahoo del 2026-12-03"
     }
    },
    "premarket": {
-    "max": 3.78,
-    "min": 3.78,
-    "vol": 315,
+    "max": 2.5,
+    "min": 2.44,
+    "vol": 2722,
     "fuente": "nasdaq"
    },
-   "spread_pct": 9.84,
+   "spread_pct": 4.9,
    "sec": {
     "dil_motivo": [
-     "autonomía de caja 1.5 trimestres (sustituto de going concern; dato al 2025-12-31)",
+     "registro S-1/S-3/F-1/F-3 en 12 meses",
      "emisor extranjero: información limitada (no presenta 8-K)"
     ],
     "veto_venta": false,
     "veto_quiebra": false,
     "extranjero": true,
-    "runway_q": 1.5,
-    "caja_periodo": "2025-12-31",
+    "runway_q": null,
+    "caja_periodo": null,
     "filings_recientes": [],
     "estado": "ok",
-    "dil_puntaje": "2/7",
+    "dil_puntaje": "1/6",
     "dil_factores_si": [
-     "caja para menos de 4 trimestres",
-     "split inverso en 12 meses"
+     "venta de acciones en 6 meses"
     ]
    },
    "sec_hoy": [],
@@ -6581,38 +6577,34 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 143,
-    "bolsa": "NYSE American",
-    "nombre": "ChowChow Cloud International Holdings Limited"
+    "edad_s": 310,
+    "bolsa": "NasdaqCM",
+    "nombre": "Optimi Health Corp."
    },
    "apto": false,
    "no_apto_por": [
-    "dilución alta según la SEC",
     "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "sin operaciones hace 143 s: poco líquida para entrar",
-    "spread 9.84% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "sin operaciones hace 310 s: poco líquida para entrar",
+    "spread 4.9% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
    ],
    "sin_dato_por": [],
-   "cautela": [
-    "float de una sola fuente (Yahoo 1.161 M / TradingView None M; emisor extranjero o sin CIK: sin portada trimestral en la SEC; 1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-10-26))",
-    "país de riesgo (Hong Kong)"
-   ],
-   "lectura": "NO APTA: dilución alta según la SEC (y 3 motivo(s) más).",
+   "cautela": [],
+   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 2 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
-    "mensajes_1h": 6,
+    "mensajes_1h": 0,
     "muestra": 30,
-    "ritmo_normal_h": 0.04,
-    "horas_cubiertas": 745.5,
-    "cambio": 149.09,
+    "ritmo_normal_h": 0.02,
+    "horas_cubiertas": 1587.8,
+    "cambio": 0.0,
     "saturado": false,
-    "alcistas": 17,
-    "bajistas": 2,
-    "hora_utc": "2026-12-04T18:41:16+00:00"
+    "alcistas": 6,
+    "bajistas": 3,
+    "hora_utc": "2026-12-04T19:00:19+00:00"
    },
    "short_finra": {
-    "short": 77419,
-    "anterior": 81242,
+    "short": 12975,
+    "anterior": 21629,
     "fecha": "2026-11-13",
     "dias_cubrir": 1,
     "fuente": "FINRA (interés en corto consolidado)"
@@ -6620,10 +6612,10 @@
   },
   {
    "ticker": "BNAI",
-   "price": 12.6604,
-   "chg": 22.2,
-   "volM": 2.169,
-   "rvol": 1.19,
+   "price": 12.52,
+   "chg": 20.81,
+   "volM": 2.186,
+   "rvol": 1.2,
    "floatM": 4.82,
    "dayHigh": 13.5598,
    "dayLow": 9.48,
@@ -6634,7 +6626,7 @@
    "headline": "Brand Engagement Network: Little Reason For The Stock Surge (NASDAQ:BNAI)",
    "dil": "alta",
    "unsure": [],
-   "rvol_hora": 0.3,
+   "rvol_hora": 0.29,
    "actividad": 0.0,
    "rotaciones": 0.45,
    "float_muy_bajo": false,
@@ -6661,10 +6653,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 12.6275,
-    "bid": 12.56,
-    "ask": 12.88,
-    "hora": "Dec 4, 2026 1:51 PM ET"
+    "precio": 12.575,
+    "bid": 12.45,
+    "ask": 12.77,
+    "hora": "Dec 4, 2026 2:00 PM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -6678,83 +6670,11 @@
      "ratio": 0.1
     }
    ],
-   "hod_dist_pct": -6.63,
-   "vwap": 12.1348,
-   "sobre_vwap_pct": 4.33,
-   "surge5m": -0.77,
+   "hod_dist_pct": -7.67,
+   "vwap": 12.1379,
+   "sobre_vwap_pct": 3.15,
+   "surge5m": 0.51,
    "velas15": [
-    [
-     "13:31",
-     12.6301,
-     12.6301,
-     12.6301,
-     12.6301,
-     361
-    ],
-    [
-     "13:32",
-     12.715,
-     12.7225,
-     12.715,
-     12.715,
-     2583
-    ],
-    [
-     "13:33",
-     12.68,
-     12.68,
-     12.64,
-     12.64,
-     981
-    ],
-    [
-     "13:34",
-     12.5792,
-     12.65,
-     12.5792,
-     12.65,
-     1810
-    ],
-    [
-     "13:37",
-     12.6689,
-     12.6689,
-     12.5,
-     12.59,
-     3456
-    ],
-    [
-     "13:38",
-     12.59,
-     12.595,
-     12.55,
-     12.58,
-     7273
-    ],
-    [
-     "13:39",
-     12.56,
-     12.635,
-     12.56,
-     12.635,
-     3419
-    ],
-    [
-     "13:40",
-     12.63,
-     12.63,
-     12.58,
-     12.6,
-     2306
-    ],
-    [
-     "13:41",
-     12.6,
-     12.66,
-     12.6,
-     12.645,
-     4722
-    ],
     [
      "13:42",
      12.66,
@@ -6801,6 +6721,78 @@
      12.6275,
      12.6275,
      12.6275,
+     350
+    ],
+    [
+     "13:51",
+     12.56,
+     12.56,
+     12.5541,
+     12.5541,
+     2314
+    ],
+    [
+     "13:52",
+     12.56,
+     12.56,
+     12.56,
+     12.56,
+     1680
+    ],
+    [
+     "13:53",
+     12.55,
+     12.56,
+     12.5295,
+     12.5594,
+     2172
+    ],
+    [
+     "13:54",
+     12.51,
+     12.59,
+     12.51,
+     12.5106,
+     4613
+    ],
+    [
+     "13:55",
+     12.6,
+     12.6,
+     12.55,
+     12.55,
+     610
+    ],
+    [
+     "13:56",
+     12.5501,
+     12.5501,
+     12.5501,
+     12.5501,
+     206
+    ],
+    [
+     "13:57",
+     12.56,
+     12.565,
+     12.5506,
+     12.565,
+     4128
+    ],
+    [
+     "13:58",
+     12.54,
+     12.54,
+     12.54,
+     12.54,
+     117
+    ],
+    [
+     "13:59",
+     12.575,
+     12.575,
+     12.575,
+     12.575,
      0
     ]
    ],
@@ -6888,7 +6880,7 @@
     "vol": 248167,
     "fuente": "nasdaq"
    },
-   "spread_pct": 2.52,
+   "spread_pct": 2.54,
    "sec": {
     "dil_motivo": [
      "venta de acciones (424B / 8-K 3.02) en 10 días → VETO",
@@ -6938,32 +6930,31 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 184,
+    "edad_s": 78,
     "bolsa": "NasdaqCM",
     "nombre": "Brand Engagement Network, Inc."
    },
    "apto": false,
    "no_apto_por": [
     "veto SEC: venta de acciones (424B / 8-K 3.02) en 10 días → VETO",
-    "dilución alta según la SEC",
-    "sin operaciones hace 184 s: poco líquida para entrar"
+    "dilución alta según la SEC"
    ],
    "sin_dato_por": [],
    "cautela": [
     "SSR activo (no se puede vender en corto a la baja)"
    ],
-   "lectura": "NO APTA: veto SEC: venta de acciones (424B / 8-K 3.02) en 10 días → VETO (y 2 motivo(s) más).",
+   "lectura": "NO APTA: veto SEC: venta de acciones (424B / 8-K 3.02) en 10 días → VETO (y 1 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
-    "mensajes_1h": 14,
+    "mensajes_1h": 6,
     "muestra": 30,
-    "ritmo_normal_h": 17.88,
-    "horas_cubiertas": 1.7,
-    "cambio": 0.78,
+    "ritmo_normal_h": 16.2,
+    "horas_cubiertas": 1.9,
+    "cambio": 0.37,
     "saturado": false,
-    "alcistas": 18,
+    "alcistas": 19,
     "bajistas": 0,
-    "hora_utc": "2026-12-04T18:41:16+00:00"
+    "hora_utc": "2026-12-04T19:00:19+00:00"
    },
    "short_finra": {
     "short": 895032,
@@ -6972,355 +6963,8 @@
     "dias_cubrir": 7.74,
     "fuente": "FINRA (interés en corto consolidado)"
    }
-  },
-  {
-   "ticker": "EXYN",
-   "price": 1.0407,
-   "chg": 20.37,
-   "volM": 0.183,
-   "rvol": 0.37,
-   "floatM": 4.538,
-   "dayHigh": 1.05,
-   "dayLow": 0.802,
-   "dayHigh_regular": 1.05,
-   "dayLow_regular": 0.8783,
-   "halt": false,
-   "news": true,
-   "headline": "Exyn’s interim CEO will present at the iAccess Alpha investment conference on December 8, 2026.",
-   "dil": "alta",
-   "unsure": [],
-   "rvol_hora": 1.34,
-   "actividad": 0.0,
-   "rotaciones": 0.04,
-   "float_muy_bajo": false,
-   "float_confianza": "alta",
-   "float_motivos": [
-    "EE.UU., float ≤ acciones de portada SEC (7,953,957 al 2026-11-06, 10-Q)"
-   ],
-   "float_cruce": {
-    "yahoo_M": 4.538,
-    "tradingview_M": 4.136,
-    "sec_portada": {
-     "valor": 7953957,
-     "fecha": "2026-11-06",
-     "form": "10-Q"
-    },
-    "chequeo_sec": "alta",
-    "motivos_sec": [
-     "EE.UU., float ≤ acciones de portada SEC (7,953,957 al 2026-11-06, 10-Q)"
-    ],
-    "estado": "confirmado",
-    "rango_M": [
-     4.136,
-     4.538
-    ]
-   },
-   "nasdaq": {
-    "precio": 1.0407,
-    "bid": 0.977,
-    "ask": 1.07,
-    "hora": "Dec 4, 2026 1:51 PM ET"
-   },
-   "precio_cuadra": true,
-   "acciones_portada_sec": {
-    "valor": 7953957,
-    "fecha": "2026-11-06",
-    "form": "10-Q"
-   },
-   "split_inverso_12m": [],
-   "hod_dist_pct": -0.89,
-   "vwap": 0.9613,
-   "sobre_vwap_pct": 8.26,
-   "surge5m": 6.74,
-   "velas15": [
-    [
-     "12:22",
-     0.985,
-     0.985,
-     0.985,
-     0.985,
-     556
-    ],
-    [
-     "12:30",
-     0.985,
-     0.985,
-     0.985,
-     0.985,
-     1518
-    ],
-    [
-     "12:38",
-     1.02,
-     1.02,
-     1.02,
-     1.02,
-     104
-    ],
-    [
-     "12:40",
-     1.0199,
-     1.0199,
-     1.0199,
-     1.0199,
-     508
-    ],
-    [
-     "13:03",
-     0.975,
-     0.975,
-     0.975,
-     0.975,
-     159
-    ],
-    [
-     "13:08",
-     0.9699,
-     0.9699,
-     0.9699,
-     0.9699,
-     1404
-    ],
-    [
-     "13:09",
-     0.975,
-     0.975,
-     0.975,
-     0.975,
-     202
-    ],
-    [
-     "13:11",
-     0.975,
-     0.975,
-     0.975,
-     0.975,
-     200
-    ],
-    [
-     "13:13",
-     0.9779,
-     0.9779,
-     0.9779,
-     0.9779,
-     3049
-    ],
-    [
-     "13:25",
-     0.975,
-     0.975,
-     0.975,
-     0.975,
-     355
-    ],
-    [
-     "13:33",
-     0.9999,
-     0.9999,
-     0.9999,
-     0.9999,
-     1208
-    ],
-    [
-     "13:37",
-     1.0,
-     1.02,
-     1.0,
-     1.02,
-     735
-    ],
-    [
-     "13:38",
-     1.05,
-     1.05,
-     1.015,
-     1.04,
-     1937
-    ],
-    [
-     "13:40",
-     1.035,
-     1.035,
-     1.035,
-     1.035,
-     1393
-    ],
-    [
-     "13:46",
-     1.0407,
-     1.0407,
-     1.0407,
-     1.0407,
-     0
-    ]
-   ],
-   "ssr": false,
-   "ssr_motivo": null,
-   "short_pct_float": 2.15,
-   "short_fecha": "2026-11-12",
-   "pais": "United States",
-   "pais_riesgo": false,
-   "split_reciente": [],
-   "halts_hoy": [],
-   "noticias": [
-    {
-     "titulo": "Does Earnings Beat Change The Bull Case For Ouster (OUST)?",
-     "fecha": "2026-12-04T01:13:12Z",
-     "fuente": "Simply Wall St."
-    },
-    {
-     "titulo": "EXCLUSIVE: Exyn Joins DOE-Backed Mining Project to Hunt for Critical Minerals",
-     "fecha": "2026-10-19T12:45:09Z",
-     "fuente": "Benzinga"
-    },
-    {
-     "titulo": "Is BlackBerry Stock Pricing In A Turnaround That Hasn't Arrived?",
-     "fecha": "2026-08-28T22:06:09Z",
-     "fuente": "Trefis"
-    }
-   ],
-   "noticias_eval": {
-    "estado": "confirmada",
-    "fuentes": [
-     "google",
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": [
-     {
-      "titulo": "Exyn’s interim CEO will present at the iAccess Alpha investment conference on December 8, 2026.",
-      "fuente": "Pluang",
-      "fecha": "2026-12-04T13:57:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaTRlSmtGY3Q2R1oxWXZmSWktQjlYTEMtSXcxVllCamZ1bTNxd2NkMVN4NHNtMW1TVVJHVW1ZYlpVQkZXUHlubzdQYVNULW1ia1JuNGkxZVJuZkQ2YlRLbDZCS0RUNTB2NTRsd0lCTXBqME83MHdlWXFWQnZNbllFNTNNTm41Y1hFWUdUaDdCZmNOSjIwcWppMA?oc=5",
-      "origen": "google"
-     },
-     {
-      "titulo": "Exyn Technologies to Present at iAccess Alpha Virtual Best Ideas Winter Investment Conference",
-      "fuente": "Quiver Quantitative",
-      "fecha": "2026-12-04T13:41:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeU43MWMydHlSb3hUWElfdHNDMmVMQTZCQU1KQTVocTZVRHIyemM2ajFoaWlRd3VYenZQeGVPM0tiUEtuUjFRTHo3Q3ZwZFdnNUZNM21MbkNrRUJMZElDcEQ1OWtob1hvX3ZMVUhaMHc5eFBJNHZHVXl5X2JxaXE4ME5xeFZySVJCemlVdC1KSUs5LW83THlqWUlEbElTV1NxT0huSnVBM2pWYWhUMGNuZ240alBXSXhSOVdQN2lZNl9aYmJM?oc=5",
-      "origen": "google"
-     },
-     {
-      "titulo": "Exyn Technologies to Present at iAccess Alpha Virtual Best",
-      "fuente": "GlobeNewswire",
-      "fecha": "2026-12-04T13:30:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPaG1WaXNYWGVtQ0tabnA2bnNSN0VoSkcwQWlBQ1F6SUMwQTYwZzhheTNPQnkzdmFDcklYUTBzNzRUQ3NWSkNBa0J4QVZtZTZLQm5JZDVfUDVoS2F0elRNazBhUHBxclI4X3RPQ1lUSVVvdFhqZTRqemVtYmx6YWROZWVVbzBWempTUWdPdlUtMWhoM1BJNzBxeDhzdExKUGNkUlNaTldMTENBdzJQSFRWcGZkUlVZeVhEa2xIdjVlODZpOTNGdXNrNHFEOW5xRFZpbUZ6WG5FTkh3QmFEQXprUmxDay1ucU1hM2tPN1MtOHpfNld4dUNwODJjdjhMY1VYRkd1U1FVbmhSamZkZ1VnNVFIcjVuQkRZRTJSOQ?oc=5",
-      "origen": "google"
-     }
-    ]
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 0.8646,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": 0.8713,
-     "fuente": "Nasdaq"
-    },
-    "pm_min": {
-     "precio": 0.802,
-     "fuente": "Nasdaq"
-    },
-    "ayer_max": {
-     "precio": 0.94,
-     "fuente": "vela diaria de Yahoo del 2026-12-03"
-    },
-    "ayer_min": {
-     "precio": 0.63,
-     "fuente": "vela diaria de Yahoo del 2026-12-03"
-    }
-   },
-   "premarket": {
-    "max": 0.8713,
-    "min": 0.802,
-    "vol": 5292,
-    "fuente": "nasdaq"
-   },
-   "spread_pct": 9.09,
-   "sec": {
-    "dil_motivo": [
-     "registro S-1/S-3/F-1/F-3 en 12 meses",
-     "autonomía de caja 0.5 trimestres (sustituto de going concern; dato al 2026-09-30)"
-    ],
-    "veto_venta": false,
-    "veto_quiebra": false,
-    "extranjero": false,
-    "runway_q": 0.5,
-    "caja_periodo": "2026-09-30",
-    "filings_recientes": [
-     {
-      "form": "8-K",
-      "fecha": "2026-11-23",
-      "items": "2.02,7.01,9.01"
-     },
-     {
-      "form": "8-K",
-      "fecha": "2026-11-23",
-      "items": "4.02"
-     },
-     {
-      "form": "8-K",
-      "fecha": "2026-11-12",
-      "items": "5.02"
-     }
-    ],
-    "estado": "ok",
-    "dil_puntaje": "3/7",
-    "dil_factores_si": [
-     "caja para menos de 4 trimestres",
-     "venta de acciones en 6 meses",
-     "warrants ≥ 20% de las acciones"
-    ]
-   },
-   "sec_hoy": [],
-   "veto": false,
-   "en_filtro_mesa": false,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 270,
-    "bolsa": "NasdaqCM",
-    "nombre": "Exyn Technologies, Inc."
-   },
-   "apto": false,
-   "no_apto_por": [
-    "dilución alta según la SEC",
-    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "sin operaciones hace 270 s: poco líquida para entrar",
-    "spread 9.09% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
-   ],
-   "sin_dato_por": [],
-   "cautela": [],
-   "lectura": "NO APTA: dilución alta según la SEC (y 3 motivo(s) más).",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "mensajes_1h": 0,
-    "muestra": 30,
-    "ritmo_normal_h": 0.03,
-    "horas_cubiertas": 1100.8,
-    "cambio": 0.0,
-    "saturado": false,
-    "alcistas": 6,
-    "bajistas": 0,
-    "hora_utc": "2026-12-04T18:51:21+00:00"
-   },
-   "short_finra": {
-    "short": 97356,
-    "anterior": 138029,
-    "fecha": "2026-11-13",
-    "dias_cubrir": 1.34,
-    "fuente": "FINRA (interés en corto consolidado)"
-   }
   }
  ],
  "errores": [],
- "duracion_s": 142.6
+ "duracion_s": 80.5
 }

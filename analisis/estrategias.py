@@ -80,12 +80,18 @@ def yahoo(t: str) -> str:
 def miembros_sp500():
     html = requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies", headers=UA_WEB, timeout=30).text
     tablas = pd.read_html(io.StringIO(html))
-    actual = {yahoo(s) for s in tablas[0]["Symbol"]}
-    ch = tablas[1].copy()
-    ch.columns = [" ".join(dict.fromkeys(str(x) for x in c)) if isinstance(c, tuple) else str(c) for c in ch.columns]
-    cfecha = next(c for c in ch.columns if "Date" in c)
-    cadd = next(c for c in ch.columns if c.startswith("Added") and "Ticker" in c)
-    crem = next(c for c in ch.columns if c.startswith("Removed") and "Ticker" in c)
+    plano = lambda c: " ".join(dict.fromkeys(str(x) for x in c)) if isinstance(c, tuple) else str(c)
+    t0 = next(t for t in tablas if any("symbol" in plano(c).lower() for c in t.columns))
+    csym = next(c for c in t0.columns if "symbol" in plano(c).lower())
+    actual = {yahoo(s) for s in t0[csym].dropna()}
+    ch = next(t for t in tablas if any("added" in plano(c).lower() for c in t.columns)
+              and any("removed" in plano(c).lower() for c in t.columns)).copy()
+    ch.columns = [plano(c) for c in ch.columns]
+    print("wikipedia: actual", len(actual), "| columnas de cambios:", list(ch.columns), file=sys.stderr)
+    low = {c: c.lower() for c in ch.columns}
+    cfecha = next((c for c in ch.columns if "date" in low[c]), ch.columns[0])
+    cadd = next(c for c in ch.columns if "added" in low[c] and ("ticker" in low[c] or "symbol" in low[c]))
+    crem = next(c for c in ch.columns if "removed" in low[c] and ("ticker" in low[c] or "symbol" in low[c]))
     cambios = []
     for _, r in ch.iterrows():
         try:
@@ -96,6 +102,8 @@ def miembros_sp500():
         b = yahoo(r[crem]) if isinstance(r[crem], str) and r[crem].strip() else None
         cambios.append((f, a, b))
     cambios.sort(key=lambda x: x[0], reverse=True)
+    if cambios:
+        print("wikipedia: cambios", len(cambios), "desde", cambios[-1][0], "hasta", cambios[0][0], file=sys.stderr)
     return actual, cambios
 
 

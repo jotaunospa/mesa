@@ -1,12 +1,12 @@
 name: Mesa 2 - prueba histórica de estrategias
 
 # Manual. Corre analisis/estrategias.py (reglas y criterio fijados en su docstring antes de la primera corrida).
-# No escribe en datos: deja estrategias.json como artefacto.
+# No escribe en datos: deja estrategias.json como artefacto y en la rama diag-out (estrategias/).
 on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   probar:
@@ -25,3 +25,11 @@ jobs:
         with:
           name: estrategias
           path: estrategias.json
+      - name: Guardar en diag-out
+        run: |
+          git config user.name "mesa-bot"; git config user.email "mesa-bot@users.noreply.github.com"
+          cp estrategias.json /tmp/estrategias.json
+          git fetch -q origin diag-out && git checkout -q diag-out || git checkout -q --orphan diag-out
+          mkdir -p estrategias && cp /tmp/estrategias.json estrategias/estrategias.json
+          git add estrategias/estrategias.json
+          git commit -q -m "estrategias $(date -u +%F)" && git push -q origin diag-out

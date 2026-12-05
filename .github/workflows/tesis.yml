@@ -1,0 +1,35 @@
+name: Tesis chips - nucleo 90 + satelite 10
+
+# Manual. Corre analisis/tesis_chips.py (tesis de José del 05-12, papel).
+# No escribe en datos: deja tesis_chips.json como artefacto y en la rama diag-out (estrategias/).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q yfinance pandas lxml html5lib requests
+      - run: python analisis/tesis_chips.py tesis_chips.json
+        env:
+          SEC_CONTACTO: ${{ secrets.SEC_CONTACTO }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tesis_chips
+          path: tesis_chips.json
+      - name: Guardar en diag-out
+        run: |
+          git config user.name "mesa-bot"; git config user.email "mesa-bot@users.noreply.github.com"
+          cp tesis_chips.json /tmp/tesis_chips.json
+          git fetch -q origin diag-out && git checkout -q diag-out || git checkout -q --orphan diag-out
+          mkdir -p estrategias && cp /tmp/tesis_chips.json estrategias/tesis_chips.json
+          git add estrategias/tesis_chips.json
+          git commit -q -m "tesis chips $(date -u +%F)" && git push -q origin diag-out

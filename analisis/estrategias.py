@@ -86,7 +86,11 @@ def miembros_sp500():
         arch = requests.get(api, headers=UA_WEB, timeout=30).json()
         csvs = [a for a in arch if isinstance(a, dict) and a.get("name", "").startswith("S&P 500 Historical Components")
                 and a["name"].endswith(".csv")]
-        csvs.sort(key=lambda a: a["name"])
+        import re as _re
+        def fecha_nombre(a):
+            m = _re.search(r"(\d{2})-(\d{2})-(\d{4})", a["name"])
+            return (m.group(3), m.group(1), m.group(2)) if m else ("0000", "00", "00")
+        csvs.sort(key=fecha_nombre)  # el más reciente por la fecha del nombre, no por orden alfabético
         url = csvs[-1]["download_url"]
         df = pd.read_csv(io.StringIO(requests.get(url, headers=UA_WEB, timeout=60).text))
         df.columns = [c.strip().lower() for c in df.columns]
@@ -137,21 +141,26 @@ def precios(tickers: list[str]) -> pd.DataFrame:
 
 
 # ---------- insiders ----------
+sin_sec: list[str] = []
+
+
 def insiders(trimestres: list[str]) -> pd.DataFrame:
     filas = []
     for q in trimestres:
         url = f"https://www.sec.gov/files/structureddata/data/insider-transactions-data-sets/{q}_form345.zip"
-        r = None
-        for intento in range(3):
+        r, err = None, None
+        for intento in range(4):
             try:
-                r = requests.get(url, headers=UA_SEC, timeout=120)
+                r = requests.get(url, headers=UA_SEC, timeout=300)
                 if r.status_code == 200:
                     break
-            except Exception:
-                pass
-            time.sleep(3)
+                err = f"HTTP {r.status_code}"
+            except Exception as e:
+                err = f"{type(e).__name__}: {e}"[:160]
+            time.sleep(5 * (intento + 1))
         if not r or r.status_code != 200:
-            print("sec sin", q, r.status_code if r else "error", file=sys.stderr)
+            print("sec sin", q, err, file=sys.stderr)
+            sin_sec.append(f"{q}: {err}")
             continue
         z = zipfile.ZipFile(io.BytesIO(r.content))
         leer = lambda n, cols: pd.read_csv(z.open(n), sep="\t", usecols=cols, dtype=str, low_memory=False)
@@ -304,7 +313,8 @@ def main(salida: str):
            "duracion_s": None, "parametros": {"top": TOP, "costo_lado_pct": COSTO_LADO * 100,
                                                "insider_min_usd": INSIDER_MIN_USD, "insider_meses": INSIDER_MESES},
            "fuente_universo": fuente_u, "cobertura_universo_pct": cobertura, "insiders_por_mes": cobertura_ins,
-           "n_registros_insider": int(len(ins)), "estrategias": {}}
+           "n_registros_insider": int(len(ins)), "trimestres_sec_faltantes": sin_sec,
+           "insider_ultima_fecha": None if ins.empty else str(ins.fecha.max().date()), "estrategias": {}}
     for nombre, (r, ops, carteras) in res.items():
         a_is = "2006-05" if nombre == "insiders" else "2005-01"
         tipo = "proteger" if nombre == "tendencia" else "ganar"

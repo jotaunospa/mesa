@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mesa 2 · Tres estrategias contra el SPY</title>
+<meta name="description" content="Prueba histórica (2005–2026) de momentum, tendencia e insiders contra comprar el SPY y no hacer nada. Papel; no recomienda nada.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&family=Martian+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#FFF6EA; --card:#FFFDF8; --ink:#1C1A22; --text:#1C1A22; --muted:#5D5767; --soft:#EFE6D8;
+  --butter:#FFE066; --pink:#FFA9BF; --mint:#B4EEC6; --peach:#FFCBA4; --lilac:#CDBBFF; --sky:#AEDFF7;
+  --on-pastel:#1C1A22; --good:#17803F; --bad:#C4301F; --warn:#9A5A00; --shadow:#1C1A22;
+  --f-disp:'Bricolage Grotesque','Figtree',ui-sans-serif,system-ui,sans-serif;
+  --f-ui:'Figtree',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-num:'Martian Mono',ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;
+  --rc:18px; --bw:2px; --chartbg:#FFFBF4; --grid:#E6DCCB;
+  --s-momentum:#6A4BE0; --s-tendencia:#1F68B5; --s-insiders:#C2410C; --s-spy:#8A8494;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#18161F; --card:#24212D; --ink:#07060A; --text:#F2EDF8; --muted:#B3ABC2; --soft:#2F2B3A;
+  --butter:#F5D24F; --pink:#F59AB2; --mint:#93DDAA; --peach:#F2B488; --lilac:#B39DF5; --sky:#8ECFEF;
+  --good:#6FDB95; --bad:#FF8676; --warn:#F5B451; --shadow:#000000; --chartbg:#1D1A25; --grid:#34303F;
+  --s-momentum:#B9A4FF; --s-tendencia:#7CC4F5; --s-insiders:#FF9F5A; --s-spy:#9C95AA;
+}}
+:root[data-theme="dark"]{
+  --paper:#18161F; --card:#24212D; --ink:#07060A; --text:#F2EDF8; --muted:#B3ABC2; --soft:#2F2B3A;
+  --butter:#F5D24F; --pink:#F59AB2; --mint:#93DDAA; --peach:#F2B488; --lilac:#B39DF5; --sky:#8ECFEF;
+  --good:#6FDB95; --bad:#FF8676; --warn:#F5B451; --shadow:#000000; --chartbg:#1D1A25; --grid:#34303F;
+  --s-momentum:#B9A4FF; --s-tendencia:#7CC4F5; --s-insiders:#FF9F5A; --s-spy:#9C95AA;
+}
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--f-ui);font-size:15px;line-height:1.5;padding-bottom:48px}
+::selection{background:var(--butter);color:var(--on-pastel)}
+h1,h2,h3{margin:0;font-family:var(--f-disp);line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(24px,3.4vw,34px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:22px;font-weight:800}
+h3{font-size:15px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.num{font-family:var(--f-num);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.card{background:var(--card);border:var(--bw) solid var(--ink);border-radius:var(--rc);box-shadow:4px 4px 0 var(--shadow);min-width:0;padding:20px}
+.pos{color:var(--good)}.neg{color:var(--bad)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-top:22px;padding-bottom:18px;flex-wrap:wrap}
+.sub{font-size:14.5px;color:var(--muted);margin-top:6px;max-width:70ch}
+.acciones{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;padding:8px 14px;border:var(--bw) solid var(--ink);border-radius:99px;background:var(--card);box-shadow:2px 2px 0 var(--shadow);text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--soft)}
+.btn.icono{width:40px;height:40px;padding:0;justify-content:center}
+
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:800;padding:1px 9px;border-radius:99px;border:1.5px solid var(--ink);white-space:nowrap;color:var(--on-pastel);letter-spacing:.03em;text-transform:uppercase}
+.chip.no{background:var(--pink)} .chip.medio{background:var(--butter)} .chip.si{background:var(--mint)} .chip.info{background:var(--sky)} .chip.lila{background:var(--lilac)}
+.sem{display:inline-flex;align-items:center;gap:3px;padding:3px 5px;border-radius:99px;background:#1C1A22;border:1.5px solid var(--ink)}
+.sem i{width:10px;height:10px;border-radius:50%;background:#46404F}
+.sem.stop i:nth-child(1){background:#FF5B4F}
+.sem.wait i:nth-child(2){background:#FFC83D}
+.sem.ready i:nth-child(3){background:#4CD681}
+
+.grid{display:grid;gap:18px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-bottom:18px}
+.veredicto h2{font-size:clamp(24px,3vw,32px);margin:8px 0 10px}
+.veredicto p{max-width:62ch}
+.tres{display:grid;gap:10px;margin-top:16px}
+.tres a{display:flex;align-items:center;gap:10px;text-decoration:none;padding:10px 12px;border:1.5px solid var(--ink);border-radius:12px;background:var(--paper)}
+.tres a:hover{background:var(--soft)}
+.tres b{font-family:var(--f-disp);font-size:16px}
+.tres .chip{margin-left:auto;white-space:normal;text-align:center;line-height:1.3;padding:2px 9px}
+.hero>*,.cuerpo>*,.dos>*{min-width:0}
+.cierre h3{margin-bottom:8px}
+.cierre ul,.lista{margin:8px 0 0;padding-left:18px}
+.cierre li,.lista li{margin:4px 0}
+.dato{font-family:var(--f-num);font-weight:500}
+.criterio{margin-bottom:18px}
+.criterio .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
+.criterio .col{border:1.5px solid var(--ink);border-radius:12px;padding:12px 14px;background:var(--paper)}
+.criterio .col h3{margin-bottom:4px}
+
+.estr{margin-bottom:18px}
+.estr .cab{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.estr .cab h2{font-size:24px}
+.estr .que{color:var(--muted);max-width:80ch;margin-bottom:14px}
+.cuerpo{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;align-items:start}
+.graf{border:1.5px solid var(--ink);border-radius:14px;background:var(--chartbg);padding:12px 12px 6px;position:relative}
+.graf .ley{display:flex;gap:14px;font-size:12.5px;font-weight:600;margin:0 0 4px 4px;flex-wrap:wrap}
+.graf .ley span{display:inline-flex;align-items:center;gap:6px}
+.graf .ley i{display:inline-block;width:18px;height:0;border-top:2.5px solid}
+.graf .ley i.dash{border-top-style:dashed}
+.graf svg{display:block;width:100%;height:auto;overflow:visible}
+.graf .eje{font-family:var(--f-num);font-size:10.5px;fill:var(--muted)}
+.graf .rot{font-family:var(--f-ui);font-size:11.5px;font-weight:700}
+.tip{position:absolute;pointer-events:none;background:var(--card);border:1.5px solid var(--ink);border-radius:10px;padding:7px 10px;font-size:12.5px;box-shadow:2px 2px 0 var(--shadow);white-space:nowrap;z-index:2}
+.tip b{font-family:var(--f-num);font-weight:500}
+table.m{width:100%;border-collapse:collapse;font-size:13.5px}
+table.m th,table.m td{padding:6px 6px;border-bottom:1px solid var(--grid);text-align:right}
+table.m th:first-child,table.m td:first-child{text-align:left}
+table.m thead th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:700}
+table.m td{font-family:var(--f-num);font-variant-numeric:tabular-nums}
+table.m td:first-child{font-family:var(--f-ui);font-weight:600}
+table.m tr.per td{font-family:var(--f-ui);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);border-bottom:1.5px solid var(--ink);padding-top:12px}
+.cond{display:grid;gap:6px;margin-top:12px}
+.cond div{display:flex;gap:8px;align-items:flex-start;font-size:13.5px}
+.cond .ic{flex:none;width:20px;height:20px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--on-pastel)}
+.cond .ok{background:var(--mint)} .cond .ko{background:var(--pink)}
+.lectura{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--soft)}
+.lectura h3{margin-bottom:4px}
+.racional{margin-top:10px;font-size:13.5px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.sigue ol{margin:10px 0 0;padding-left:20px}
+.sigue li{margin:8px 0}
+footer{margin-top:8px;font-size:12.5px;color:var(--muted)}
+footer p{margin:4px 0;max-width:110ch}
+
+@media (max-width:900px){
+  .hero,.cuerpo,.dos{grid-template-columns:1fr}
+  .criterio .cols{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:14.5px}
+  .card{padding:16px;border-radius:16px}
+  .estr .cab h2{font-size:21px}
+  table.m{font-size:12.5px}
+  table.m th,table.m td{padding:5px 4px}
+}
+@media (prefers-reduced-motion:no-preference){.card{transition:box-shadow .15s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Mesa 2: tres estrategias contra el SPY</h1>
+      <p class="sub">Prueba histórica en papel, con 20 años de datos diarios. La vara no es ganar plata: es <b>ganarle a comprar el SPY y no hacer nada</b>, después de costos y con un riesgo comparable. No predice nada ni recomienda operar.</p>
+    </div>
+    <div class="acciones">
+      <a class="btn" href="/">← Escáner</a>
+      <button class="btn icono" id="tema" type="button" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">◐</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="card veredicto">
+      <span class="chip no">Veredicto</span>
+      <h2>Ninguna de las tres pasa el criterio completo.</h2>
+      <p id="resumen" class="muted">Cargando…</p>
+      <div class="tres" id="tres"></div>
+    </div>
+    <div class="card cierre">
+      <span class="chip lila">Lo que cerramos el 04-12</span>
+      <h3 style="margin-top:10px">Mesa de Papel (ventana 09:35–10:15, small caps)</h3>
+      <p>El criterio de detención <b>se cumplió</b>: 4 de 4 semanas, 18 aptas, retorno neto medio <span class="dato neg">−5,97%</span>, intervalo de 90% <span class="dato">[−9,19%, −2,75%]</span>, entero bajo cero.</p>
+      <ul>
+        <li>Antes de costos sube (+5,0%); después pierde (−4,1%, n = 591). El spread y el deslizamiento se lo comen.</li>
+        <li>Con las reglas completas: 0 operaciones en 21 días. Aflojarlas deja entrar operaciones que también pierden.</li>
+        <li>En acciones grandes, la misma ventana se mueve ~0%.</li>
+      </ul>
+      <p style="margin-top:10px" class="small muted">Por eso aquí cambia el <b>plazo</b> (meses), no solo el tamaño de las acciones.</p>
+    </div>
+  </section>
+
+  <section class="card criterio">
+    <span class="chip info">Fijado antes de mirar</span>
+    <h2 style="margin-top:10px">El criterio</h2>
+    <p class="muted" style="margin-top:6px">Las reglas y el criterio se subieron al repositorio antes de la primera corrida (<a href="https://github.com/jotaunospa/mesa/blob/main/analisis/estrategias.py" target="_blank" rel="noopener">analisis/estrategias.py</a>, commit <span class="num">9eeda35</span>). Después solo se arregló de dónde se leía la lista histórica del S&amp;P 500, sin haber visto resultados. <b>En muestra</b> = 2005–2020; <b>fuera de muestra</b> = 2021–hoy, sin tocar nada.</p>
+    <div class="cols">
+      <div class="col"><h3>Momentum e Insiders</h3><p class="small">Pasan si su retorno anual neto supera al del SPY <b>y</b> su peor caída no es más de 1,25 veces la del SPY. Se confirman si repiten las dos cosas fuera de muestra.</p></div>
+      <div class="col"><h3>Tendencia</h3><p class="small">Busca proteger: pasa si su peor caída es como máximo 0,75 veces la del SPY <b>y</b> su retorno anual no queda más de 2 puntos bajo el del SPY.</p></div>
+      <div class="col"><h3>Después</h3><p class="small">Solo las que pasan y se confirman van a papel hacia adelante (3 a 6 meses). Ninguna va a dinero real por este informe.</p></div>
+    </div>
+  </section>
+
+  <div id="estrategias"></div>
+
+  <section class="dos">
+    <div class="card">
+      <span class="chip medio">Noviembre 2026</span>
+      <h2 style="margin-top:10px">El mes de la Mesa</h2>
+      <p class="muted" style="margin-top:6px">Lo que habría hecho cada una en el mismo mes en que medimos la ventana. <b>Un mes no dice nada</b>: está aquí solo para conectar con lo que vimos.</p>
+      <table class="m" style="margin-top:10px" id="nov"></table>
+    </div>
+    <div class="card">
+      <span class="chip no">Sesgos y límites</span>
+      <h2 style="margin-top:10px">Lo que puede estar mal</h2>
+      <ul class="lista small" id="sesgos"></ul>
+    </div>
+  </section>
+
+  <section class="card sigue" style="margin-bottom:18px">
+    <span class="chip lila">Qué sigue · decide José</span>
+    <h2 style="margin-top:10px">Lo que dicen estos números</h2>
+    <ol>
+      <li><b>Ganarle al SPY es difícil, incluso con reglas que tienen décadas de estudios.</b> Momentum ganó más fuera de muestra, pero con caídas de −42% contra −24% del SPY. Insiders no le ganó en ningún período. Tendencia protegió en 2005–2020 (−17% contra −51%), pero desde 2021 se quedó 6 puntos al año atrás.</li>
+      <li><b>Probar 20 variantes hasta que una "gane" sería hacerse trampa.</b> El criterio se fijó antes; cambiar parámetros ahora solo encontraría la casualidad que mejor calza con el pasado.</li>
+      <li><b>La conclusión práctica apunta a Faro:</b> aporte mensual a un ETF del índice (el núcleo que ya sigues), con pocas operaciones al mes y el costo de cambio pagado una sola vez al depositar.</li>
+      <li>Si quieres seguir aprendiendo en papel, la Mesa sirve como escuela para leer gráficos, sin pretender ganar.</li>
+    </ol>
+  </section>
+
+  <footer>
+    <p id="pie"></p>
+    <p>Fuentes: precios diarios ajustados de Yahoo Finance; miembros históricos del S&amp;P 500 de <a href="https://github.com/fja05680/sp500" target="_blank" rel="noopener">fja05680/sp500</a>; compras de insiders de los <i>Insider Transactions Data Sets</i> de la SEC; caja = BIL desde 2007. Costos supuestos: 0,05% por lado (Racional no cobra comisión por operación; no se cuenta el tipo de cambio ni impuestos).</p>
+    <p>Esto es papel y aprendizaje. Si algún día una acción pasa a dinero real, se verifica antes en EDGAR (Formulario 4 para insiders, 10-Q para acciones en circulación).</p>
+  </footer>
+</div>
+
+<script>
+const root = document.documentElement;
+try { const t = localStorage.getItem("esc-tema"); if (t) root.dataset.theme = t; } catch (e) {}
+document.getElementById("tema").addEventListener("click", () => {
+  const oscuro = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  root.dataset.theme = oscuro ? "light" : "dark";
+  try { localStorage.setItem("esc-tema", root.dataset.theme); } catch (e) {}
+  dibujarTodo();
+});
+
+const NOMBRE = { momentum: "Momentum 12-1", tendencia: "Tendencia (SPY sobre su promedio de 10 meses)", insiders: "Compras de insiders" };
+const CORTO = { momentum: "Momentum", tendencia: "Tendencia", insiders: "Insiders" };
+const QUE = {
+  momentum: "Cada mes, las 10 acciones del S&P 500 que más subieron de hace 12 meses a hace 1 mes (se salta el último), con pesos iguales. Se mantienen un mes.",
+  tendencia: "Cada fin de mes: si el SPY cierra sobre el promedio de sus últimos 10 cierres mensuales, se queda en SPY; si no, pasa a caja (BIL).",
+  insiders: "Empresas del S&P 500 donde directores o ejecutivos compraron acciones en bolsa con plata propia (Formulario 4, código P), al menos US$ 50.000 en los últimos 3 meses según la fecha en que se hizo público. Hasta 10, 10% cada una; lo que sobra queda en SPY.",
+};
+const fmt = (x, d = 1) => x == null ? "—" : (x > 0 ? "+" : x < 0 ? "−" : "") + Math.abs(x).toFixed(d).replace(".", ",");
+const fmtN = (x, d = 2) => x == null ? "—" : x.toFixed(d).replace(".", ",").replace("-", "−");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let D;
+
+function semaforo(estado) {
+  const c = estado === "pasa y se confirma" ? "ready" : estado.startsWith("pasa") ? "wait" : "stop";
+  return `<span class="sem ${c}" aria-hidden="true"><i></i><i></i><i></i></span>`;
+}
+function chipEstado(estado) {
+  const c = estado === "pasa y se confirma" ? "si" : estado.startsWith("pasa") ? "medio" : "no";
+  return `<span class="chip ${c}">${esc(estado)}</span>`;
+}
+
+function condiciones(k, e) {
+  const tipo = e.tipo, out = [];
+  for (const [per, nom] of [["en_muestra", "En muestra"], ["fuera_muestra", "Fuera de muestra"]]) {
+    const m = e[per].estrategia, s = e[per].spy;
+    if (!m.cagr && m.cagr !== 0) continue;
+    if (tipo === "proteger") {
+      const a = m.max_dd >= 0.75 * s.max_dd, b = m.cagr >= s.cagr - 2;
+      out.push([a, `${nom}: peor caída ${fmt(m.max_dd)}% contra ${fmt(s.max_dd)}% del SPY (tope ${fmt(0.75 * s.max_dd)}%)`]);
+      out.push([b, `${nom}: retorno anual ${fmt(m.cagr, 2)}% contra ${fmt(s.cagr, 2)}% (no más de 2 puntos atrás)`]);
+    } else {
+      const a = m.cagr > s.cagr, b = m.max_dd >= 1.25 * s.max_dd;
+      out.push([a, `${nom}: retorno anual ${fmt(m.cagr, 2)}% contra ${fmt(s.cagr, 2)}% del SPY`]);
+      out.push([b, `${nom}: peor caída ${fmt(m.max_dd)}% contra ${fmt(s.max_dd)}% (tope ${fmt(1.25 * s.max_dd)}%)`]);
+    }
+  }
+  return out.map(([ok, t]) => `<div><span class="ic ${ok ? "ok" : "ko"}" aria-label="${ok ? "cumple" : "no cumple"}">${ok ? "✓" : "✕"}</span><span>${t}</span></div>`).join("");
+}
+
+function tabla(e) {
+  const fila = (n, a, b, d = 2, suf = "%") => `<tr><td>${n}</td><td>${a}</td><td>${b}</td></tr>`;
+  let h = `<thead><tr><th></th><th>${CORTO[e._k]}</th><th>SPY</th></tr></thead><tbody>`;
+  for (const [per, nom] of [["en_muestra", "En muestra"], ["fuera_muestra", "Fuera de muestra"]]) {
+    const m = e[per].estrategia, s = e[per].spy;
+    h += `<tr class="per"><td colspan="3">${nom} · ${e[per].desde.replace("-", "/")}–${e[per].hasta.replace("-", "/")}</td></tr>`;
+    h += fila("Retorno anual", `<span class="${m.cagr >= s.cagr ? "pos" : "neg"}">${fmt(m.cagr, 2)}%</span>`, `${fmt(s.cagr, 2)}%`);
+    h += fila("Total del período", `${fmt(m.total, 0)}%`, `${fmt(s.total, 0)}%`);
+    h += fila("Peor caída", `<span class="${m.max_dd >= s.max_dd ? "pos" : "neg"}">${fmt(m.max_dd)}%</span>`, `${fmt(s.max_dd)}%`);
+    h += fila("Volatilidad anual", `${fmtN(m.vol, 1)}%`, `${fmtN(s.vol, 1)}%`);
+    h += fila("Peor mes", `${fmt(m.peor_mes)}%`, `${fmt(s.peor_mes)}%`);
+    h += fila("Meses que le gana al SPY", m.meses_gana_spy || "—", "");
+  }
+  return h + "</tbody>";
+}
+
+const LECTURA = {
+  momentum: (e) => `Entre 2005 y 2020 ganó menos que el SPY (${fmt(e.en_muestra.estrategia.cagr, 2)}% contra ${fmt(e.en_muestra.spy.cagr, 2)}% al año) con caídas más hondas. Desde 2021 ganó más (${fmt(e.fuera_muestra.estrategia.cagr, 2)}% contra ${fmt(e.fuera_muestra.spy.cagr, 2)}%), pero con una caída de ${fmt(e.fuera_muestra.estrategia.max_dd)}% contra ${fmt(e.fuera_muestra.spy.max_dd)}% y una volatilidad más del doble. Diez acciones concentradas: cuando acierta gana mucho, y cuando se da vuelta duele mucho.`,
+  tendencia: (e) => `Hizo lo que promete en 2005–2020: esquivó la mayor parte de 2008 (peor caída ${fmt(e.en_muestra.estrategia.max_dd)}% contra ${fmt(e.en_muestra.spy.max_dd)}%) a cambio de ~1 punto al año. Desde 2021 no: el mercado tuvo bajadas cortas y rebotes rápidos, la regla salía y volvía tarde, y quedó ${fmt(e.fuera_muestra.spy.cagr - e.fuera_muestra.estrategia.cagr, 1).replace("+", "")} puntos al año atrás sin proteger más (${fmt(e.fuera_muestra.estrategia.max_dd)}% contra ${fmt(e.fuera_muestra.spy.max_dd)}%).`,
+  insiders: (e) => `No le ganó al SPY en ninguno de los dos períodos (${fmt(e.en_muestra.estrategia.cagr, 2)}% contra ${fmt(e.en_muestra.spy.cagr, 2)}% en muestra; ${fmt(e.fuera_muestra.estrategia.cagr, 2)}% contra ${fmt(e.fuera_muestra.spy.cagr, 2)}% fuera). En las empresas gigantes del S&P 500 la señal de los insiders casi no aparece; los estudios la encuentran sobre todo en empresas más chicas.`,
+};
+
+function render() {
+  const E = D.estrategias, ks = ["momentum", "tendencia", "insiders"];
+  ks.forEach(k => E[k]._k = k);
+  const pasa = ks.filter(k => E[k].veredicto.pasa_historica).map(k => CORTO[k]);
+  document.getElementById("resumen").innerHTML =
+    `Con datos de ${E.momentum.en_muestra.desde.slice(0, 4)} a ${D.ultimo_mes.replace("-", "/")}, ninguna le gana al SPY de forma consistente con un riesgo comparable. ` +
+    (pasa.length ? `${pasa.join(" y ")} pasó la etapa en muestra, pero no se confirmó desde 2021. ` : "") +
+    `Según el criterio, <b>ninguna va a papel hacia adelante</b>.`;
+  document.getElementById("tres").innerHTML = ks.map(k =>
+    `<a href="#e-${k}">${semaforo(E[k].veredicto.estado)}<b>${CORTO[k]}</b>${chipEstado(E[k].veredicto.estado)}</a>`).join("");
+
+  document.getElementById("estrategias").innerHTML = ks.map(k => {
+    const e = E[k];
+    const ops = `En promedio <b class="num">${fmtN(e.ops_mes_promedio, 1)}</b> compras y ventas al mes (máximo ${e.ops_mes_max}). ` +
+      (e.meses_sobre_10_ops ? `<b>${e.meses_sobre_10_ops} meses pasaron de 10</b>, el tope del plan Free de Racional.` : `Cabe en el plan Free de Racional (10 al mes).`);
+    return `<section class="card estr" id="e-${k}">
+      <div class="cab">${semaforo(e.veredicto.estado)}<h2>${NOMBRE[k]}</h2>${chipEstado(e.veredicto.estado)}</div>
+      <p class="que">${QUE[k]}</p>
+      <div class="cuerpo">
+        <div>
+          <div class="graf" data-k="${k}">
+            <div class="ley"><span><i style="border-color:var(--s-${k})"></i>${CORTO[k]}</span><span><i class="dash" style="border-color:var(--s-spy)"></i>SPY</span><span class="muted" style="font-weight:500">US$ 1 invertido, escala logarítmica</span></div>
+            <svg role="img" aria-label="Crecimiento de un dólar: ${CORTO[k]} contra SPY"></svg>
+          </div>
+          <div class="cond">${condiciones(k, e)}</div>
+          <p class="racional muted">${ops}</p>
+        </div>
+        <div>
+          <table class="m">${tabla(e)}</table>
+          <div class="lectura"><h3>Lectura</h3><p class="small">${LECTURA[k](e)}</p></div>
+        </div>
+      </div>
+    </section>`;
+  }).join("");
+
+  document.getElementById("nov").innerHTML = `<thead><tr><th></th><th>Noviembre 2026</th></tr></thead><tbody>` +
+    ks.map(k => `<tr><td>${CORTO[k]}</td><td class="${E[k].noviembre_2026 >= 0 ? "pos" : "neg"}">${fmt(E[k].noviembre_2026, 2)}%</td></tr>`).join("") +
+    `<tr><td>SPY</td><td>${fmt(D.spy_noviembre_2026, 2)}%</td></tr></tbody>`;
+
+  const cov = D.cobertura_universo_pct, kc = Object.keys(cov).sort();
+  const c05 = cov["2005-01"], c20 = cov["2020-12"], cU = cov[kc[kc.length - 1]];
+  document.getElementById("sesgos").innerHTML = [
+    `<b>Supervivencia:</b> de los miembros del S&amp;P 500 de cada mes, Yahoo tiene precio para el ${fmtN(c05, 0)}% en 2005, el ${fmtN(c20, 0)}% en 2020 y el ${fmtN(cU, 0)}% hoy. Las que faltan son sobre todo empresas que quebraron o fueron compradas. Eso <b>favorece</b> a momentum e insiders, y aun así no pasaron.`,
+    `<b>Lista histórica imperfecta:</b> la composición del índice viene de un repositorio público (hasta el 18-08-2026); puede tener huecos.`,
+    `<b>Insiders sin datos recientes:</b> la SEC todavía no publica los trimestres después de marzo de 2026 (${D.trimestres_sec_faltantes.length} faltantes). Desde junio de 2026 la estrategia quedó 100% en SPY, así que los últimos meses fuera de muestra son SPY puro.`,
+    `<b>Costos supuestos:</b> 0,05% por lado. No cuenta el 0,99% de cambio al depositar (igual para todas y para el SPY), los impuestos ni que comprar 10 acciones con US$ 50–160 al mes exige acciones fraccionadas.`,
+    `<b>Retornos con dividendos reinvertidos</b> (precios ajustados). Un mes con una acción que dejó de cotizar cuenta 0% ese mes.`,
+    `<b>Un solo camino histórico:</b> 2005–2026 incluye 2008, 2020 y 2022, pero no garantiza cómo se comporta el futuro. Nada de esto predice nada.`,
+  ].map(x => `<li>${x}</li>`).join("");
+
+  document.getElementById("pie").textContent = `Datos generados el ${D.generado.slice(0, 10)} en GitHub Actions (${D.duracion_s} s). Último mes completo: ${D.ultimo_mes}. ${D.n_registros_insider.toLocaleString("es-CL")} compras de insiders leídas (última presentación: ${D.insider_ultima_fecha}).`;
+  dibujarTodo();
+}
+
+function serie(curva, desde) {
+  const ks = Object.keys(curva).filter(m => m >= desde).sort();
+  let v = 1; const out = [];
+  for (const m of ks) { v *= 1 + curva[m]; out.push([m, v]); }
+  return out;
+}
+
+function dibujar(cont) {
+  const k = cont.dataset.k, e = D.estrategias[k];
+  const s1 = serie(e.curva, e.en_muestra.desde);
+  const meses = new Set(s1.map(x => x[0]));
+  const spyC = Object.fromEntries(Object.entries(D.spy_curva).filter(([m]) => meses.has(m)));
+  const s0 = serie(spyC, e.en_muestra.desde);
+  const svg = cont.querySelector("svg");
+  const W = Math.max(300, cont.clientWidth - 24), H = W < 480 ? 220 : 260;
+  const pl = 44, pr = 74, pt = 10, pb = 26;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const all = s1.concat(s0).map(x => x[1]);
+  const lo = Math.log(Math.min(...all) * 0.9), hi = Math.log(Math.max(...all) * 1.1);
+  const n = s1.length;
+  const X = i => pl + (W - pl - pr) * i / (n - 1), Y = v => pt + (H - pt - pb) * (1 - (Math.log(v) - lo) / (hi - lo));
+  const css = getComputedStyle(document.documentElement);
+  const col = css.getPropertyValue(`--s-${k}`).trim(), cspy = css.getPropertyValue("--s-spy").trim(), grid = css.getPropertyValue("--grid").trim(), ink = css.getPropertyValue("--text").trim();
+  const ticks = [0.5, 1, 2, 4, 8, 16, 32].filter(v => Math.log(v) > lo && Math.log(v) < hi);
+  let g = ticks.map(v => `<line x1="${pl}" x2="${W - pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="${grid}" stroke-width="1"/><text class="eje" x="${pl - 6}" y="${Y(v) + 3.5}" text-anchor="end">${v < 1 ? "0,5" : v}×</text>`).join("");
+  const anos = s1.map((x, i) => [x[0], i]).filter(([m]) => m.endsWith("-01") && +m.slice(0, 4) % (W < 480 ? 5 : 3) === 0);
+  g += anos.map(([m, i]) => `<text class="eje" x="${X(i)}" y="${H - 6}" text-anchor="middle">${m.slice(0, 4)}</text>`).join("");
+  const iOS = s1.findIndex(x => x[0] >= "2021-01");
+  if (iOS > 0) g += `<line x1="${X(iOS)}" x2="${X(iOS)}" y1="${pt}" y2="${H - pb}" stroke="${ink}" stroke-width="1" stroke-dasharray="2 3" opacity=".55"/><text class="eje" x="${X(iOS) + 4}" y="${H - pb - 6}">fuera de muestra →</text>`;
+  const path = (s, c, d) => `<path d="${s.map((x, i) => (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(x[1]).toFixed(1)).join("")}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round" ${d ? 'stroke-dasharray="5 4"' : ""}/>`;
+  g += path(s0, cspy, true) + path(s1, col, false);
+  const f1 = s1[n - 1][1], f0 = s0[s0.length - 1][1];
+  let y1 = Y(f1), y0 = Y(f0);
+  const sep = 34; if (Math.abs(y1 - y0) < sep) { const m = (y1 + y0) / 2, h = sep / 2; if (y1 < y0) { y1 = m - h; y0 = m + h; } else { y1 = m + h; y0 = m - h; } }
+  const lab = (y, t, v, c) => `<text class="rot" x="${W - pr + 8}" y="${y + 4}" fill="${ink}">${t}</text><text class="eje" x="${W - pr + 8}" y="${y + 16}">${v.toFixed(2).replace(".", ",")}×</text><circle cx="${W - pr}" cy="${Y(v)}" r="3.5" fill="${c}" stroke="${css.getPropertyValue("--chartbg").trim()}" stroke-width="2"/>`;
+  g += lab(y1 - 6, CORTO[k], f1, col) + lab(y0 - 6, "SPY", f0, cspy);
+  g += `<line class="cruz" x1="0" x2="0" y1="${pt}" y2="${H - pb}" stroke="${ink}" stroke-width="1" opacity="0"/><rect class="hit" x="${pl}" y="${pt}" width="${W - pl - pr}" height="${H - pt - pb}" fill="transparent"/>`;
+  svg.innerHTML = g;
+  const hit = svg.querySelector(".hit"), cruz = svg.querySelector(".cruz");
+  let tip = cont.querySelector(".tip"); if (!tip) { tip = document.createElement("div"); tip.className = "tip"; tip.hidden = true; cont.appendChild(tip); }
+  const mover = ev => {
+    const r = svg.getBoundingClientRect(), x = (ev.clientX - r.left) * W / r.width;
+    const i = Math.max(0, Math.min(n - 1, Math.round((x - pl) / (W - pl - pr) * (n - 1))));
+    cruz.setAttribute("x1", X(i)); cruz.setAttribute("x2", X(i)); cruz.setAttribute("opacity", ".35");
+    const m = s1[i][0], v0 = (s0.find(x => x[0] === m) || [0, null])[1];
+    tip.innerHTML = `<div class="muted">${m.replace("-", "/")}</div><div>${CORTO[k]}: <b>${s1[i][1].toFixed(2).replace(".", ",")}×</b></div><div>SPY: <b>${v0 ? v0.toFixed(2).replace(".", ",") + "×" : "—"}</b></div>`;
+    tip.hidden = false;
+    const px = X(i) * r.width / W + 12, w = tip.offsetWidth;
+    tip.style.left = (px + w > cont.clientWidth ? px - w - 24 : px) + "px"; tip.style.top = "36px";
+  };
+  hit.addEventListener("pointermove", mover); hit.addEventListener("pointerdown", mover);
+  hit.addEventListener("pointerleave", () => { tip.hidden = true; cruz.setAttribute("opacity", "0"); });
+}
+function dibujarTodo() { if (D) document.querySelectorAll(".graf").forEach(dibujar); }
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(dibujarTodo, 150); });
+
+fetch("/estrategias/estrategias.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => { D = d; render(); })
+  .catch(() => { document.getElementById("resumen").textContent = "No se pudieron cargar los resultados (estrategias.json). Recarga la página."; });
+</script>
+</body>
+</html>

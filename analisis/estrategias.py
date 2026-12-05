@@ -84,14 +84,16 @@ def miembros_sp500():
     t0 = next(t for t in tablas if any("symbol" in plano(c).lower() for c in t.columns))
     csym = next(c for c in t0.columns if "symbol" in plano(c).lower())
     actual = {yahoo(s) for s in t0[csym].dropna()}
-    ch = next(t for t in tablas if any("added" in plano(c).lower() for c in t.columns)
-              and any("removed" in plano(c).lower() for c in t.columns)).copy()
+    for i, t in enumerate(tablas[:8]):
+        print("wikipedia tabla", i, t.shape, [plano(c) for c in t.columns][:8], file=sys.stderr)
+    ch = next(t for t in tablas if any("add" in plano(c).lower() for c in t.columns)
+              and any("remov" in plano(c).lower() for c in t.columns)).copy()
     ch.columns = [plano(c) for c in ch.columns]
     print("wikipedia: actual", len(actual), "| columnas de cambios:", list(ch.columns), file=sys.stderr)
     low = {c: c.lower() for c in ch.columns}
     cfecha = next((c for c in ch.columns if "date" in low[c]), ch.columns[0])
-    cadd = next(c for c in ch.columns if "added" in low[c] and ("ticker" in low[c] or "symbol" in low[c]))
-    crem = next(c for c in ch.columns if "removed" in low[c] and ("ticker" in low[c] or "symbol" in low[c]))
+    cadd = next(c for c in ch.columns if "add" in low[c] and ("ticker" in low[c] or "symbol" in low[c]))
+    crem = next(c for c in ch.columns if "remov" in low[c] and ("ticker" in low[c] or "symbol" in low[c]))
     cambios = []
     for _, r in ch.iterrows():
         try:

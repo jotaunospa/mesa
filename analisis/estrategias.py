@@ -9,8 +9,10 @@ detención cumplido. El costo por operación y el ruido de minutos se comían to
 (semanas a meses), el universo (S&P 500) y la vara: NO basta con ganar plata; hay que ganarle a comprar
 el SPY y no hacer nada, después de costos.
 
-UNIVERSO: miembros del S&P 500 en cada fecha, reconstruidos con la tabla de cambios de Wikipedia
-("List of S&P 500 companies"), hacia atrás desde la lista actual. Imperfecto: la tabla tiene huecos y
+UNIVERSO: miembros del S&P 500 en cada fecha, del archivo de componentes históricos del repositorio
+público fja05680/sp500 (fecha → lista de tickers). Cambio de fuente el 04-12, ANTES de ver resultados:
+Wikipedia ya no trae la tabla de cambios en esa página. Si ese archivo no responde, se usa la lista
+actual de Wikipedia y el informe lo marca (sesgo de supervivencia mucho mayor). Imperfecto: hay huecos y
 Yahoo no tiene precio de muchas empresas que salieron (quiebras, compras). Lo que no tiene precio queda
 fuera, y eso deja un sesgo de supervivencia que favorece a las estrategias. Se informa la cobertura por mes.
 
@@ -78,47 +80,35 @@ def yahoo(t: str) -> str:
 
 # ---------- universo ----------
 def miembros_sp500():
+    """Devuelve (fechas, listas, fuente): componentes por fecha, ordenados por fecha ascendente."""
+    api = "https://api.github.com/repos/fja05680/sp500/contents"
+    try:
+        arch = requests.get(api, headers=UA_WEB, timeout=30).json()
+        csvs = [a for a in arch if isinstance(a, dict) and a.get("name", "").startswith("S&P 500 Historical Components")
+                and a["name"].endswith(".csv")]
+        csvs.sort(key=lambda a: a["name"])
+        url = csvs[-1]["download_url"]
+        df = pd.read_csv(io.StringIO(requests.get(url, headers=UA_WEB, timeout=60).text))
+        df.columns = [c.strip().lower() for c in df.columns]
+        df["date"] = pd.to_datetime(df["date"])
+        df = df.sort_values("date")
+        fechas = [d.date() for d in df["date"]]
+        listas = [{yahoo(x) for x in str(t).split(",") if x.strip()} for t in df["tickers"]]
+        print("universo: fja05680/sp500", csvs[-1]["name"], len(df), "fechas", fechas[0], "→", fechas[-1],
+              "| últimos", len(listas[-1]), file=sys.stderr)
+        return fechas, listas, f"fja05680/sp500 ({csvs[-1]['name']})"
+    except Exception as e:
+        print("universo: fja05680 falló", type(e).__name__, e, file=sys.stderr)
     html = requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies", headers=UA_WEB, timeout=30).text
-    tablas = pd.read_html(io.StringIO(html))
-    plano = lambda c: " ".join(dict.fromkeys(str(x) for x in c)) if isinstance(c, tuple) else str(c)
-    t0 = next(t for t in tablas if any("symbol" in plano(c).lower() for c in t.columns))
-    csym = next(c for c in t0.columns if "symbol" in plano(c).lower())
-    actual = {yahoo(s) for s in t0[csym].dropna()}
-    for i, t in enumerate(tablas[:8]):
-        print("wikipedia tabla", i, t.shape, [plano(c) for c in t.columns][:8], file=sys.stderr)
-    ch = next(t for t in tablas if any("add" in plano(c).lower() for c in t.columns)
-              and any("remov" in plano(c).lower() for c in t.columns)).copy()
-    ch.columns = [plano(c) for c in ch.columns]
-    print("wikipedia: actual", len(actual), "| columnas de cambios:", list(ch.columns), file=sys.stderr)
-    low = {c: c.lower() for c in ch.columns}
-    cfecha = next((c for c in ch.columns if "date" in low[c]), ch.columns[0])
-    cadd = next(c for c in ch.columns if "add" in low[c] and ("ticker" in low[c] or "symbol" in low[c]))
-    crem = next(c for c in ch.columns if "remov" in low[c] and ("ticker" in low[c] or "symbol" in low[c]))
-    cambios = []
-    for _, r in ch.iterrows():
-        try:
-            f = pd.to_datetime(r[cfecha]).date()
-        except Exception:
-            continue
-        a = yahoo(r[cadd]) if isinstance(r[cadd], str) and r[cadd].strip() else None
-        b = yahoo(r[crem]) if isinstance(r[crem], str) and r[crem].strip() else None
-        cambios.append((f, a, b))
-    cambios.sort(key=lambda x: x[0], reverse=True)
-    if cambios:
-        print("wikipedia: cambios", len(cambios), "desde", cambios[-1][0], "hasta", cambios[0][0], file=sys.stderr)
-    return actual, cambios
+    t0 = pd.read_html(io.StringIO(html))[0]
+    actual = {yahoo(x) for x in t0["Symbol"].dropna()}
+    return [date(1990, 1, 1)], [actual], "Wikipedia, solo la lista ACTUAL (sesgo de supervivencia alto)"
 
 
-def miembros_en(fecha: date, actual: set, cambios: list) -> set:
-    s = set(actual)
-    for f, a, b in cambios:
-        if f <= fecha:
-            break
-        if a:
-            s.discard(a)
-        if b:
-            s.add(b)
-    return s
+def miembros_en(fecha: date, fechas: list, listas: list) -> set:
+    import bisect
+    i = bisect.bisect_right(fechas, fecha) - 1
+    return listas[max(i, 0)]
 
 
 # ---------- precios ----------
@@ -219,8 +209,9 @@ def evaluar(m_is, spy_is, m_os, spy_os, tipo):
 
 def main(salida: str):
     t0 = time.time()
-    actual, cambios = miembros_sp500()
-    todos = set(actual) | {a for _, a, _ in cambios if a} | {b for _, _, b in cambios if b}
+    fechas_u, listas_u, fuente_u = miembros_sp500()
+    desde_u = date(2003, 12, 1)
+    todos = set(miembros_en(desde_u, fechas_u, listas_u)).union(*[l for f, l in zip(fechas_u, listas_u) if f >= desde_u])
     tickers = sorted(todos | {"SPY", "BIL"})
     P = precios(tickers)
     meses = P.index
@@ -231,7 +222,7 @@ def main(salida: str):
     # universo por mes y cobertura
     miembros, cobertura = {}, {}
     for t in meses:
-        s = miembros_en(t.date(), actual, cambios)
+        s = miembros_en(t.date(), fechas_u, listas_u)
         con = {x for x in s if x in P.columns and not pd.isna(P.at[t, x])}
         miembros[t] = con
         cobertura[t.strftime("%Y-%m")] = round(len(con) / max(len(s), 1) * 100, 1)
@@ -312,7 +303,7 @@ def main(salida: str):
     out = {"generado": datetime.utcnow().isoformat(timespec="minutes") + "Z", "ultimo_mes": ult,
            "duracion_s": None, "parametros": {"top": TOP, "costo_lado_pct": COSTO_LADO * 100,
                                                "insider_min_usd": INSIDER_MIN_USD, "insider_meses": INSIDER_MESES},
-           "cobertura_universo_pct": cobertura, "insiders_por_mes": cobertura_ins,
+           "fuente_universo": fuente_u, "cobertura_universo_pct": cobertura, "insiders_por_mes": cobertura_ins,
            "n_registros_insider": int(len(ins)), "estrategias": {}}
     for nombre, (r, ops, carteras) in res.items():
         a_is = "2006-05" if nombre == "insiders" else "2005-01"

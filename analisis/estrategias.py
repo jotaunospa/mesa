@@ -83,25 +83,30 @@ def miembros_sp500():
     """Devuelve (fechas, listas, fuente): componentes por fecha, ordenados por fecha ascendente."""
     api = "https://api.github.com/repos/fja05680/sp500/contents"
     try:
-        arch = requests.get(api, headers=UA_WEB, timeout=30).json()
-        print("universo: archivos del repo:", [a.get("name") for a in arch if isinstance(a, dict)], file=sys.stderr)
-        csvs = [a for a in arch if isinstance(a, dict) and a.get("name", "").startswith("S&P 500 Historical Components")
-                and a["name"].endswith(".csv")]
-        import re as _re
-        def fecha_nombre(a):
-            m = _re.search(r"(\d{2})-(\d{2})-(\d{4})", a["name"])
-            return (m.group(3), m.group(1), m.group(2)) if m else ("0000", "00", "00")
-        csvs.sort(key=fecha_nombre)  # el más reciente por la fecha del nombre, no por orden alfabético
-        url = csvs[-1]["download_url"]
-        df = pd.read_csv(io.StringIO(requests.get(url, headers=UA_WEB, timeout=60).text))
-        df.columns = [c.strip().lower() for c in df.columns]
-        df["date"] = pd.to_datetime(df["date"])
-        df = df.sort_values("date")
-        fechas = [d.date() for d in df["date"]]
-        listas = [{yahoo(x) for x in str(t).split(",") if x.strip()} for t in df["tickers"]]
-        print("universo: fja05680/sp500", csvs[-1]["name"], len(df), "fechas", fechas[0], "→", fechas[-1],
-              "| últimos", len(listas[-1]), file=sys.stderr)
-        return fechas, listas, f"fja05680/sp500 ({csvs[-1]['name']})"
+        arch = {a["name"]: a["download_url"] for a in requests.get(api, headers=UA_WEB, timeout=30).json()
+                if isinstance(a, dict) and a.get("download_url")}
+        print("universo: archivos del repo:", sorted(arch), file=sys.stderr)
+        # 1) componentes por fecha, versión actualizada; 2) inicio y fin por ticker; 3) versión base (llega a 2019)
+        for nombre in sorted((n for n in arch if n.startswith("S&P 500 Historical Components") and "Updated" in n), reverse=True):
+            df = pd.read_csv(io.StringIO(requests.get(arch[nombre], headers=UA_WEB, timeout=60).text))
+            df.columns = [c.strip().lower() for c in df.columns]
+            df["date"] = pd.to_datetime(df["date"])
+            df = df.sort_values("date")
+            fechas = [d.date() for d in df["date"]]
+            listas = [{yahoo(x) for x in str(t).split(",") if x.strip()} for t in df["tickers"]]
+            print("universo:", nombre, len(df), "fechas", fechas[0], "→", fechas[-1], "| últimos", len(listas[-1]), file=sys.stderr)
+            if fechas[-1] >= date(2025, 1, 1):
+                return fechas, listas, f"fja05680/sp500 ({nombre}, hasta {fechas[-1]})"
+        if "sp500_ticker_start_end.csv" in arch:
+            df = pd.read_csv(io.StringIO(requests.get(arch["sp500_ticker_start_end.csv"], headers=UA_WEB, timeout=60).text))
+            df.columns = [c.strip().lower() for c in df.columns]
+            df["start_date"] = pd.to_datetime(df["start_date"])
+            df["end_date"] = pd.to_datetime(df["end_date"])
+            fechas = [d.date() for d in pd.date_range("1996-01-31", date.today(), freq="ME")]
+            listas = [{yahoo(r.ticker) for r in df.itertuples() if r.start_date.date() <= f and (pd.isna(r.end_date) or r.end_date.date() > f)}
+                      for f in fechas]
+            print("universo: sp500_ticker_start_end.csv", len(df), "tickers | últimos", len(listas[-1]), file=sys.stderr)
+            return fechas, listas, "fja05680/sp500 (sp500_ticker_start_end.csv)"
     except Exception as e:
         print("universo: fja05680 falló", type(e).__name__, e, file=sys.stderr)
     html = requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies", headers=UA_WEB, timeout=30).text

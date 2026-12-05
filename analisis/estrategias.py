@@ -84,6 +84,7 @@ def miembros_sp500():
     api = "https://api.github.com/repos/fja05680/sp500/contents"
     try:
         arch = requests.get(api, headers=UA_WEB, timeout=30).json()
+        print("universo: archivos del repo:", [a.get("name") for a in arch if isinstance(a, dict)], file=sys.stderr)
         csvs = [a for a in arch if isinstance(a, dict) and a.get("name", "").startswith("S&P 500 Historical Components")
                 and a["name"].endswith(".csv")]
         import re as _re

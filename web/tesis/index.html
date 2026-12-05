@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tesis chips · 90% índice + 10% cadena de los chips</title>
+<meta name="description" content="Prueba en papel: 100.000 CLP al mes, 90% SPY y 10% empresas de la cadena de los chips, mirando 3 a 120 meses atrás.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&family=Martian+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#FFF6EA; --card:#FFFDF8; --ink:#1C1A22; --text:#1C1A22; --muted:#5D5767; --soft:#EFE6D8;
+  --butter:#FFE066; --pink:#FFA9BF; --mint:#B4EEC6; --peach:#FFCBA4; --lilac:#CDBBFF; --sky:#AEDFF7;
+  --on-pastel:#1C1A22; --good:#17803F; --bad:#C4301F; --warn:#9A5A00; --shadow:#1C1A22;
+  --f-disp:'Bricolage Grotesque','Figtree',ui-sans-serif,system-ui,sans-serif;
+  --f-ui:'Figtree',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-num:'Martian Mono',ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;
+  --rc:18px; --bw:2px; --chartbg:#FFFBF4; --grid:#E6DCCB;
+  --s-momentum:#6A4BE0; --s-tendencia:#1F68B5; --s-insiders:#C2410C; --s-spy:#8A8494;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#18161F; --card:#24212D; --ink:#07060A; --text:#F2EDF8; --muted:#B3ABC2; --soft:#2F2B3A;
+  --butter:#F5D24F; --pink:#F59AB2; --mint:#93DDAA; --peach:#F2B488; --lilac:#B39DF5; --sky:#8ECFEF;
+  --good:#6FDB95; --bad:#FF8676; --warn:#F5B451; --shadow:#000000; --chartbg:#1D1A25; --grid:#34303F;
+  --s-momentum:#B9A4FF; --s-tendencia:#7CC4F5; --s-insiders:#FF9F5A; --s-spy:#9C95AA;
+}}
+:root[data-theme="dark"]{
+  --paper:#18161F; --card:#24212D; --ink:#07060A; --text:#F2EDF8; --muted:#B3ABC2; --soft:#2F2B3A;
+  --butter:#F5D24F; --pink:#F59AB2; --mint:#93DDAA; --peach:#F2B488; --lilac:#B39DF5; --sky:#8ECFEF;
+  --good:#6FDB95; --bad:#FF8676; --warn:#F5B451; --shadow:#000000; --chartbg:#1D1A25; --grid:#34303F;
+  --s-momentum:#B9A4FF; --s-tendencia:#7CC4F5; --s-insiders:#FF9F5A; --s-spy:#9C95AA;
+}
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--f-ui);font-size:15px;line-height:1.5;padding-bottom:48px}
+::selection{background:var(--butter);color:var(--on-pastel)}
+h1,h2,h3{margin:0;font-family:var(--f-disp);line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(24px,3.4vw,34px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:22px;font-weight:800}
+h3{font-size:15px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.num{font-family:var(--f-num);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.card{background:var(--card);border:var(--bw) solid var(--ink);border-radius:var(--rc);box-shadow:4px 4px 0 var(--shadow);min-width:0;padding:20px}
+.pos{color:var(--good)}.neg{color:var(--bad)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-top:22px;padding-bottom:18px;flex-wrap:wrap}
+.sub{font-size:14.5px;color:var(--muted);margin-top:6px;max-width:70ch}
+.acciones{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;padding:8px 14px;border:var(--bw) solid var(--ink);border-radius:99px;background:var(--card);box-shadow:2px 2px 0 var(--shadow);text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--soft)}
+.btn.icono{width:40px;height:40px;padding:0;justify-content:center}
+
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:800;padding:1px 9px;border-radius:99px;border:1.5px solid var(--ink);white-space:nowrap;color:var(--on-pastel);letter-spacing:.03em;text-transform:uppercase}
+.chip.no{background:var(--pink)} .chip.medio{background:var(--butter)} .chip.si{background:var(--mint)} .chip.info{background:var(--sky)} .chip.lila{background:var(--lilac)}
+.sem{display:inline-flex;align-items:center;gap:3px;padding:3px 5px;border-radius:99px;background:#1C1A22;border:1.5px solid var(--ink)}
+.sem i{width:10px;height:10px;border-radius:50%;background:#46404F}
+.sem.stop i:nth-child(1){background:#FF5B4F}
+.sem.wait i:nth-child(2){background:#FFC83D}
+.sem.ready i:nth-child(3){background:#4CD681}
+
+.grid{display:grid;gap:18px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-bottom:18px}
+.veredicto h2{font-size:clamp(24px,3vw,32px);margin:8px 0 10px}
+.veredicto p{max-width:62ch}
+.tres{display:grid;gap:10px;margin-top:16px}
+.tres a{display:flex;align-items:center;gap:10px;text-decoration:none;padding:10px 12px;border:1.5px solid var(--ink);border-radius:12px;background:var(--paper)}
+.tres a:hover{background:var(--soft)}
+.tres b{font-family:var(--f-disp);font-size:16px}
+.tres .chip{margin-left:auto;white-space:normal;text-align:center;line-height:1.3;padding:2px 9px}
+.hero>*,.cuerpo>*,.dos>*{min-width:0}
+.cierre h3{margin-bottom:8px}
+.cierre ul,.lista{margin:8px 0 0;padding-left:18px}
+.cierre li,.lista li{margin:4px 0}
+.dato{font-family:var(--f-num);font-weight:500}
+.criterio{margin-bottom:18px}
+.criterio .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
+.criterio .col{border:1.5px solid var(--ink);border-radius:12px;padding:12px 14px;background:var(--paper)}
+.criterio .col h3{margin-bottom:4px}
+
+.estr{margin-bottom:18px}
+.estr .cab{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.estr .cab h2{font-size:24px}
+.estr .que{color:var(--muted);max-width:80ch;margin-bottom:14px}
+.cuerpo{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;align-items:start}
+.graf{border:1.5px solid var(--ink);border-radius:14px;background:var(--chartbg);padding:12px 12px 6px;position:relative}
+.graf .ley{display:flex;gap:14px;font-size:12.5px;font-weight:600;margin:0 0 4px 4px;flex-wrap:wrap}
+.graf .ley span{display:inline-flex;align-items:center;gap:6px}
+.graf .ley i{display:inline-block;width:18px;height:0;border-top:2.5px solid}
+.graf .ley i.dash{border-top-style:dashed}
+.graf svg{display:block;width:100%;height:auto;overflow:visible}
+.graf .eje{font-family:var(--f-num);font-size:10.5px;fill:var(--muted)}
+.graf .rot{font-family:var(--f-ui);font-size:11.5px;font-weight:700}
+.tip{position:absolute;pointer-events:none;background:var(--card);border:1.5px solid var(--ink);border-radius:10px;padding:7px 10px;font-size:12.5px;box-shadow:2px 2px 0 var(--shadow);white-space:nowrap;z-index:2}
+.tip b{font-family:var(--f-num);font-weight:500}
+table.m{width:100%;border-collapse:collapse;font-size:13.5px}
+table.m th,table.m td{padding:6px 6px;border-bottom:1px solid var(--grid);text-align:right}
+table.m th:first-child,table.m td:first-child{text-align:left}
+table.m thead th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:700}
+table.m td{font-family:var(--f-num);font-variant-numeric:tabular-nums}
+table.m td:first-child{font-family:var(--f-ui);font-weight:600}
+table.m tr.per td{font-family:var(--f-ui);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);border-bottom:1.5px solid var(--ink);padding-top:12px}
+.cond{display:grid;gap:6px;margin-top:12px}
+.cond div{display:flex;gap:8px;align-items:flex-start;font-size:13.5px}
+.cond .ic{flex:none;width:20px;height:20px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--on-pastel)}
+.cond .ok{background:var(--mint)} .cond .ko{background:var(--pink)}
+.lectura{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--soft)}
+.lectura h3{margin-bottom:4px}
+.racional{margin-top:10px;font-size:13.5px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.sigue ol{margin:10px 0 0;padding-left:20px}
+.sigue li{margin:8px 0}
+footer{margin-top:8px;font-size:12.5px;color:var(--muted)}
+footer p{margin:4px 0;max-width:110ch}
+
+@media (max-width:900px){
+  .hero,.cuerpo,.dos{grid-template-columns:1fr}
+  .criterio .cols{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:14.5px}
+  .card{padding:16px;border-radius:16px}
+  .estr .cab h2{font-size:21px}
+  table.m{font-size:12.5px}
+  table.m th,table.m td{padding:5px 4px}
+}
+@media (prefers-reduced-motion:no-preference){.card{transition:box-shadow .15s}}
+
+.tabla-scroll{overflow-x:auto;margin-top:12px;-webkit-overflow-scrolling:touch}
+table.v{border-collapse:collapse;font-size:13.5px;min-width:640px;width:100%}
+table.v th,table.v td{padding:7px 8px;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap}
+table.v th:first-child,table.v td:first-child{text-align:left;position:sticky;left:0;background:var(--card)}
+table.v thead th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:700}
+table.v td{font-family:var(--f-num);font-variant-numeric:tabular-nums}
+table.v td:first-child{font-family:var(--f-ui);font-weight:600}
+table.v td .sub{display:block;font-size:11px;color:var(--muted)}
+.cel-pos{background:color-mix(in oklab,var(--mint) 45%,transparent)}
+.cel-neg{background:color-mix(in oklab,var(--pink) 45%,transparent)}
+.cel-na{color:var(--muted)}
+.leyenda{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;margin-top:8px;color:var(--muted)}
+.leyenda span{display:inline-flex;align-items:center;gap:6px}
+.leyenda i{width:14px;height:14px;border-radius:4px;border:1px solid var(--ink)}
+.cesta{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);margin-top:12px}
+.cesta div{border:1.5px solid var(--ink);border-radius:12px;padding:10px 12px;background:var(--paper);font-size:13.5px}
+@media (max-width:700px){.cesta{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Tu tesis, probada hacia atrás</h1>
+      <p class="sub">100.000 CLP al mes: <b>90% al SPY</b> (equivale al VOO) y <b>10% a la cadena de los chips</b>. Se mira qué habría pasado si hubieras empezado hace 3, 6, 12, 24, 36, 60, 84 o 120 meses. Papel; no predice nada.</p>
+    </div>
+    <div class="acciones">
+      <a class="btn" href="/estrategias">← Estrategias</a>
+      <button class="btn icono" id="tema" type="button" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">◐</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="card veredicto">
+      <span class="chip medio">Lectura</span>
+      <h2 id="titular">Cargando…</h2>
+      <p id="bajada" class="muted"></p>
+    </div>
+    <div class="card cierre">
+      <span class="chip no">Antes de leer los números</span>
+      <h3 style="margin-top:10px">Esto es mirar el pasado sabiendo cómo terminó</h3>
+      <ul>
+        <li>Elegimos los chips <b>hoy</b>, justo después del auge de la inteligencia artificial. En 2016 nadie sabía que esta cadena iba a ser la ganadora.</li>
+        <li>La cesta "retrospectiva" (las que ya le ganaron al índice) gana <b>por construcción</b>: es la respuesta escrita antes de la pregunta.</li>
+        <li>Por eso se muestran también los períodos cortos: ahí se ve qué pasa cuando el tema se da vuelta.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card criterio">
+    <span class="chip info">Las cestas del 10%</span>
+    <h2 style="margin-top:10px">Qué hay en el satélite</h2>
+    <div class="cesta" id="cestas"></div>
+    <p class="small muted" style="margin-top:10px">El 10% se reparte en partes iguales entre las empresas que ya cotizaban ese mes. Sin rebalanceo. Cada aporte paga 0,99% de cambio (Racional Free); la comisión por operación es 0. Sin impuestos. Valores en pesos al dólar del último mes.</p>
+  </section>
+
+  <section class="card estr">
+    <div class="cab"><h2>Resultado en pesos</h2></div>
+    <p class="que">Lo que valdría hoy la cuenta y cuánto más o menos que con 100% SPY. Verde = le ganó al SPY; rosado = perdió contra el SPY.</p>
+    <div class="tabla-scroll"><table class="v" id="tabla"></table></div>
+  </section>
+
+  <section class="card estr">
+    <div class="cab"><h2>Cada empresa, por período</h2></div>
+    <p class="que">Retorno en dólares del precio (con dividendos) desde el inicio de cada período hasta el último mes. La fila del SPY es la vara.</p>
+    <div class="tabla-scroll"><table class="v" id="empresas"></table></div>
+    <div class="leyenda"><span><i class="cel-pos"></i>le ganó al SPY en ese período</span><span><i class="cel-neg"></i>perdió contra el SPY</span><span>— sin datos (no cotizaba o Yahoo no lo trajo)</span></div>
+  </section>
+
+  <section class="dos">
+    <div class="card">
+      <span class="chip no">Sesgos y límites</span>
+      <h2 style="margin-top:10px">Lo que puede estar mal</h2>
+      <ul class="lista small" id="sesgos"></ul>
+    </div>
+    <div class="card sigue">
+      <span class="chip lila">Qué haría con esto</span>
+      <h2 style="margin-top:10px">Probarla hacia adelante</h2>
+      <ol class="small">
+        <li><b>El pasado ya no se puede invertir.</b> Lo que importa es si la tesis funciona desde hoy, y eso solo se sabe mirando hacia adelante.</li>
+        <li><b>Escribe la tesis antes de mirar:</b> qué empresas, por qué, qué tendría que pasar para que tengas razón y qué te haría salir.</li>
+        <li><b>Seis a doce meses en papel</b> con la cesta A (la que sí puedes comprar en Racional), comparada mes a mes contra el SPY.</li>
+        <li><b>Si va bien y entiendes por qué,</b> el 10% puede pasar a dinero real. El 90% sigue en el índice pase lo que pase.</li>
+      </ol>
+      <p class="small muted" style="margin-top:10px">Antes de comprar una acción con dinero real, se verifica en EDGAR (10-Q para acciones en circulación).</p>
+    </div>
+  </section>
+
+  <footer><p id="pie"></p><p>Fuentes: precios mensuales ajustados y tipos de cambio de Yahoo Finance (CLP=X, KRW=X, JPY=X, EUR=X, TWD=X). Cálculo: <a href="https://github.com/jotaunospa/mesa/blob/main/analisis/tesis_chips.py" target="_blank" rel="noopener">analisis/tesis_chips.py</a>.</p></footer>
+</div>
+<script>
+const root=document.documentElement;
+try{const t=localStorage.getItem("esc-tema");if(t)root.dataset.theme=t;}catch(e){}
+document.getElementById("tema").addEventListener("click",()=>{const o=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;root.dataset.theme=o?"light":"dark";try{localStorage.setItem("esc-tema",root.dataset.theme);}catch(e){}});
+const M=x=>x==null?"—":(x/1e6).toFixed(2).replace(".",",")+" M";
+const K=x=>x==null?"—":(x>0?"+":x<0?"−":"")+Math.round(Math.abs(x)/1000).toLocaleString("es-CL")+" mil";
+const P=(x,d=1)=>x==null?"—":(x>0?"+":x<0?"−":"")+Math.abs(x).toFixed(d).replace(".",",")+"%";
+const per=W=>W<12?`${W} meses`:W===12?"1 año":`${W/12} años`;
+fetch("/tesis/tesis_chips.json").then(r=>r.json()).then(d=>{
+  const R=d.resultados,W=d.ventanas,ks=["0","A","B","C","D"];
+  const gA=W.filter(w=>R[w].A&&R[w].A.vs_spy>0).length;
+  document.getElementById("titular").textContent=`El 10% en chips le ganó al índice en ${gA} de ${W.length} períodos, pero perdió en los más recientes.`;
+  const r120=R["120"],r6=R["6"];
+  document.getElementById("bajada").innerHTML=`Empezando hace 10 años (${M(r120["0"].aportado)} aportados), 100% SPY valdría <b>${M(r120["0"].valor)}</b> y con la cesta comprable <b>${M(r120.A.valor)}</b> (${K(r120.A.vs_spy)}). Empezando hace 6 meses, la misma cesta va ${K(r6.A.vs_spy)} contra el SPY: los chips cayeron entre 12% y 29% en ese lapso. La diferencia viene de un tema que ya sabemos que ganó; no dice si va a seguir.`;
+  document.getElementById("cestas").innerHTML=["A","B","C","D"].map(k=>{const c=d.cestas[k];return `<div><b>${k}. ${c.nombre}</b><br><span class="muted">${c.tickers.map(t=>(d.rol[t]||t).split(" · ")[0]).join(", ")||"—"}</span></div>`}).join("");
+  let h="<thead><tr><th>Empezando hace</th><th>Aportado</th>"+ks.map(k=>`<th>${k==="0"?"100% SPY":k}</th>`).join("")+"</tr></thead><tbody>";
+  for(const w of W){const f=R[w];h+=`<tr><td>${per(w)}</td><td>${M(f["0"].aportado)}</td>`+ks.map(k=>{const v=f[k];if(!v)return "<td class=cel-na>—</td>";const c=k==="0"?"":v.vs_spy>0?"cel-pos":"cel-neg";return `<td class="${c}">${M(v.valor)}<span class="sub">${k==="0"?P(v.ganancia_pct):K(v.vs_spy)+" vs SPY"}</span></td>`}).join("")+"</tr>";}
+  document.getElementById("tabla").innerHTML=h+"</tbody>";
+  let e="<thead><tr><th>Empresa</th>"+W.map(w=>`<th>${per(w)}</th>`).join("")+"</tr></thead><tbody>";
+  e+=`<tr><td>SPY (la vara)</td>`+W.map(w=>`<td>${P(d.spy_retorno[w],0)}</td>`).join("")+"</tr>";
+  for(const [t,v] of Object.entries(d.por_empresa)){const nom=(d.rol[t]||t).split(" · ");e+=`<tr><td>${nom[0]}<span class="sub" style="font-family:var(--f-ui)">${nom[1]||""}</span></td>`+W.map(w=>{const x=v[w];if(x==null)return "<td class=cel-na>—</td>";return `<td class="${x>d.spy_retorno[w]?"cel-pos":"cel-neg"}">${P(x,0)}</td>`}).join("")+"</tr>";}
+  document.getElementById("empresas").innerHTML=e+"</tbody>";
+  document.getElementById("sesgos").innerHTML=[
+    "<b>Retrospectiva:</b> elegir hoy la cadena de los chips es saber quién ganó. Una cesta de 2016 con el tema de moda de entonces habría tenido otras empresas.",
+    `<b>El dólar pesa mucho:</b> en 10 años el dólar subió ${P(d.dolar_clp_cambio["120"],0)} contra el peso. Parte de la ganancia en pesos de todas las cestas, incluido el SPY, es solo eso. Si el dólar baja, pasa al revés.`,
+    "<b>Samsung no aparece:</b> Yahoo no devolvió sus precios en esta corrida, así que la cesta B corre sin Samsung.",
+    "<b>No todo se puede comprar:</b> Samsung, SK Hynix, Shin-Etsu, SUMCO, Siltronic y GlobalWafers no cotizan en bolsas de EE.UU.; probablemente no están en Racional Stocks. Por eso la cesta A es la que importa.",
+    "<b>Cuántica (D):</b> ganó mucho en 3 a 5 años, pero perdió más de la mitad en los últimos 6 a 12 meses. Son empresas chicas que emiten acciones seguido; el perfil que la Mesa midió perdiendo.",
+    "<b>10% es poco a propósito:</b> por eso la diferencia contra el SPY se nota en pesos, pero no cambia tu vida. Esa es la gracia: equivocarse con el satélite no hunde el núcleo.",
+  ].map(x=>`<li>${x}</li>`).join("");
+  document.getElementById("pie").textContent=`Datos al cierre de ${d.ultimo_mes} (dólar ${d.dolar_clp_ultimo.toLocaleString("es-CL")} CLP), generados el ${d.generado.slice(0,10)} en GitHub Actions.`;
+}).catch(()=>{document.getElementById("titular").textContent="No se pudieron cargar los resultados. Recarga la página.";});
+</script>
+</body>
+</html>

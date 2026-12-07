@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Apuestas a futuro · bundles de José</title>
+<meta name="description" content="Cuatro apuestas a futuro (órbita, chips, cuántica, defensa) con su rendimiento actual, lo que han anunciado y lo que tendría que pasar. Papel; no predice nada.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&family=Martian+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#FFF6EA; --card:#FFFDF8; --ink:#1C1A22; --text:#1C1A22; --muted:#5D5767; --soft:#EFE6D8;
+  --butter:#FFE066; --pink:#FFA9BF; --mint:#B4EEC6; --peach:#FFCBA4; --lilac:#CDBBFF; --sky:#AEDFF7;
+  --on-pastel:#1C1A22; --good:#17803F; --bad:#C4301F; --warn:#9A5A00; --shadow:#1C1A22;
+  --f-disp:'Bricolage Grotesque','Figtree',ui-sans-serif,system-ui,sans-serif;
+  --f-ui:'Figtree',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-num:'Martian Mono',ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;
+  --rc:18px; --bw:2px; --chartbg:#FFFBF4; --grid:#E6DCCB;
+  --s-momentum:#6A4BE0; --s-tendencia:#1F68B5; --s-insiders:#C2410C; --s-spy:#8A8494;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#18161F; --card:#24212D; --ink:#07060A; --text:#F2EDF8; --muted:#B3ABC2; --soft:#2F2B3A;
+  --butter:#F5D24F; --pink:#F59AB2; --mint:#93DDAA; --peach:#F2B488; --lilac:#B39DF5; --sky:#8ECFEF;
+  --good:#6FDB95; --bad:#FF8676; --warn:#F5B451; --shadow:#000000; --chartbg:#1D1A25; --grid:#34303F;
+  --s-momentum:#B9A4FF; --s-tendencia:#7CC4F5; --s-insiders:#FF9F5A; --s-spy:#9C95AA;
+}}
+:root[data-theme="dark"]{
+  --paper:#18161F; --card:#24212D; --ink:#07060A; --text:#F2EDF8; --muted:#B3ABC2; --soft:#2F2B3A;
+  --butter:#F5D24F; --pink:#F59AB2; --mint:#93DDAA; --peach:#F2B488; --lilac:#B39DF5; --sky:#8ECFEF;
+  --good:#6FDB95; --bad:#FF8676; --warn:#F5B451; --shadow:#000000; --chartbg:#1D1A25; --grid:#34303F;
+  --s-momentum:#B9A4FF; --s-tendencia:#7CC4F5; --s-insiders:#FF9F5A; --s-spy:#9C95AA;
+}
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--f-ui);font-size:15px;line-height:1.5;padding-bottom:48px}
+::selection{background:var(--butter);color:var(--on-pastel)}
+h1,h2,h3{margin:0;font-family:var(--f-disp);line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(24px,3.4vw,34px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:22px;font-weight:800}
+h3{font-size:15px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.num{font-family:var(--f-num);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.card{background:var(--card);border:var(--bw) solid var(--ink);border-radius:var(--rc);box-shadow:4px 4px 0 var(--shadow);min-width:0;padding:20px}
+.pos{color:var(--good)}.neg{color:var(--bad)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-top:22px;padding-bottom:18px;flex-wrap:wrap}
+.sub{font-size:14.5px;color:var(--muted);margin-top:6px;max-width:70ch}
+.acciones{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;padding:8px 14px;border:var(--bw) solid var(--ink);border-radius:99px;background:var(--card);box-shadow:2px 2px 0 var(--shadow);text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--soft)}
+.btn.icono{width:40px;height:40px;padding:0;justify-content:center}
+
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:800;padding:1px 9px;border-radius:99px;border:1.5px solid var(--ink);white-space:nowrap;color:var(--on-pastel);letter-spacing:.03em;text-transform:uppercase}
+.chip.no{background:var(--pink)} .chip.medio{background:var(--butter)} .chip.si{background:var(--mint)} .chip.info{background:var(--sky)} .chip.lila{background:var(--lilac)}
+.sem{display:inline-flex;align-items:center;gap:3px;padding:3px 5px;border-radius:99px;background:#1C1A22;border:1.5px solid var(--ink)}
+.sem i{width:10px;height:10px;border-radius:50%;background:#46404F}
+.sem.stop i:nth-child(1){background:#FF5B4F}
+.sem.wait i:nth-child(2){background:#FFC83D}
+.sem.ready i:nth-child(3){background:#4CD681}
+
+.grid{display:grid;gap:18px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-bottom:18px}
+.veredicto h2{font-size:clamp(24px,3vw,32px);margin:8px 0 10px}
+.veredicto p{max-width:62ch}
+.tres{display:grid;gap:10px;margin-top:16px}
+.tres a{display:flex;align-items:center;gap:10px;text-decoration:none;padding:10px 12px;border:1.5px solid var(--ink);border-radius:12px;background:var(--paper)}
+.tres a:hover{background:var(--soft)}
+.tres b{font-family:var(--f-disp);font-size:16px}
+.tres .chip{margin-left:auto;white-space:normal;text-align:center;line-height:1.3;padding:2px 9px}
+.hero>*,.cuerpo>*,.dos>*{min-width:0}
+.cierre h3{margin-bottom:8px}
+.cierre ul,.lista{margin:8px 0 0;padding-left:18px}
+.cierre li,.lista li{margin:4px 0}
+.dato{font-family:var(--f-num);font-weight:500}
+.criterio{margin-bottom:18px}
+.criterio .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
+.criterio .col{border:1.5px solid var(--ink);border-radius:12px;padding:12px 14px;background:var(--paper)}
+.criterio .col h3{margin-bottom:4px}
+
+.estr{margin-bottom:18px}
+.estr .cab{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.estr .cab h2{font-size:24px}
+.estr .que{color:var(--muted);max-width:80ch;margin-bottom:14px}
+.cuerpo{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;align-items:start}
+.graf{border:1.5px solid var(--ink);border-radius:14px;background:var(--chartbg);padding:12px 12px 6px;position:relative}
+.graf .ley{display:flex;gap:14px;font-size:12.5px;font-weight:600;margin:0 0 4px 4px;flex-wrap:wrap}
+.graf .ley span{display:inline-flex;align-items:center;gap:6px}
+.graf .ley i{display:inline-block;width:18px;height:0;border-top:2.5px solid}
+.graf .ley i.dash{border-top-style:dashed}
+.graf svg{display:block;width:100%;height:auto;overflow:visible}
+.graf .eje{font-family:var(--f-num);font-size:10.5px;fill:var(--muted)}
+.graf .rot{font-family:var(--f-ui);font-size:11.5px;font-weight:700}
+.tip{position:absolute;pointer-events:none;background:var(--card);border:1.5px solid var(--ink);border-radius:10px;padding:7px 10px;font-size:12.5px;box-shadow:2px 2px 0 var(--shadow);white-space:nowrap;z-index:2}
+.tip b{font-family:var(--f-num);font-weight:500}
+table.m{width:100%;border-collapse:collapse;font-size:13.5px}
+table.m th,table.m td{padding:6px 6px;border-bottom:1px solid var(--grid);text-align:right}
+table.m th:first-child,table.m td:first-child{text-align:left}
+table.m thead th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:700}
+table.m td{font-family:var(--f-num);font-variant-numeric:tabular-nums}
+table.m td:first-child{font-family:var(--f-ui);font-weight:600}
+table.m tr.per td{font-family:var(--f-ui);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);border-bottom:1.5px solid var(--ink);padding-top:12px}
+.cond{display:grid;gap:6px;margin-top:12px}
+.cond div{display:flex;gap:8px;align-items:flex-start;font-size:13.5px}
+.cond .ic{flex:none;width:20px;height:20px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--on-pastel)}
+.cond .ok{background:var(--mint)} .cond .ko{background:var(--pink)}
+.lectura{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--soft)}
+.lectura h3{margin-bottom:4px}
+.racional{margin-top:10px;font-size:13.5px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.sigue ol{margin:10px 0 0;padding-left:20px}
+.sigue li{margin:8px 0}
+footer{margin-top:8px;font-size:12.5px;color:var(--muted)}
+footer p{margin:4px 0;max-width:110ch}
+
+@media (max-width:900px){
+  .hero,.cuerpo,.dos{grid-template-columns:1fr}
+  .criterio .cols{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:14.5px}
+  .card{padding:16px;border-radius:16px}
+  .estr .cab h2{font-size:21px}
+  table.m{font-size:12.5px}
+  table.m th,table.m td{padding:5px 4px}
+}
+@media (prefers-reduced-motion:no-preference){.card{transition:box-shadow .15s}}
+
+.tabla-scroll{overflow-x:auto;margin-top:12px;-webkit-overflow-scrolling:touch}
+table.v{border-collapse:collapse;font-size:13.5px;min-width:640px;width:100%}
+table.v th,table.v td{padding:7px 8px;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap}
+table.v th:first-child,table.v td:first-child{text-align:left;position:sticky;left:0;background:var(--card)}
+table.v thead th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:700}
+table.v td{font-family:var(--f-num);font-variant-numeric:tabular-nums}
+table.v td:first-child{font-family:var(--f-ui);font-weight:600}
+table.v td .sub{display:block;font-size:11px;color:var(--muted)}
+.cel-pos{background:color-mix(in oklab,var(--mint) 45%,transparent)}
+.cel-neg{background:color-mix(in oklab,var(--pink) 45%,transparent)}
+.cel-na{color:var(--muted)}
+.leyenda{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;margin-top:8px;color:var(--muted)}
+.leyenda span{display:inline-flex;align-items:center;gap:6px}
+.leyenda i{width:14px;height:14px;border-radius:4px;border:1px solid var(--ink)}
+.cesta{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);margin-top:12px}
+.cesta div{border:1.5px solid var(--ink);border-radius:12px;padding:10px 12px;background:var(--paper);font-size:13.5px}
+@media (max-width:700px){.cesta{grid-template-columns:1fr}}
+
+.bund{margin-bottom:18px}
+.bund .cab{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bund .cab h2{font-size:24px}
+.tesis{font-size:15px;max-width:80ch;margin:8px 0 12px}
+.dos-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+.caja{border:1.5px solid var(--ink);border-radius:12px;padding:12px 14px;background:var(--paper)}
+.caja h3{margin-bottom:6px}
+.caja ul{margin:0;padding-left:18px}.caja li{margin:5px 0;font-size:13.5px}
+.caja a{font-size:12px;color:var(--muted)}
+@media (max-width:800px){.dos-col{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Apuestas a futuro</h1>
+      <p class="sub">Cuatro "bundles" con tu tesis, su rendimiento real hasta el <b id="corte">…</b>, lo que las empresas han anunciado y lo que tendría que pasar para que tengas razón. <b>No hay proyección de precio:</b> nadie la puede hacer en serio. Papel; candidatos, no recomendaciones.</p>
+    </div>
+    <div class="acciones">
+      <a class="btn" href="/tesis">← Tesis chips</a>
+      <button class="btn icono" id="tema" type="button" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">◐</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="card veredicto">
+      <span class="chip medio">Lo que dicen los precios</span>
+      <h2 id="titular">Cargando…</h2>
+      <p id="bajada" class="muted"></p>
+    </div>
+    <div class="card cierre">
+      <span class="chip no">Antes de entrar</span>
+      <h3 style="margin-top:10px">Tres reglas para el satélite</h3>
+      <ul>
+        <li><b>Tamaño:</b> el satélite completo (todas las apuestas juntas) cabe en el 10–20% del aporte. El 80–90% sigue en el índice.</li>
+        <li><b>Tesis escrita:</b> qué tendría que pasar y qué te haría salir, antes de comprar.</li>
+        <li><b>Vara:</b> cada apuesta se compara contra el SPY, no contra "gané plata".</li>
+      </ul>
+    </div>
+  </section>
+
+  <div id="bundles"></div>
+
+  <footer><p id="pie"></p><p>Precios: Yahoo Finance, ajustados por dividendos (<a href="https://github.com/jotaunospa/mesa/blob/main/analisis/bundles.py" target="_blank" rel="noopener">analisis/bundles.py</a>). Anuncios: fuentes enlazadas en cada apuesta. Antes de comprar con dinero real se verifica en EDGAR (10-Q para acciones en circulación y dilución; Formulario 4 para compras de insiders, solo código P).</p></footer>
+</div>
+<script>
+const root=document.documentElement;
+try{const t=localStorage.getItem("esc-tema");if(t)root.dataset.theme=t;}catch(e){}
+document.getElementById("tema").addEventListener("click",()=>{const o=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;root.dataset.theme=o?"light":"dark";try{localStorage.setItem("esc-tema",root.dataset.theme);}catch(e){}});
+const P=(x,d=0)=>x==null?"—":(x>0?"+":x<0?"−":"")+Math.abs(x).toFixed(d).replace(".",",")+"%";
+const NOM={SPY:"SPY · S&P 500 (la vara)",SPCX:"SpaceX · cotiza desde jun-2026",RKLB:"Rocket Lab · cohetes y satélites",ASTS:"AST SpaceMobile · telefonía satelital",PL:"Planet Labs · satélites (socio de Google Suncatcher)",LUNR:"Intuitive Machines · misiones lunares",SPCE:"Virgin Galactic · turismo suborbital",UFO:"ETF UFO · canasta espacial",ARKX:"ETF ARKX · canasta espacial",NVDA:"NVIDIA",AMD:"AMD",AVGO:"Broadcom",TSM:"TSMC",INTC:"Intel · fabricación en EE.UU.",SMH:"ETF SMH · canasta de chips",IONQ:"IonQ",RGTI:"Rigetti",QBTS:"D-Wave",IBM:"IBM · cuántica dentro de un gigante",QTUM:"ETF QTUM · cuántica y computación",LMT:"Lockheed Martin",NOC:"Northrop Grumman",RTX:"RTX (Raytheon)",LHX:"L3Harris",ITA:"ETF ITA · canasta de defensa",GOOGL:"Alphabet (Google) · Suncatcher es una parte mínima",AMZN:"Amazon · Leo (satélites) es una parte mínima"};
+const B=[
+ {k:"orbita",nombre:"Órbita: infraestructura en el espacio",chip:"lila",estado:"tu apuesta principal",
+  tesis:"El futuro está en instalar infraestructura en órbita (internet satelital, cómputo, defensa), y las empresas que lanzan y operan satélites capturan ese valor.",
+  t:["SPCX","RKLB","ASTS","PL","LUNR","SPCE","UFO","ARKX","AMZN","GOOGL"],
+  hechos:[
+   ["SpaceX salió a bolsa el 12-06-2026 a US$ 135 por acción (valoración de ~US$ 1,77 billones), la mayor salida a bolsa de la historia.","https://www.cnbc.com/2026/06/11/spacex-raises-75-billion-in-record-setting-ipo-ahead-of-nasdaq-debut.html","CNBC"],
+   ["La FCC aprobó el 25-11-2026 la solicitud de SpaceX de hasta 1 millón de satélites de cómputo (Starmind).","https://felloai.com/ai-data-centers-in-space/","Fello AI"],
+   ["Google probó IA en órbita (Suncatcher, con Planet Labs) el 30-10-2026; su primer lanzamiento pesado está previsto para 2029 en New Glenn.","https://shattered.io/musk-space-compute-100-percent-google-project-suncatcher-2029-dec-4","Shattered"],
+   ["Amazon Leo no cumplió la meta de la FCC (mitad de la constelación a jul-2026); New Glenn explotó en mayo y vuelve a volar en ene-2027. El 03-12 firmó 120 lanzamientos más.","https://lightreading.com/satellite/amazon-leo-snares-120-launch-contract-with-jeff-bezos-blue-origin","Light Reading"],
+   ["Virgin Galactic atrasó otra vez su primer vuelo comercial Delta, ahora a 2027.","https://aviationweek.com/space/commercial-space/virgin-galactic-delays-new-spaceships-flight-2027","Aviation Week"],
+  ],
+  contra:["<b>El frío del espacio no enfría solo:</b> en el vacío no hay aire ni agua; el calor sale solo por radiación, con radiadores enormes y pesados. Analistas lo llaman el mayor obstáculo físico.","<b>Costo:</b> Wood Mackenzie estima ~US$ 170 mil millones por 1 GW de cómputo orbital, muy sobre un centro de datos en tierra.","<b>El precio ya lo sabe:</b> SpaceX valía ~60 veces sus ventas en noviembre. Un analista le puso precio objetivo de US$ 115 el día del debut.","<b>Lo que posee Blue Origin no se puede comprar:</b> es privada (de Bezos); Amazon y Google tienen esto como una parte mínima de su negocio."],
+  pasar:["Starmind o Suncatcher muestran cómputo útil a un costo cercano al de tierra (Google habla de ~2029–2030).","New Glenn vuelve a volar y Amazon Leo cumple su despliegue.","Las empresas chicas (ASTS, LUNR, PL) dejan de emitir acciones para financiarse: revisar 10-Q."]},
+ {k:"chips",nombre:"Chips: el líder y los que vienen",chip:"medio",estado:"tu duda: ¿se abre el mercado?",
+  tesis:"NVIDIA sigue fuerte, pero el mercado se va a abrir: nuevos actores chinos, Japón volviendo a fabricar, India entrando, o un salto tecnológico en otra vertiente.",
+  t:["NVDA","AMD","AVGO","TSM","INTC","SMH"],
+  hechos:[
+   ["Japón: Rapidus apunta a producir 2 nm en masa en 2027, con apoyo estatal de hasta 3,2 billones de yenes, pero sin un cliente de volumen anunciado.","https://www.insidedeeptech.com/rapidus-2nm-foundry-iim-1-hokkaido-full-guide/","Inside Deep Tech"],
+   ["China: Huawei apunta a 1,6 millones de chips Ascend en 2026, unas ocho veces lo de 2025.","https://asia-tech-feed.pages.dev/assets/reports/Asia-Tech-Feed-Semiconductors-Outlook-H2-2026-2027.pdf","Asia Tech Feed"],
+   ["India: su misión de semiconductores tiene 12 plantas aprobadas, unos US$ 19–20 mil millones comprometidos.","https://aitimeline.in/ai-manufacturing-boom-timeline-asia-chips-data-centers-6847/","AI Timeline"],
+  ],
+  contra:["<b>Los nuevos actores no se pueden comprar desde Racional:</b> Rapidus y Tata son privadas; SMIC y Huawei no cotizan en EE.UU. Tu tesis de \"se abre el mercado\" se juega, en la práctica, <b>vendiendo</b> o pesando menos a NVIDIA, no comprando a los nuevos.","Si el mercado se abre, los que pierden son los líderes de hoy, que ya pesan mucho dentro del SPY."],
+  pasar:["Un cliente grande anuncia volumen con Rapidus o con chips chinos fuera de China.","Los márgenes de NVIDIA bajan trimestre a trimestre (10-Q)."]},
+ {k:"cuantica",nombre:"Cuántica",chip:"no",estado:"la más especulativa",
+  tesis:"La computación cuántica es la próxima vertiente que puede cambiar el juego de los chips.",
+  t:["IONQ","RGTI","QBTS","IBM","GOOGL","QTUM"],
+  hechos:[],
+  contra:["Las empresas puras son chicas, sin ganancias y emiten acciones seguido: el perfil que la Mesa midió perdiendo.","Los gigantes (IBM, Google) tienen cuántica como una fracción mínima de su negocio: comprarlos no es apostar a cuántica."],
+  pasar:["Un hito verificable de ventaja práctica (no de laboratorio) con un cliente pagando.","Ingresos que crecen sin emitir acciones (10-Q)."]},
+ {k:"defensa",nombre:"Defensa y espacio militar",chip:"info",estado:"la más estable del grupo",
+  tesis:"El espacio también es militar y científico; los contratistas de defensa construyen satélites, sensores y cohetes con contratos de gobierno.",
+  t:["LMT","NOC","RTX","LHX","ITA"],
+  hechos:[],
+  contra:["Dependen de presupuestos de gobierno y de la política; el espacio es una parte de su negocio.","Son acciones grandes y estables: no son una apuesta de \"10 veces\"."],
+  pasar:["Contratos espaciales grandes adjudicados (anuncios del Departamento de Defensa).","Presupuesto de defensa que sigue creciendo."]},
+];
+fetch("/apuestas/bundles.json").then(r=>r.json()).then(d=>{
+  document.getElementById("corte").textContent=d.corte.split("-").reverse().join("-");
+  const T=d.t,spy=T.SPY;
+  const prom=ks=>{const v=ks.map(k=>T[k]&&T[k].r6m).filter(x=>x!=null);return v.length?v.reduce((a,b)=>a+b,0)/v.length:null};
+  document.getElementById("titular").textContent="En los últimos 6 meses, casi todas las apuestas cayeron más que el índice.";
+  document.getElementById("bajada").innerHTML=`SPY ${P(spy.r6m)} en 6 meses. Órbita (empresas chicas): RKLB ${P(T.RKLB.r6m)}, ASTS ${P(T.ASTS.r6m)}, PL ${P(T.PL.r6m)}. SpaceX está ${P(T.SPCX.desde_max)} bajo su máximo, cerca del precio de su salida a bolsa. NVIDIA ${P(T.NVDA.r1m)} en el último mes. Cuántica entre ${P(T.QBTS.r6m)} y ${P(T.IONQ.r6m)}. Solo defensa (LMT ${P(T.LMT.r6m)}) le ganó al índice. <b>Que hayan caído no las hace baratas ni caras:</b> solo dice que el mercado cambió de opinión rápido, en ambos sentidos.`;
+  document.getElementById("bundles").innerHTML=B.map(b=>{
+    let h="<thead><tr><th>Empresa</th><th>1 mes</th><th>6 meses</th><th>1 año</th><th>3 años</th><th>Peor caída 12 m</th><th>Bajo su máximo</th><th>Volatilidad</th></tr></thead><tbody>";
+    for(const k of ["SPY",...b.t]){const v=T[k];if(!v||v.error){h+=`<tr><td>${NOM[k]||k}</td><td colspan=7 class=cel-na>sin datos</td></tr>`;continue;}
+      const c=(x,ref)=>x==null?"cel-na":k==="SPY"?"":x>ref?"cel-pos":"cel-neg";
+      const nm=(NOM[k]||k).split(" · ");
+      h+=`<tr><td>${k}<span class="sub" style="font-family:var(--f-ui)">${nm.length>1?nm.slice(0).join(" · "):nm[0]}</span></td><td class="${c(v.r1m,spy.r1m)}">${P(v.r1m)}</td><td class="${c(v.r6m,spy.r6m)}">${P(v.r6m)}</td><td class="${c(v.r12m,spy.r12m)}">${P(v.r12m)}</td><td class="${c(v.r36m,spy.r36m)}">${P(v.r36m)}</td><td>${P(v.caida12m)}</td><td>${P(v.desde_max)}</td><td>${v.vol12m==null?"—":v.vol12m.toFixed(0)+"%"}</td></tr>`;}
+    const hechos=b.hechos.length?`<div class="caja"><h3>Lo que han anunciado</h3><ul>${b.hechos.map(([t,u,f])=>`<li>${t} <a href="${u}" target="_blank" rel="noopener">${f}</a></li>`).join("")}</ul></div>`:"";
+    return `<section class="card bund"><div class="cab"><h2>${b.nombre}</h2><span class="chip ${b.chip}">${b.estado}</span></div>
+      <p class="tesis"><b>Tu tesis:</b> ${b.tesis}</p>
+      <div class="tabla-scroll"><table class="v">${h}</tbody></table></div>
+      <div class="leyenda"><span><i class="cel-pos"></i>le ganó al SPY en ese plazo</span><span><i class="cel-neg"></i>perdió contra el SPY</span><span>Volatilidad: el SPY anda cerca de ${spy.vol12m.toFixed(0)}% al año</span></div>
+      <div class="dos-col">${hechos}<div class="caja"><h3>Lo que juega en contra</h3><ul>${b.contra.map(x=>`<li>${x}</li>`).join("")}</ul></div><div class="caja"><h3>Qué tendría que pasar para que tengas razón</h3><ul>${b.pasar.map(x=>`<li>${x}</li>`).join("")}</ul></div></div></section>`}).join("");
+  document.getElementById("pie").textContent=`Precios al cierre del ${d.corte}, generados el ${d.generado.slice(0,10)} en GitHub Actions.`;
+}).catch(()=>{document.getElementById("titular").textContent="No se pudieron cargar los datos. Recarga la página.";});
+</script>
+</body>
+</html>

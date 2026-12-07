@@ -1,0 +1,35 @@
+name: Bundles de apuesta - rendimiento actual
+
+# Manual. Corre analisis/bundles.py (bundles del 07-12, papel).
+# No escribe en datos: deja bundles.json como artefacto y en la rama diag-out (estrategias/).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q yfinance pandas lxml html5lib requests
+      - run: python analisis/bundles.py bundles.json
+        env:
+          SEC_CONTACTO: ${{ secrets.SEC_CONTACTO }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bundles
+          path: bundles.json
+      - name: Guardar en diag-out
+        run: |
+          git config user.name "mesa-bot"; git config user.email "mesa-bot@users.noreply.github.com"
+          cp bundles.json /tmp/bundles.json
+          git fetch -q origin diag-out && git checkout -q diag-out || git checkout -q --orphan diag-out
+          mkdir -p estrategias && cp /tmp/bundles.json estrategias/bundles.json
+          git add estrategias/bundles.json
+          git commit -q -m "tesis chips $(date -u +%F)" && git push -q origin diag-out

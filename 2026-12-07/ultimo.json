@@ -1,26 +1,20 @@
 {
- "hora_ny": "2026-12-07T10:13:19-05:00",
+ "hora_ny": "2026-12-07T10:16:19-05:00",
  "criterio": "top gainers del día sin OTC, precio ≤ 50 USD (hipótesis), volumen ≥ 30 mil y (float < 18 M o volumen ≥ 14 M); deducido del scanner GreenOrDieTrying el 05-11; float desconocido se incluye y queda en unsure",
- "universo_yahoo": 33,
- "con_float_bajo": 26,
+ "universo_yahoo": 34,
+ "con_float_bajo": 28,
  "sin_float_conocido": [
-  "ALPS"
+  "ALPS",
+  "DXF"
  ],
  "descartadas_rancias": [],
- "dato_rancio": [
-  {
-   "ticker": "NTHI",
-   "chg": 23.12,
-   "chg_nasdaq": 12.57,
-   "motivo": "el cambio no calza: Yahoo +23.1%, Nasdaq +12.6%"
-  }
- ],
+ "dato_rancio": [],
  "universo_completo": [
   {
    "ticker": "WFF",
-   "chg": 133.36,
-   "price": 1.675,
-   "volM": 59.455,
+   "chg": 144.62,
+   "price": 1.7493,
+   "volM": 61.415,
    "float_yahoo_M": 0.546,
    "float_tv_M": null,
    "bolsa": "NasdaqCM",
@@ -29,9 +23,9 @@
   },
   {
    "ticker": "VEEA",
-   "chg": 67.26,
-   "price": 9.39,
-   "volM": 6.449,
+   "chg": 60.43,
+   "price": 8.9999,
+   "volM": 6.794,
    "float_yahoo_M": 2.543,
    "float_tv_M": 2.087,
    "bolsa": "NasdaqCM",
@@ -40,9 +34,9 @@
   },
   {
    "ticker": "POAS",
-   "chg": 63.83,
-   "price": 2.395,
-   "volM": 40.172,
+   "chg": 60.96,
+   "price": 2.35,
+   "volM": 40.285,
    "float_yahoo_M": 0.768,
    "float_tv_M": 0.768,
    "bolsa": "NYSE American",
@@ -51,13 +45,57 @@
   },
   {
    "ticker": "TWG",
-   "chg": 56.47,
-   "price": 2.66,
-   "volM": 16.631,
+   "chg": 59.71,
+   "price": 2.715,
+   "volM": 16.839,
    "float_yahoo_M": 0.161,
    "float_tv_M": null,
    "bolsa": "NasdaqCM",
    "pais": "Hong Kong",
+   "en_lista": true
+  },
+  {
+   "ticker": "FFAI",
+   "chg": 57.49,
+   "price": 0.1693,
+   "volM": 31.528,
+   "float_yahoo_M": 12.731,
+   "float_tv_M": 12.563,
+   "bolsa": "NasdaqCM",
+   "pais": "United States",
+   "en_lista": true
+  },
+  {
+   "ticker": "SXTC",
+   "chg": 42.49,
+   "price": 4.97,
+   "volM": 18.933,
+   "float_yahoo_M": 0.268,
+   "float_tv_M": null,
+   "bolsa": "NasdaqCM",
+   "pais": "China",
+   "en_lista": true
+  },
+  {
+   "ticker": "MOD",
+   "chg": 37.51,
+   "price": 196.08,
+   "volM": 3.353,
+   "float_yahoo_M": 52.108,
+   "float_tv_M": 51.979,
+   "bolsa": "NYSE",
+   "pais": "United States",
+   "en_lista": false
+  },
+  {
+   "ticker": "PLYX",
+   "chg": 35.94,
+   "price": 1.876,
+   "volM": 0.083,
+   "float_yahoo_M": 7.168,
+   "float_tv_M": 6.315,
+   "bolsa": "NasdaqCM",
+   "pais": "United States",
    "en_lista": true
   },
   {
@@ -72,65 +110,21 @@
    "en_lista": true
   },
   {
-   "ticker": "MOD",
-   "chg": 37.18,
-   "price": 195.61,
-   "volM": 3.303,
-   "float_yahoo_M": 52.108,
-   "float_tv_M": 51.979,
-   "bolsa": "NYSE",
-   "pais": "United States",
-   "en_lista": false
-  },
-  {
-   "ticker": "SXTC",
-   "chg": 36.28,
-   "price": 4.7699,
-   "volM": 18.757,
-   "float_yahoo_M": 0.268,
+   "ticker": "DXF",
+   "chg": 18.96,
+   "price": 0.2714,
+   "volM": 0.408,
+   "float_yahoo_M": null,
    "float_tv_M": null,
-   "bolsa": "NasdaqCM",
-   "pais": "China",
-   "en_lista": true
-  },
-  {
-   "ticker": "FFAI",
-   "chg": 43.63,
-   "price": 0.1544,
-   "volM": 22.092,
-   "float_yahoo_M": 12.731,
-   "float_tv_M": 12.563,
-   "bolsa": "NasdaqCM",
-   "pais": "United States",
-   "en_lista": true
-  },
-  {
-   "ticker": "AMOD",
-   "chg": 23.75,
-   "price": 0.0891,
-   "volM": 143.924,
-   "float_yahoo_M": 53.763,
-   "float_tv_M": 13.419,
-   "bolsa": "NasdaqCM",
-   "pais": "United States",
-   "en_lista": true
-  },
-  {
-   "ticker": "PLYX",
-   "chg": 28.68,
-   "price": 1.77,
-   "volM": 0.036,
-   "float_yahoo_M": 7.168,
-   "float_tv_M": 6.315,
-   "bolsa": "NasdaqCM",
-   "pais": "United States",
+   "bolsa": "NYSE American",
+   "pais": "Hong Kong",
    "en_lista": true
   },
   {
    "ticker": "ZENA",
-   "chg": 25.15,
-   "price": 0.5736,
-   "volM": 1.682,
+   "chg": 26.31,
+   "price": 0.5789,
+   "volM": 1.797,
    "float_yahoo_M": 81.193,
    "float_tv_M": 134.048,
    "bolsa": "NasdaqCM",
@@ -138,32 +132,10 @@
    "en_lista": false
   },
   {
-   "ticker": "DOGZ",
-   "chg": 23.1,
-   "price": 0.827,
-   "volM": 0.079,
-   "float_yahoo_M": 7.477,
-   "float_tv_M": 1.37,
-   "bolsa": "NasdaqCM",
-   "pais": "China",
-   "en_lista": true
-  },
-  {
-   "ticker": "BDMD",
-   "chg": 22.35,
-   "price": 0.1466,
-   "volM": 5.273,
-   "float_yahoo_M": 6.502,
-   "float_tv_M": 10.747,
-   "bolsa": "NasdaqCM",
-   "pais": "China",
-   "en_lista": true
-  },
-  {
    "ticker": "XTND",
-   "chg": 26.09,
-   "price": 2.32,
-   "volM": 1.655,
+   "chg": 23.92,
+   "price": 2.2801,
+   "volM": 1.707,
    "float_yahoo_M": 257.54,
    "float_tv_M": 187.223,
    "bolsa": "NYSE",
@@ -171,65 +143,10 @@
    "en_lista": false
   },
   {
-   "ticker": "NTHI",
-   "chg": 23.12,
-   "price": 2.45,
-   "volM": 8.302,
-   "float_yahoo_M": 9.57,
-   "float_tv_M": 2.642,
-   "bolsa": "NasdaqGM",
-   "pais": "United States",
-   "en_lista": true
-  },
-  {
-   "ticker": "UPLD",
-   "chg": 23.76,
-   "price": 1.455,
-   "volM": 0.4,
-   "float_yahoo_M": 2.053,
-   "float_tv_M": 1.928,
-   "bolsa": "NasdaqGM",
-   "pais": "United States",
-   "en_lista": true
-  },
-  {
-   "ticker": "REED",
-   "chg": 23.08,
-   "price": 2.08,
-   "volM": 0.021,
-   "float_yahoo_M": 21.115,
-   "float_tv_M": 13.649,
-   "bolsa": "NYSE American",
-   "pais": "United States",
-   "en_lista": false
-  },
-  {
-   "ticker": "HMR",
-   "chg": 20.96,
-   "price": 2.1678,
-   "volM": 0.514,
-   "float_yahoo_M": 6.075,
-   "float_tv_M": 6.036,
-   "bolsa": "NasdaqCM",
-   "pais": "Greece",
-   "en_lista": true
-  },
-  {
-   "ticker": "SAEN",
-   "chg": 22.38,
-   "price": 0.4699,
-   "volM": 0.436,
-   "float_yahoo_M": 18.78,
-   "float_tv_M": null,
-   "bolsa": "NasdaqCM",
-   "pais": "Italy",
-   "en_lista": false
-  },
-  {
    "ticker": "IZM",
-   "chg": 22.66,
-   "price": 0.6999,
-   "volM": 0.254,
+   "chg": 24.65,
+   "price": 0.71,
+   "volM": 0.274,
    "float_yahoo_M": 1.554,
    "float_tv_M": 1.554,
    "bolsa": "NasdaqCM",
@@ -237,21 +154,65 @@
    "en_lista": true
   },
   {
-   "ticker": "AMRO",
-   "chg": 21.79,
-   "price": 7.6,
-   "volM": 0.116,
-   "float_yahoo_M": 7.748,
-   "float_tv_M": 9.97,
+   "ticker": "UPLD",
+   "chg": 23.31,
+   "price": 1.455,
+   "volM": 0.402,
+   "float_yahoo_M": 2.053,
+   "float_tv_M": 1.928,
+   "bolsa": "NasdaqGM",
+   "pais": "United States",
+   "en_lista": true
+  },
+  {
+   "ticker": "DOGZ",
+   "chg": 23.3,
+   "price": 0.827,
+   "volM": 0.08,
+   "float_yahoo_M": 7.477,
+   "float_tv_M": 1.37,
+   "bolsa": "NasdaqCM",
+   "pais": "China",
+   "en_lista": true
+  },
+  {
+   "ticker": "AMOD",
+   "chg": 23.33,
+   "price": 0.0884,
+   "volM": 145.517,
+   "float_yahoo_M": 53.763,
+   "float_tv_M": 13.419,
    "bolsa": "NasdaqCM",
    "pais": "United States",
    "en_lista": true
   },
   {
+   "ticker": "SAEN",
+   "chg": 16.59,
+   "price": 0.455,
+   "volM": 0.437,
+   "float_yahoo_M": 18.78,
+   "float_tv_M": null,
+   "bolsa": "NasdaqCM",
+   "pais": "Italy",
+   "en_lista": false
+  },
+  {
+   "ticker": "BDMD",
+   "chg": 23.06,
+   "price": 0.1478,
+   "volM": 5.299,
+   "float_yahoo_M": 6.502,
+   "float_tv_M": 10.747,
+   "bolsa": "NasdaqCM",
+   "pais": "China",
+   "en_lista": true
+  },
+  {
    "ticker": "ALPS",
-   "chg": 19.6,
-   "price": 0.598,
-   "volM": 0.096,
+   "chg": 19.66,
+   "price": 0.6002,
+   "volM": 0.113,
    "float_yahoo_M": null,
    "float_tv_M": null,
    "bolsa": "NasdaqGM",
@@ -259,32 +220,10 @@
    "en_lista": true
   },
   {
-   "ticker": "HUHU",
-   "chg": 16.81,
-   "price": 0.1869,
-   "volM": 16.393,
-   "float_yahoo_M": 8.246,
-   "float_tv_M": 7.306,
-   "bolsa": "NasdaqCM",
-   "pais": "China",
-   "en_lista": true
-  },
-  {
-   "ticker": "WBUY",
-   "chg": 7.32,
-   "price": 0.44,
-   "volM": 3.642,
-   "float_yahoo_M": 2.472,
-   "float_tv_M": 2.535,
-   "bolsa": "NasdaqCM",
-   "pais": "Singapore",
-   "en_lista": true
-  },
-  {
    "ticker": "PUSA",
-   "chg": 19.63,
-   "price": 1.94,
-   "volM": 0.415,
+   "chg": 19.44,
+   "price": 1.935,
+   "volM": 0.429,
    "float_yahoo_M": 0.055,
    "float_tv_M": 33.975,
    "bolsa": "NasdaqCM",
@@ -292,15 +231,26 @@
    "en_lista": true
   },
   {
-   "ticker": "ICCM",
-   "chg": 19.37,
-   "price": 1.1199,
-   "volM": 12.558,
-   "float_yahoo_M": 4.338,
-   "float_tv_M": 2.47,
+   "ticker": "AMRO",
+   "chg": 15.57,
+   "price": 7.23,
+   "volM": 0.127,
+   "float_yahoo_M": 7.748,
+   "float_tv_M": 9.97,
+   "bolsa": "NasdaqCM",
+   "pais": "United States",
+   "en_lista": true
+  },
+  {
+   "ticker": "RDHL",
+   "chg": 15.2,
+   "price": 0.5484,
+   "volM": 37.576,
+   "float_yahoo_M": 4.201,
+   "float_tv_M": 7.902,
    "bolsa": "NasdaqCM",
    "pais": "Israel",
-   "en_lista": false
+   "en_lista": true
   },
   {
    "ticker": "UZX",
@@ -311,18 +261,18 @@
    "float_tv_M": 2.889,
    "bolsa": "NasdaqCM",
    "pais": "Japan",
-   "en_lista": false
+   "en_lista": true
   },
   {
-   "ticker": "RDHL",
-   "chg": 15.17,
-   "price": 0.5481,
-   "volM": 37.467,
-   "float_yahoo_M": 4.201,
-   "float_tv_M": 7.902,
+   "ticker": "HMR",
+   "chg": 18.43,
+   "price": 2.1199,
+   "volM": 0.582,
+   "float_yahoo_M": 6.075,
+   "float_tv_M": 6.036,
    "bolsa": "NasdaqCM",
-   "pais": "Israel",
-   "en_lista": false
+   "pais": "Greece",
+   "en_lista": true
   },
   {
    "ticker": "WVVI",
@@ -333,6 +283,28 @@
    "float_tv_M": 3.924,
    "bolsa": "NasdaqCM",
    "pais": "United States",
+   "en_lista": false
+  },
+  {
+   "ticker": "LICN",
+   "chg": 16.21,
+   "price": 1.8826,
+   "volM": 2.464,
+   "float_yahoo_M": 0.162,
+   "float_tv_M": null,
+   "bolsa": "NasdaqCM",
+   "pais": "China",
+   "en_lista": false
+  },
+  {
+   "ticker": "HUHU",
+   "chg": 19.17,
+   "price": 0.1899,
+   "volM": 16.426,
+   "float_yahoo_M": 8.246,
+   "float_tv_M": 7.306,
+   "bolsa": "NasdaqCM",
+   "pais": "China",
    "en_lista": false
   },
   {
@@ -347,36 +319,69 @@
    "en_lista": false
   },
   {
+   "ticker": "ANTY",
+   "chg": 15.66,
+   "price": 12.01,
+   "volM": 0.51,
+   "float_yahoo_M": null,
+   "float_tv_M": null,
+   "bolsa": "NasdaqGM",
+   "pais": null,
+   "en_lista": false
+  },
+  {
+   "ticker": "ICCM",
+   "chg": 15.06,
+   "price": 1.0812,
+   "volM": 12.961,
+   "float_yahoo_M": 4.338,
+   "float_tv_M": 2.47,
+   "bolsa": "NasdaqCM",
+   "pais": "Israel",
+   "en_lista": false
+  },
+  {
+   "ticker": "ANTQ",
+   "chg": 14.95,
+   "price": 9.575,
+   "volM": 0.603,
+   "float_yahoo_M": null,
+   "float_tv_M": null,
+   "bolsa": "NasdaqGM",
+   "pais": null,
+   "en_lista": false
+  },
+  {
+   "ticker": "WBUY",
+   "chg": 16.33,
+   "price": 0.4769,
+   "volM": 3.651,
+   "float_yahoo_M": 2.472,
+   "float_tv_M": 2.535,
+   "bolsa": "NasdaqCM",
+   "pais": "Singapore",
+   "en_lista": false
+  },
+  {
+   "ticker": "ANS",
+   "chg": 14.6,
+   "price": 12.01,
+   "volM": 0.624,
+   "float_yahoo_M": null,
+   "float_tv_M": null,
+   "bolsa": "NasdaqGM",
+   "pais": null,
+   "en_lista": false
+  },
+  {
    "ticker": "JMIA",
-   "chg": 16.09,
-   "price": 5.015,
-   "volM": 1.093,
+   "chg": 14.35,
+   "price": 4.94,
+   "volM": 1.166,
    "float_yahoo_M": 102.783,
    "float_tv_M": 124.128,
    "bolsa": "NYSE",
    "pais": "Germany",
-   "en_lista": false
-  },
-  {
-   "ticker": "LICN",
-   "chg": 15.58,
-   "price": 1.8724,
-   "volM": 2.46,
-   "float_yahoo_M": 0.162,
-   "float_tv_M": null,
-   "bolsa": "NasdaqCM",
-   "pais": "China",
-   "en_lista": false
-  },
-  {
-   "ticker": "LVWR",
-   "chg": 11.47,
-   "price": 2.051,
-   "volM": 0.388,
-   "float_yahoo_M": 13.59,
-   "float_tv_M": 10.941,
-   "bolsa": "NYSE",
-   "pais": "United States",
    "en_lista": false
   }
  ],
@@ -387,17 +392,17 @@
  "temperatura": {
   "nivel": "caliente",
   "umbral": "provisional (≥5 caliente, 2–4 tibia, ≤1 fría)",
-  "suben_20_float_bajo": 15,
-  "iwm_chg": -0.5,
+  "suben_20_float_bajo": 13,
+  "iwm_chg": -0.45,
   "pausas_hoy_total": 41
  },
  "filas": [
   {
    "ticker": "WFF",
-   "price": 1.675,
-   "chg": 133.36,
-   "volM": 59.455,
-   "rvol": 23.57,
+   "price": 1.7493,
+   "chg": 144.62,
+   "volM": 61.415,
+   "rvol": 24.35,
    "floatM": 0.546,
    "dayHigh": 1.9794,
    "dayLow": 1.0,
@@ -410,9 +415,9 @@
    "unsure": [
     "floatM"
    ],
-   "rvol_hora": 112.13,
+   "rvol_hora": 110.48,
    "actividad": 0.0,
-   "rotaciones": 108.95,
+   "rotaciones": 112.54,
    "float_muy_bajo": true,
    "float_confianza": "baja",
    "float_motivos": [
@@ -439,10 +444,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 1.6803,
-    "bid": 1.66,
-    "ask": 1.69,
-    "hora": "Dec 7, 2026 10:13 AM ET"
+    "precio": 1.75,
+    "bid": 1.74,
+    "ask": 1.75,
+    "hora": "Dec 7, 2026 10:16 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -460,35 +465,11 @@
      "ratio": 0.04
     }
    ],
-   "hod_dist_pct": -15.38,
-   "vwap": 1.6615,
-   "sobre_vwap_pct": 0.81,
-   "surge5m": -4.94,
+   "hod_dist_pct": -11.62,
+   "vwap": 1.6631,
+   "sobre_vwap_pct": 5.18,
+   "surge5m": 0.57,
    "velas15": [
-    [
-     "09:51",
-     1.5701,
-     1.63,
-     1.5201,
-     1.6199,
-     1044187
-    ],
-    [
-     "09:52",
-     1.6103,
-     1.72,
-     1.61,
-     1.72,
-     828972
-    ],
-    [
-     "09:57",
-     1.73,
-     1.84,
-     1.7,
-     1.8193,
-     1375211
-    ],
     [
      "09:58",
      1.8808,
@@ -579,10 +560,34 @@
     ],
     [
      "10:13",
-     1.6734,
-     1.6734,
-     1.6734,
-     1.6734,
+     1.6401,
+     1.74,
+     1.62,
+     1.725,
+     848166
+    ],
+    [
+     "10:14",
+     1.725,
+     1.77,
+     1.68,
+     1.7103,
+     797802
+    ],
+    [
+     "10:15",
+     1.7107,
+     1.75,
+     1.67,
+     1.6807,
+     495191
+    ],
+    [
+     "10:16",
+     1.75,
+     1.75,
+     1.75,
+     1.75,
      0
     ]
    ],
@@ -679,7 +684,7 @@
     "vol": 28646936,
     "fuente": "nasdaq"
    },
-   "spread_pct": 1.79,
+   "spread_pct": 0.57,
    "sec": {
     "dil_motivo": [
      "venta de acciones en 90 días",
@@ -722,7 +727,7 @@
    "no_apto_por": [
     "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.546 M / TradingView None M)",
     "dilución alta según la SEC",
-    "pausa reanudada hace 7 min"
+    "pausa reanudada hace 10 min"
    ],
    "sin_dato_por": [],
    "cautela": [
@@ -751,312 +756,11 @@
    }
   },
   {
-   "ticker": "VEEA",
-   "price": 9.39,
-   "chg": 67.26,
-   "volM": 6.449,
-   "rvol": 0.77,
-   "floatM": 2.543,
-   "dayHigh": 9.83,
-   "dayLow": 5.75,
-   "dayHigh_regular": 9.83,
-   "dayLow_regular": 5.75,
-   "halt": false,
-   "news": false,
-   "headline": null,
-   "dil": "alta",
-   "unsure": [],
-   "rvol_hora": 154.5,
-   "actividad": 0.0,
-   "rotaciones": 2.54,
-   "float_muy_bajo": false,
-   "float_confianza": "alta",
-   "float_motivos": [
-    "EE.UU., float ≤ acciones de portada SEC (4,071,515 al 2026-11-10, 10-Q)"
-   ],
-   "float_cruce": {
-    "yahoo_M": 2.543,
-    "tradingview_M": 2.087,
-    "sec_portada": {
-     "valor": 4071515,
-     "fecha": "2026-11-10",
-     "form": "10-Q"
-    },
-    "chequeo_sec": "alta",
-    "motivos_sec": [
-     "EE.UU., float ≤ acciones de portada SEC (4,071,515 al 2026-11-10, 10-Q)"
-    ],
-    "estado": "confirmado",
-    "rango_M": [
-     2.087,
-     2.543
-    ]
-   },
-   "nasdaq": {
-    "precio": 9.3691,
-    "bid": 9.35,
-    "ask": 9.39,
-    "hora": "Dec 7, 2026 10:13 AM ET"
-   },
-   "precio_cuadra": true,
-   "acciones_portada_sec": {
-    "valor": 4071515,
-    "fecha": "2026-11-10",
-    "form": "10-Q"
-   },
-   "split_inverso_12m": [
-    {
-     "fecha": "2026-08-31",
-     "ratio": 0.05
-    }
-   ],
-   "hod_dist_pct": -4.48,
-   "vwap": 8.5374,
-   "sobre_vwap_pct": 9.99,
-   "surge5m": 1.8,
-   "velas15": [
-    [
-     "09:59",
-     8.255,
-     8.495,
-     8.2,
-     8.4683,
-     156262
-    ],
-    [
-     "10:00",
-     8.48,
-     8.49,
-     8.1355,
-     8.19,
-     119912
-    ],
-    [
-     "10:01",
-     8.2365,
-     8.75,
-     8.15,
-     8.5712,
-     289541
-    ],
-    [
-     "10:02",
-     8.5001,
-     8.7199,
-     8.3801,
-     8.5007,
-     173725
-    ],
-    [
-     "10:03",
-     8.515,
-     8.88,
-     8.45,
-     8.7899,
-     304236
-    ],
-    [
-     "10:04",
-     8.789,
-     9.45,
-     8.7374,
-     9.2494,
-     433315
-    ],
-    [
-     "10:05",
-     9.23,
-     9.49,
-     9.07,
-     9.255,
-     252680
-    ],
-    [
-     "10:06",
-     9.2607,
-     9.7,
-     9.0801,
-     9.325,
-     330735
-    ],
-    [
-     "10:07",
-     9.369,
-     9.42,
-     9.25,
-     9.3,
-     106728
-    ],
-    [
-     "10:08",
-     9.25,
-     9.39,
-     8.8201,
-     9.1649,
-     182223
-    ],
-    [
-     "10:09",
-     9.5001,
-     9.83,
-     9.14,
-     9.5001,
-     390885
-    ],
-    [
-     "10:10",
-     8.93,
-     9.6049,
-     8.74,
-     8.93,
-     340019
-    ],
-    [
-     "10:11",
-     8.9499,
-     9.3,
-     8.92,
-     9.2303,
-     139171
-    ],
-    [
-     "10:12",
-     9.19,
-     9.6,
-     9.18,
-     9.4201,
-     224368
-    ],
-    [
-     "10:13",
-     9.33,
-     9.33,
-     9.33,
-     9.33,
-     0
-    ]
-   ],
-   "ssr": false,
-   "ssr_motivo": null,
-   "short_pct_float": 7.7,
-   "short_fecha": "2026-11-12",
-   "pais": "United States",
-   "pais_riesgo": false,
-   "split_reciente": [],
-   "halts_hoy": [
-    {
-     "hora": "09:31:36.006",
-     "codigo": "LUDP",
-     "reanuda": "09:36:36",
-     "direccion": null
-    }
-   ],
-   "noticias": [],
-   "noticias_eval": {
-    "estado": "no_encontrada",
-    "fuentes": [
-     "google",
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": []
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 5.61,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": null,
-     "motivo": "sin operaciones de premarket en Nasdaq ni en Yahoo"
-    },
-    "pm_min": {
-     "precio": null,
-     "motivo": "sin operaciones de premarket en Nasdaq ni en Yahoo"
-    },
-    "ayer_max": {
-     "precio": 5.86,
-     "fuente": "vela diaria de Yahoo del 2026-12-04"
-    },
-    "ayer_min": {
-     "precio": 5.3,
-     "fuente": "vela diaria de Yahoo del 2026-12-04"
-    }
-   },
-   "premarket": null,
-   "spread_pct": 0.43,
-   "sec": {
-    "dil_motivo": [
-     "registro S-1/S-3/F-1/F-3 en 12 meses",
-     "autonomía de caja 0.3 trimestres (sustituto de going concern; dato al 2026-09-30)"
-    ],
-    "veto_venta": false,
-    "veto_quiebra": false,
-    "extranjero": false,
-    "runway_q": 0.3,
-    "caja_periodo": "2026-09-30",
-    "filings_recientes": [],
-    "estado": "ok",
-    "dil_puntaje": "7/7",
-    "dil_factores_si": [
-     "caja para menos de 4 trimestres",
-     "shelf S-3/F-3 vigente",
-     "venta de acciones en 6 meses",
-     "warrants ≥ 20% de las acciones",
-     "deuda convertible",
-     "aviso de la bolsa (8-K 3.01)",
-     "split inverso en 12 meses"
-    ]
-   },
-   "sec_hoy": [],
-   "veto": false,
-   "en_filtro_mesa": true,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 13,
-    "bolsa": "NasdaqCM",
-    "nombre": "Veea Inc."
-   },
-   "apto": false,
-   "no_apto_por": [
-    "dilución alta según la SEC"
-   ],
-   "sin_dato_por": [],
-   "cautela": [],
-   "lectura": "NO APTA: dilución alta según la SEC",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "mensajes_1h": 29,
-    "muestra": 30,
-    "ritmo_normal_h": 0.25,
-    "horas_cubiertas": 120.4,
-    "cambio": 116.36,
-    "saturado": false,
-    "alcistas": 12,
-    "bajistas": 0,
-    "hora_utc": "2026-12-07T15:08:55+00:00"
-   },
-   "short_finra": {
-    "short": 195779,
-    "anterior": 184665,
-    "fecha": "2026-11-13",
-    "dias_cubrir": 1.33,
-    "fuente": "FINRA (interés en corto consolidado)"
-   }
-  },
-  {
    "ticker": "POAS",
-   "price": 2.395,
-   "chg": 63.83,
-   "volM": 40.172,
-   "rvol": 17.1,
+   "price": 2.35,
+   "chg": 60.96,
+   "volM": 40.285,
+   "rvol": 17.15,
    "floatM": 0.768,
    "dayHigh": 3.8,
    "dayLow": 1.4703,
@@ -1067,9 +771,9 @@
    "headline": "Phaos Signs MOU for 20% Interest in Singapore’s Unicons",
    "dil": "alta",
    "unsure": [],
-   "rvol_hora": 267.59,
+   "rvol_hora": 263.38,
    "actividad": 0.0,
-   "rotaciones": 52.33,
+   "rotaciones": 52.47,
    "float_muy_bajo": true,
    "float_confianza": "baja",
    "float_motivos": [
@@ -1092,10 +796,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 2.41,
-    "bid": 2.4,
-    "ask": 2.41,
-    "hora": "Dec 7, 2026 10:13 AM ET"
+    "precio": 2.355,
+    "bid": 2.35,
+    "ask": 2.37,
+    "hora": "Dec 7, 2026 10:16 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": null,
@@ -1105,35 +809,11 @@
      "ratio": 0.06666666666666667
     }
    ],
-   "hod_dist_pct": -36.97,
-   "vwap": 2.7177,
-   "sobre_vwap_pct": -11.87,
-   "surge5m": 2.99,
+   "hod_dist_pct": -38.16,
+   "vwap": 2.7167,
+   "sobre_vwap_pct": -13.5,
+   "surge5m": -1.26,
    "velas15": [
-    [
-     "09:59",
-     2.33,
-     2.4,
-     2.3206,
-     2.385,
-     64012
-    ],
-    [
-     "10:00",
-     2.385,
-     2.5798,
-     2.3801,
-     2.4,
-     38875
-    ],
-    [
-     "10:01",
-     2.405,
-     2.45,
-     2.405,
-     2.45,
-     78810
-    ],
     [
      "10:02",
      2.46,
@@ -1224,10 +904,34 @@
     ],
     [
      "10:13",
+     2.38,
+     2.415,
+     2.38,
+     2.41,
+     31516
+    ],
+    [
+     "10:14",
      2.41,
      2.41,
-     2.41,
-     2.41,
+     2.37,
+     2.375,
+     35049
+    ],
+    [
+     "10:15",
+     2.375,
+     2.3798,
+     2.33,
+     2.3692,
+     55872
+    ],
+    [
+     "10:16",
+     2.3501,
+     2.3501,
+     2.3501,
+     2.3501,
      0
     ]
    ],
@@ -1299,7 +1003,7 @@
     "vol": 34384636,
     "fuente": "nasdaq"
    },
-   "spread_pct": 0.42,
+   "spread_pct": 0.85,
    "sec": {
     "dil_motivo": [
      "registro S-1/S-3/F-1/F-3 en 12 meses",
@@ -1337,7 +1041,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 17,
+    "edad_s": 15,
     "bolsa": "NYSE American",
     "nombre": "Phaos Technology Holdings (Caym"
    },
@@ -1373,16 +1077,317 @@
    }
   },
   {
+   "ticker": "VEEA",
+   "price": 8.9999,
+   "chg": 60.43,
+   "volM": 6.794,
+   "rvol": 0.81,
+   "floatM": 2.543,
+   "dayHigh": 9.83,
+   "dayLow": 5.75,
+   "dayHigh_regular": 9.83,
+   "dayLow_regular": 5.75,
+   "halt": false,
+   "news": false,
+   "headline": null,
+   "dil": "alta",
+   "unsure": [],
+   "rvol_hora": 147.88,
+   "actividad": 0.0,
+   "rotaciones": 2.67,
+   "float_muy_bajo": false,
+   "float_confianza": "alta",
+   "float_motivos": [
+    "EE.UU., float ≤ acciones de portada SEC (4,071,515 al 2026-11-10, 10-Q)"
+   ],
+   "float_cruce": {
+    "yahoo_M": 2.543,
+    "tradingview_M": 2.087,
+    "sec_portada": {
+     "valor": 4071515,
+     "fecha": "2026-11-10",
+     "form": "10-Q"
+    },
+    "chequeo_sec": "alta",
+    "motivos_sec": [
+     "EE.UU., float ≤ acciones de portada SEC (4,071,515 al 2026-11-10, 10-Q)"
+    ],
+    "estado": "confirmado",
+    "rango_M": [
+     2.087,
+     2.543
+    ]
+   },
+   "nasdaq": {
+    "precio": 8.9717,
+    "bid": 8.94,
+    "ask": 9.04,
+    "hora": "Dec 7, 2026 10:16 AM ET"
+   },
+   "precio_cuadra": true,
+   "acciones_portada_sec": {
+    "valor": 4071515,
+    "fecha": "2026-11-10",
+    "form": "10-Q"
+   },
+   "split_inverso_12m": [
+    {
+     "fecha": "2026-08-31",
+     "ratio": 0.05
+    }
+   ],
+   "hod_dist_pct": -8.44,
+   "vwap": 8.5858,
+   "sobre_vwap_pct": 4.82,
+   "surge5m": -2.76,
+   "velas15": [
+    [
+     "10:02",
+     8.5001,
+     8.7199,
+     8.3801,
+     8.5007,
+     173725
+    ],
+    [
+     "10:03",
+     8.515,
+     8.88,
+     8.45,
+     8.7899,
+     304236
+    ],
+    [
+     "10:04",
+     8.789,
+     9.45,
+     8.7374,
+     9.2494,
+     433315
+    ],
+    [
+     "10:05",
+     9.23,
+     9.49,
+     9.07,
+     9.255,
+     252680
+    ],
+    [
+     "10:06",
+     9.2607,
+     9.7,
+     9.0801,
+     9.325,
+     330735
+    ],
+    [
+     "10:07",
+     9.369,
+     9.42,
+     9.25,
+     9.3,
+     106728
+    ],
+    [
+     "10:08",
+     9.25,
+     9.39,
+     8.8201,
+     9.1649,
+     182223
+    ],
+    [
+     "10:09",
+     9.5001,
+     9.83,
+     9.14,
+     9.5001,
+     390885
+    ],
+    [
+     "10:10",
+     8.93,
+     9.6049,
+     8.74,
+     8.93,
+     340019
+    ],
+    [
+     "10:11",
+     8.9499,
+     9.3,
+     8.92,
+     9.2303,
+     139171
+    ],
+    [
+     "10:12",
+     9.19,
+     9.6,
+     9.18,
+     9.4201,
+     224368
+    ],
+    [
+     "10:13",
+     9.483,
+     9.74,
+     9.25,
+     9.3,
+     208879
+    ],
+    [
+     "10:14",
+     9.29,
+     9.3428,
+     8.88,
+     9.055,
+     154445
+    ],
+    [
+     "10:15",
+     9.065,
+     9.25,
+     9.0,
+     9.0201,
+     95870
+    ],
+    [
+     "10:16",
+     8.9751,
+     8.9751,
+     8.9751,
+     8.9751,
+     0
+    ]
+   ],
+   "ssr": false,
+   "ssr_motivo": null,
+   "short_pct_float": 7.7,
+   "short_fecha": "2026-11-12",
+   "pais": "United States",
+   "pais_riesgo": false,
+   "split_reciente": [],
+   "halts_hoy": [
+    {
+     "hora": "09:31:36.006",
+     "codigo": "LUDP",
+     "reanuda": "09:36:36",
+     "direccion": null
+    }
+   ],
+   "noticias": [],
+   "noticias_eval": {
+    "estado": "no_encontrada",
+    "fuentes": [
+     "google",
+     "nasdaq",
+     "yahoo"
+    ],
+    "validas": []
+   },
+   "niveles": {
+    "cierre_ayer": {
+     "precio": 5.61,
+     "fuente": "Yahoo (cierre anterior oficial)"
+    },
+    "pm_max": {
+     "precio": null,
+     "motivo": "sin operaciones de premarket en Nasdaq ni en Yahoo"
+    },
+    "pm_min": {
+     "precio": null,
+     "motivo": "sin operaciones de premarket en Nasdaq ni en Yahoo"
+    },
+    "ayer_max": {
+     "precio": 5.86,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    },
+    "ayer_min": {
+     "precio": 5.3,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    }
+   },
+   "premarket": null,
+   "spread_pct": 1.11,
+   "sec": {
+    "dil_motivo": [
+     "registro S-1/S-3/F-1/F-3 en 12 meses",
+     "autonomía de caja 0.3 trimestres (sustituto de going concern; dato al 2026-09-30)"
+    ],
+    "veto_venta": false,
+    "veto_quiebra": false,
+    "extranjero": false,
+    "runway_q": 0.3,
+    "caja_periodo": "2026-09-30",
+    "filings_recientes": [],
+    "estado": "ok",
+    "dil_puntaje": "7/7",
+    "dil_factores_si": [
+     "caja para menos de 4 trimestres",
+     "shelf S-3/F-3 vigente",
+     "venta de acciones en 6 meses",
+     "warrants ≥ 20% de las acciones",
+     "deuda convertible",
+     "aviso de la bolsa (8-K 3.01)",
+     "split inverso en 12 meses"
+    ]
+   },
+   "sec_hoy": [],
+   "veto": false,
+   "en_filtro_mesa": true,
+   "calc": [
+    "vwap",
+    "surge5m",
+    "actividad",
+    "rvol_hora",
+    "ssr"
+   ],
+   "meta": {
+    "src": "yahoo-gratis",
+    "edad_s": 8,
+    "bolsa": "NasdaqCM",
+    "nombre": "Veea Inc."
+   },
+   "apto": false,
+   "no_apto_por": [
+    "dilución alta según la SEC"
+   ],
+   "sin_dato_por": [],
+   "cautela": [],
+   "lectura": "NO APTA: dilución alta según la SEC",
+   "stocktwits": {
+    "fuente": "StockTwits",
+    "mensajes_1h": 29,
+    "muestra": 30,
+    "ritmo_normal_h": 0.25,
+    "horas_cubiertas": 120.4,
+    "cambio": 116.36,
+    "saturado": false,
+    "alcistas": 12,
+    "bajistas": 0,
+    "hora_utc": "2026-12-07T15:08:55+00:00"
+   },
+   "short_finra": {
+    "short": 195779,
+    "anterior": 184665,
+    "fecha": "2026-11-13",
+    "dias_cubrir": 1.33,
+    "fuente": "FINRA (interés en corto consolidado)"
+   }
+  },
+  {
    "ticker": "TWG",
-   "price": 2.66,
-   "chg": 56.47,
-   "volM": 16.631,
-   "rvol": 9.56,
+   "price": 2.715,
+   "chg": 59.71,
+   "volM": 16.839,
+   "rvol": 9.68,
    "floatM": 0.161,
    "dayHigh": 3.72,
-   "dayLow": 2.52,
+   "dayLow": 2.45,
    "dayHigh_regular": 3.12,
-   "dayLow_regular": 2.52,
+   "dayLow_regular": 2.45,
    "halt": false,
    "news": true,
    "headline": "Mark Walter’s insurers face funding squeeze as affiliate loans mature - WSJ",
@@ -1392,7 +1397,7 @@
    ],
    "rvol_hora": 2.54,
    "actividad": 0.0,
-   "rotaciones": 103.31,
+   "rotaciones": 104.59,
    "float_muy_bajo": true,
    "float_confianza": "baja",
    "float_motivos": [
@@ -1419,10 +1424,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 2.6602,
-    "bid": 2.62,
-    "ask": 2.7,
-    "hora": "Dec 7, 2026 10:13 AM ET"
+    "precio": 2.705,
+    "bid": 2.69,
+    "ask": 2.71,
+    "hora": "Dec 7, 2026 10:16 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -1436,35 +1441,11 @@
      "ratio": 0.01
     }
    ],
-   "hod_dist_pct": -28.49,
-   "vwap": 2.7457,
-   "sobre_vwap_pct": -3.12,
-   "surge5m": 2.31,
+   "hod_dist_pct": -27.02,
+   "vwap": 2.7442,
+   "sobre_vwap_pct": -1.06,
+   "surge5m": 1.5,
    "velas15": [
-    [
-     "09:59",
-     2.685,
-     2.7,
-     2.61,
-     2.66,
-     59435
-    ],
-    [
-     "10:00",
-     2.65,
-     2.66,
-     2.62,
-     2.655,
-     38791
-    ],
-    [
-     "10:01",
-     2.6501,
-     2.68,
-     2.6499,
-     2.67,
-     15200
-    ],
     [
      "10:02",
      2.6513,
@@ -1555,10 +1536,34 @@
     ],
     [
      "10:13",
-     2.6602,
-     2.6602,
-     2.6602,
-     2.6602,
+     2.68,
+     2.68,
+     2.65,
+     2.66,
+     9581
+    ],
+    [
+     "10:14",
+     2.6501,
+     2.655,
+     2.62,
+     2.6201,
+     13397
+    ],
+    [
+     "10:15",
+     2.6201,
+     2.7001,
+     2.45,
+     2.66,
+     154146
+    ],
+    [
+     "10:16",
+     2.705,
+     2.705,
+     2.705,
+     2.705,
      0
     ]
    ],
@@ -1624,7 +1629,7 @@
     "vol": 11615120,
     "fuente": "nasdaq"
    },
-   "spread_pct": 3.01,
+   "spread_pct": 0.74,
    "sec": {
     "dil_motivo": [
      "venta de acciones en 90 días",
@@ -1659,22 +1664,21 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 19,
+    "edad_s": 13,
     "bolsa": "NasdaqCM",
     "nombre": "Top Wealth Group Holding Limited"
    },
    "apto": false,
    "no_apto_por": [
     "float bajo el mínimo de 1 M de la Mesa (Yahoo 0.161 M / TradingView None M)",
-    "dilución alta según la SEC",
-    "spread 3.01% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "dilución alta según la SEC"
    ],
    "sin_dato_por": [],
    "cautela": [
     "SSR activo (no se puede vender en corto a la baja)",
     "país de riesgo (Hong Kong)"
    ],
-   "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.161 M / TradingView None M) (y 2 motivo(s) más).",
+   "lectura": "NO APTA: float bajo el mínimo de 1 M de la Mesa (Yahoo 0.161 M / TradingView None M) (y 1 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
     "mensajes_1h": 30,
@@ -1697,23 +1701,23 @@
   },
   {
    "ticker": "FFAI",
-   "price": 0.1544,
-   "chg": 43.63,
-   "volM": 22.092,
-   "rvol": 3.58,
+   "price": 0.1693,
+   "chg": 57.49,
+   "volM": 31.528,
+   "rvol": 5.11,
    "floatM": 12.731,
    "dayHigh": 0.4,
    "dayLow": 0.0828,
-   "dayHigh_regular": 0.16,
+   "dayHigh_regular": 0.177,
    "dayLow_regular": 0.1012,
    "halt": false,
    "news": true,
    "headline": "Faraday Future Sells More Robots, But Nasdaq Delisting Threat Looms",
    "dil": "alta",
    "unsure": [],
-   "rvol_hora": 2.46,
+   "rvol_hora": 3.42,
    "actividad": 0.0,
-   "rotaciones": 1.74,
+   "rotaciones": 2.48,
    "float_muy_bajo": false,
    "float_confianza": "baja",
    "float_motivos": [
@@ -1738,10 +1742,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 0.1658,
-    "bid": 0.1634,
-    "ask": 0.1673,
-    "hora": "Dec 7, 2026 10:14 AM ET"
+    "precio": 0.164,
+    "bid": 0.164,
+    "ask": 0.1654,
+    "hora": "Dec 7, 2026 10:16 AM ET"
    },
    "precio_cuadra": false,
    "acciones_portada_sec": {
@@ -1755,35 +1759,11 @@
      "ratio": 0.006666666666666667
     }
    ],
-   "hod_dist_pct": -61.4,
-   "vwap": 0.1285,
-   "sobre_vwap_pct": 20.17,
-   "surge5m": 11.5,
+   "hod_dist_pct": -57.68,
+   "vwap": 0.1381,
+   "sobre_vwap_pct": 22.58,
+   "surge5m": 13.55,
    "velas15": [
-    [
-     "09:59",
-     0.1195,
-     0.1198,
-     0.1179,
-     0.1191,
-     12276
-    ],
-    [
-     "10:00",
-     0.1178,
-     0.12,
-     0.1166,
-     0.1199,
-     66814
-    ],
-    [
-     "10:01",
-     0.1199,
-     0.1214,
-     0.119,
-     0.1214,
-     98073
-    ],
     [
      "10:02",
      0.122,
@@ -1874,10 +1854,34 @@
     ],
     [
      "10:13",
-     0.1673,
-     0.1673,
-     0.1673,
-     0.1673,
+     0.1424,
+     0.168,
+     0.1424,
+     0.1676,
+     2280334
+    ],
+    [
+     "10:14",
+     0.1676,
+     0.177,
+     0.1539,
+     0.1593,
+     3969078
+    ],
+    [
+     "10:15",
+     0.1595,
+     0.1692,
+     0.156,
+     0.1601,
+     2393188
+    ],
+    [
+     "10:16",
+     0.1643,
+     0.1643,
+     0.1643,
+     0.1643,
      0
     ]
    ],
@@ -1958,7 +1962,7 @@
     "vol": 7609910,
     "fuente": "nasdaq"
    },
-   "spread_pct": 2.36,
+   "spread_pct": 0.85,
    "sec": {
     "dil_motivo": [
      "venta de acciones en 90 días",
@@ -2004,7 +2008,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 25,
+    "edad_s": 14,
     "bolsa": "NasdaqCM",
     "nombre": "Faraday Future Intelligent Electric Inc."
    },
@@ -2016,7 +2020,7 @@
    "sin_dato_por": [],
    "cautela": [
     "SSR activo (no se puede vender en corto a la baja)",
-    "precio de Yahoo y Nasdaq difieren más de 3% (Yahoo 0.1544, Nasdaq 0.1658)"
+    "precio de Yahoo y Nasdaq difieren más de 3% (Yahoo 0.1693, Nasdaq 0.164)"
    ],
    "lectura": "NO APTA: dilución alta según la SEC (y 1 motivo(s) más).",
    "stocktwits": {
@@ -2058,7 +2062,7 @@
     "floatM",
     "spread_pct"
    ],
-   "rvol_hora": 13.8,
+   "rvol_hora": 12.86,
    "actividad": 0.0,
    "rotaciones": 0.03,
    "float_muy_bajo": false,
@@ -2086,9 +2090,9 @@
    },
    "nasdaq": {
     "precio": 6.04,
-    "bid": 6.52,
-    "ask": 6.52,
-    "hora": "Dec 7, 2026 10:13 AM ET"
+    "bid": 6.64,
+    "ask": 6.64,
+    "hora": "Dec 7, 2026 10:16 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -2328,7 +2332,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 323,
+    "edad_s": 492,
     "bolsa": "NasdaqCM",
     "nombre": "Julong Holding Limited"
    },
@@ -2336,7 +2340,7 @@
    "no_apto_por": [
     "en pausa ahora",
     "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "sin operaciones hace 323 s: poco líquida para entrar"
+    "sin operaciones hace 492 s: poco líquida para entrar"
    ],
    "sin_dato_por": [],
    "cautela": [
@@ -2368,10 +2372,10 @@
   },
   {
    "ticker": "SXTC",
-   "price": 4.7699,
-   "chg": 36.28,
-   "volM": 18.757,
-   "rvol": 27.87,
+   "price": 4.97,
+   "chg": 42.49,
+   "volM": 18.933,
+   "rvol": 28.13,
    "floatM": 0.268,
    "dayHigh": 7.55,
    "dayLow": 2.92,
@@ -2384,9 +2388,9 @@
    "unsure": [
     "floatM"
    ],
-   "rvol_hora": 11.89,
+   "rvol_hora": 11.91,
    "actividad": 0.0,
-   "rotaciones": 69.98,
+   "rotaciones": 70.64,
    "float_muy_bajo": true,
    "float_confianza": "baja",
    "float_motivos": [
@@ -2413,10 +2417,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 4.7697,
-    "bid": 4.73,
-    "ask": 4.79,
-    "hora": "Dec 7, 2026 10:13 AM ET"
+    "precio": 4.945,
+    "bid": 4.9,
+    "ask": 5.02,
+    "hora": "Dec 7, 2026 10:16 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -2438,35 +2442,11 @@
      "ratio": 0.01
     }
    ],
-   "hod_dist_pct": -36.82,
-   "vwap": 4.668,
-   "sobre_vwap_pct": 2.18,
-   "surge5m": -2.54,
+   "hod_dist_pct": -34.17,
+   "vwap": 4.6702,
+   "sobre_vwap_pct": 6.42,
+   "surge5m": 4.85,
    "velas15": [
-    [
-     "09:59",
-     4.24,
-     4.38,
-     4.2017,
-     4.3253,
-     9443
-    ],
-    [
-     "10:00",
-     4.3283,
-     4.3283,
-     4.18,
-     4.26,
-     10896
-    ],
-    [
-     "10:01",
-     4.3499,
-     4.3499,
-     4.26,
-     4.2894,
-     6611
-    ],
     [
      "10:02",
      4.2997,
@@ -2557,10 +2537,34 @@
     ],
     [
      "10:13",
+     4.83,
+     4.8499,
+     4.73,
      4.7697,
-     4.7697,
-     4.7697,
-     4.7697,
+     13988
+    ],
+    [
+     "10:14",
+     4.745,
+     5.11,
+     4.7201,
+     5.06,
+     68047
+    ],
+    [
+     "10:15",
+     5.1199,
+     5.12,
+     4.72,
+     4.885,
+     88425
+    ],
+    [
+     "10:16",
+     5.0001,
+     5.0001,
+     5.0001,
+     5.0001,
      0
     ]
    ],
@@ -2633,7 +2637,7 @@
     "vol": 16857651,
     "fuente": "nasdaq"
    },
-   "spread_pct": 1.26,
+   "spread_pct": 2.42,
    "sec": {
     "dil_motivo": [
      "venta de acciones en 90 días",
@@ -2667,7 +2671,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 24,
+    "edad_s": 16,
     "bolsa": "NasdaqCM",
     "nombre": "China SXT Pharmaceuticals, Inc."
    },
@@ -2703,23 +2707,23 @@
   },
   {
    "ticker": "PLYX",
-   "price": 1.77,
-   "chg": 28.68,
-   "volM": 0.036,
-   "rvol": 1.31,
+   "price": 1.876,
+   "chg": 35.94,
+   "volM": 0.083,
+   "rvol": 3.03,
    "floatM": 7.168,
-   "dayHigh": 1.77,
+   "dayHigh": 1.96,
    "dayLow": 1.41,
-   "dayHigh_regular": 1.77,
+   "dayHigh_regular": 1.96,
    "dayLow_regular": 1.48,
    "halt": false,
    "news": true,
    "headline": "Polaryx Therapeutics to Participate in Raymond James BioPharma CEO Strategy Series",
    "dil": "media",
    "unsure": [],
-   "rvol_hora": 5.37,
-   "actividad": 1.12,
-   "rotaciones": 0.0,
+   "rvol_hora": 11.7,
+   "actividad": 0.0,
+   "rotaciones": 0.01,
    "float_muy_bajo": false,
    "float_confianza": "alta",
    "float_motivos": [
@@ -2744,10 +2748,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 1.7699,
-    "bid": 1.73,
-    "ask": 1.77,
-    "hora": "Dec 7, 2026 10:14 AM ET"
+    "precio": 1.82,
+    "bid": 1.79,
+    "ask": 1.83,
+    "hora": "Dec 7, 2026 10:16 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -2756,35 +2760,11 @@
     "form": "10-Q"
    },
    "split_inverso_12m": [],
-   "hod_dist_pct": 0.0,
-   "vwap": 1.6209,
-   "sobre_vwap_pct": 9.2,
-   "surge5m": 2.34,
+   "hod_dist_pct": -4.29,
+   "vwap": 1.7152,
+   "sobre_vwap_pct": 9.38,
+   "surge5m": 5.29,
    "velas15": [
-    [
-     "09:51",
-     1.65,
-     1.65,
-     1.65,
-     1.65,
-     1568
-    ],
-    [
-     "09:53",
-     1.65,
-     1.7194,
-     1.65,
-     1.7194,
-     427
-    ],
-    [
-     "09:54",
-     1.68,
-     1.68,
-     1.67,
-     1.67,
-     401
-    ],
     [
      "09:55",
      1.67,
@@ -2880,6 +2860,30 @@
      1.75,
      1.75,
      1399
+    ],
+    [
+     "10:14",
+     1.7698,
+     1.77,
+     1.76,
+     1.77,
+     1621
+    ],
+    [
+     "10:15",
+     1.77,
+     1.96,
+     1.76,
+     1.9498,
+     19070
+    ],
+    [
+     "10:16",
+     1.79,
+     1.79,
+     1.79,
+     1.79,
+     0
     ]
    ],
    "ssr": false,
@@ -2942,7 +2946,7 @@
     "vol": 1816,
     "fuente": "nasdaq"
    },
-   "spread_pct": 2.29,
+   "spread_pct": 2.21,
    "sec": {
     "dil_motivo": [
      "registro S-1/S-3/F-1/F-3 en 12 meses",
@@ -2972,7 +2976,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 36,
+    "edad_s": 21,
     "bolsa": "NasdaqCM",
     "nombre": "Polaryx Therapeutics, Inc."
    },
@@ -3006,11 +3010,625 @@
    }
   },
   {
+   "ticker": "IZM",
+   "price": 0.71,
+   "chg": 24.65,
+   "volM": 0.274,
+   "rvol": 0.45,
+   "floatM": 1.554,
+   "dayHigh": 0.71,
+   "dayLow": 0.5201,
+   "dayHigh_regular": 0.71,
+   "dayLow_regular": 0.57,
+   "halt": false,
+   "news": true,
+   "headline": "BC-Most Active Stocks",
+   "dil": "media",
+   "unsure": [],
+   "rvol_hora": 0.35,
+   "actividad": 0.0,
+   "rotaciones": 0.18,
+   "float_muy_bajo": true,
+   "float_confianza": "baja",
+   "float_motivos": [
+    "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
+    "1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-09-15)"
+   ],
+   "float_cruce": {
+    "yahoo_M": 1.554,
+    "tradingview_M": 1.554,
+    "sec_portada": null,
+    "chequeo_sec": "baja",
+    "motivos_sec": [
+     "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
+     "1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-09-15)"
+    ],
+    "estado": "confirmado",
+    "rango_M": [
+     1.554,
+     1.554
+    ]
+   },
+   "nasdaq": {
+    "precio": 0.7053,
+    "bid": 0.7,
+    "ask": 0.7099,
+    "hora": "Dec 7, 2026 10:16 AM ET"
+   },
+   "precio_cuadra": true,
+   "acciones_portada_sec": null,
+   "split_inverso_12m": [
+    {
+     "fecha": "2026-09-15",
+     "ratio": 0.2
+    }
+   ],
+   "hod_dist_pct": 0.0,
+   "vwap": 0.631,
+   "sobre_vwap_pct": 12.51,
+   "surge5m": 2.96,
+   "velas15": [
+    [
+     "09:59",
+     0.6757,
+     0.6757,
+     0.6757,
+     0.6757,
+     1457
+    ],
+    [
+     "10:00",
+     0.6701,
+     0.6701,
+     0.6634,
+     0.6634,
+     765
+    ],
+    [
+     "10:01",
+     0.6769,
+     0.6769,
+     0.6769,
+     0.6769,
+     131
+    ],
+    [
+     "10:02",
+     0.6859,
+     0.6859,
+     0.6859,
+     0.6859,
+     394
+    ],
+    [
+     "10:04",
+     0.6765,
+     0.6765,
+     0.6765,
+     0.6765,
+     1390
+    ],
+    [
+     "10:05",
+     0.68,
+     0.68,
+     0.67,
+     0.67,
+     9000
+    ],
+    [
+     "10:06",
+     0.6829,
+     0.6829,
+     0.6829,
+     0.6829,
+     510
+    ],
+    [
+     "10:07",
+     0.683,
+     0.6999,
+     0.675,
+     0.675,
+     19650
+    ],
+    [
+     "10:10",
+     0.6875,
+     0.6875,
+     0.6751,
+     0.6751,
+     590
+    ],
+    [
+     "10:11",
+     0.685,
+     0.685,
+     0.685,
+     0.685,
+     300
+    ],
+    [
+     "10:12",
+     0.6849,
+     0.6999,
+     0.6849,
+     0.6999,
+     1162
+    ],
+    [
+     "10:13",
+     0.6999,
+     0.6999,
+     0.6998,
+     0.6998,
+     5471
+    ],
+    [
+     "10:14",
+     0.6968,
+     0.6999,
+     0.6802,
+     0.6999,
+     11813
+    ],
+    [
+     "10:15",
+     0.7049,
+     0.7049,
+     0.7049,
+     0.7049,
+     1539
+    ],
+    [
+     "10:16",
+     0.7053,
+     0.7053,
+     0.7053,
+     0.7053,
+     0
+    ]
+   ],
+   "ssr": true,
+   "ssr_motivo": "arrastrado de ayer",
+   "short_pct_float": 2.01,
+   "short_fecha": "2026-11-12",
+   "pais": "China",
+   "pais_riesgo": true,
+   "split_reciente": [],
+   "halts_hoy": [],
+   "noticias": [
+    {
+     "titulo": "BC-Most Active Stocks",
+     "fecha": "2026-03-27T14:30:19Z",
+     "fuente": "Associated Press Finance"
+    }
+   ],
+   "noticias_eval": {
+    "estado": "no_encontrada",
+    "fuentes": [
+     "nasdaq",
+     "yahoo"
+    ],
+    "validas": []
+   },
+   "niveles": {
+    "cierre_ayer": {
+     "precio": 0.5706,
+     "fuente": "Yahoo (cierre anterior oficial)"
+    },
+    "pm_max": {
+     "precio": 0.6452,
+     "fuente": "Nasdaq"
+    },
+    "pm_min": {
+     "precio": 0.5201,
+     "fuente": "Nasdaq"
+    },
+    "ayer_max": {
+     "precio": 0.66,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    },
+    "ayer_min": {
+     "precio": 0.41,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    }
+   },
+   "premarket": {
+    "max": 0.6452,
+    "min": 0.5201,
+    "vol": 90236,
+    "fuente": "nasdaq"
+   },
+   "spread_pct": 1.4,
+   "sec": {
+    "dil_motivo": [
+     "emisor extranjero: información limitada (no presenta 8-K)"
+    ],
+    "veto_venta": false,
+    "veto_quiebra": false,
+    "extranjero": true,
+    "runway_q": null,
+    "caja_periodo": "2025-06-30",
+    "filings_recientes": [],
+    "estado": "ok",
+    "dil_puntaje": "2/7",
+    "dil_factores_si": [
+     "shelf S-3/F-3 vigente",
+     "split inverso en 12 meses"
+    ]
+   },
+   "sec_hoy": [],
+   "veto": false,
+   "en_filtro_mesa": false,
+   "calc": [
+    "vwap",
+    "surge5m",
+    "actividad",
+    "rvol_hora",
+    "ssr"
+   ],
+   "meta": {
+    "src": "yahoo-gratis",
+    "edad_s": 53,
+    "bolsa": "NasdaqCM",
+    "nombre": "ICZOOM Group Inc."
+   },
+   "apto": false,
+   "no_apto_por": [
+    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)"
+   ],
+   "sin_dato_por": [],
+   "cautela": [
+    "dilución media",
+    "SSR activo (no se puede vender en corto a la baja)",
+    "país de riesgo (China)"
+   ],
+   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
+   "stocktwits": {
+    "fuente": "StockTwits",
+    "mensajes_1h": 1,
+    "muestra": 30,
+    "ritmo_normal_h": 0.06,
+    "horas_cubiertas": 499.9,
+    "cambio": 16.66,
+    "saturado": false,
+    "alcistas": 10,
+    "bajistas": 0,
+    "hora_utc": "2026-12-07T15:03:01+00:00"
+   },
+   "short_finra": {
+    "short": 32983,
+    "anterior": 36396,
+    "fecha": "2026-11-13",
+    "dias_cubrir": 2.16,
+    "fuente": "FINRA (interés en corto consolidado)"
+   }
+  },
+  {
+   "ticker": "AMOD",
+   "price": 0.0884,
+   "chg": 23.33,
+   "volM": 145.517,
+   "rvol": 12.1,
+   "floatM": 53.763,
+   "dayHigh": 0.19,
+   "dayLow": 0.0737,
+   "dayHigh_regular": 0.0927,
+   "dayLow_regular": 0.078,
+   "halt": false,
+   "news": true,
+   "headline": "BC-Most Active Stocks",
+   "dil": "alta",
+   "unsure": [],
+   "rvol_hora": 16.5,
+   "actividad": 0.0,
+   "rotaciones": 2.71,
+   "float_muy_bajo": false,
+   "float_confianza": "alta",
+   "float_motivos": [
+    "EE.UU., float ≤ acciones de portada SEC (63,915,726 al 2026-11-16, 10-Q)"
+   ],
+   "float_cruce": {
+    "yahoo_M": 53.763,
+    "tradingview_M": 13.419,
+    "sec_portada": {
+     "valor": 63915726,
+     "fecha": "2026-11-16",
+     "form": "10-Q"
+    },
+    "chequeo_sec": "alta",
+    "motivos_sec": [
+     "EE.UU., float ≤ acciones de portada SEC (63,915,726 al 2026-11-16, 10-Q)"
+    ],
+    "estado": "confirmado",
+    "rango_M": [
+     13.419,
+     53.763
+    ]
+   },
+   "nasdaq": {
+    "precio": 0.0893,
+    "bid": 0.0886,
+    "ask": 0.0893,
+    "hora": "Dec 7, 2026 10:17 AM ET"
+   },
+   "precio_cuadra": true,
+   "acciones_portada_sec": {
+    "valor": 63915726,
+    "fecha": "2026-11-16",
+    "form": "10-Q"
+   },
+   "split_inverso_12m": [
+    {
+     "fecha": "2026-06-15",
+     "ratio": 0.025
+    }
+   ],
+   "hod_dist_pct": -53.47,
+   "vwap": 0.0816,
+   "sobre_vwap_pct": 8.27,
+   "surge5m": -1.22,
+   "velas15": [
+    [
+     "10:02",
+     0.0804,
+     0.0815,
+     0.0803,
+     0.0814,
+     42672
+    ],
+    [
+     "10:03",
+     0.0808,
+     0.0831,
+     0.0808,
+     0.0823,
+     183793
+    ],
+    [
+     "10:04",
+     0.0828,
+     0.0829,
+     0.0821,
+     0.0826,
+     39376
+    ],
+    [
+     "10:05",
+     0.0827,
+     0.0843,
+     0.0826,
+     0.0843,
+     153968
+    ],
+    [
+     "10:06",
+     0.0843,
+     0.0849,
+     0.0843,
+     0.0847,
+     219625
+    ],
+    [
+     "10:07",
+     0.0847,
+     0.0847,
+     0.0833,
+     0.0841,
+     189354
+    ],
+    [
+     "10:08",
+     0.0842,
+     0.0853,
+     0.084,
+     0.0852,
+     153401
+    ],
+    [
+     "10:09",
+     0.085,
+     0.0871,
+     0.085,
+     0.0865,
+     413064
+    ],
+    [
+     "10:10",
+     0.0862,
+     0.089,
+     0.0862,
+     0.0885,
+     417841
+    ],
+    [
+     "10:11",
+     0.0888,
+     0.0904,
+     0.0886,
+     0.0904,
+     877221
+    ],
+    [
+     "10:12",
+     0.0901,
+     0.0919,
+     0.088,
+     0.0898,
+     1765543
+    ],
+    [
+     "10:13",
+     0.0896,
+     0.0912,
+     0.0882,
+     0.0899,
+     567953
+    ],
+    [
+     "10:14",
+     0.091,
+     0.0927,
+     0.0898,
+     0.0902,
+     635511
+    ],
+    [
+     "10:15",
+     0.0904,
+     0.0904,
+     0.0859,
+     0.0859,
+     745352
+    ],
+    [
+     "10:16",
+     0.0893,
+     0.0893,
+     0.0893,
+     0.0893,
+     0
+    ]
+   ],
+   "ssr": true,
+   "ssr_motivo": "arrastrado de ayer",
+   "short_pct_float": 0.86,
+   "short_fecha": "2026-11-12",
+   "pais": "United States",
+   "pais_riesgo": false,
+   "split_reciente": [],
+   "halts_hoy": [],
+   "noticias": [
+    {
+     "titulo": "BC-Most Active Stocks",
+     "fecha": "2026-12-02T15:30:26Z",
+     "fuente": "Associated Press"
+    },
+    {
+     "titulo": "Alpha Modus Stock Falls 29% After $200M Bitcoin Treasury Plan",
+     "fecha": "2026-08-27T17:05:00Z",
+     "fuente": "CryptoProwl"
+    },
+    {
+     "titulo": "Exclusive: Alpha Modus to unveil AI platform for physical retail built on Claude",
+     "fecha": "2026-05-27T12:14:23Z",
+     "fuente": "Investing.com"
+    }
+   ],
+   "noticias_eval": {
+    "estado": "no_encontrada",
+    "fuentes": [
+     "google",
+     "nasdaq",
+     "yahoo"
+    ],
+    "validas": []
+   },
+   "niveles": {
+    "cierre_ayer": {
+     "precio": 0.072,
+     "fuente": "Yahoo (cierre anterior oficial)"
+    },
+    "pm_max": {
+     "precio": 0.19,
+     "fuente": "Nasdaq"
+    },
+    "pm_min": {
+     "precio": 0.0737,
+     "fuente": "Nasdaq"
+    },
+    "ayer_max": {
+     "precio": 0.09,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    },
+    "ayer_min": {
+     "precio": 0.071,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    }
+   },
+   "premarket": {
+    "max": 0.19,
+    "min": 0.0737,
+    "vol": 127702952,
+    "fuente": "nasdaq"
+   },
+   "spread_pct": 0.79,
+   "sec": {
+    "dil_motivo": [
+     "venta de acciones en 90 días",
+     "registro S-1/S-3/F-1/F-3 en 12 meses",
+     "autonomía de caja 0.3 trimestres (sustituto de going concern; dato al 2026-09-30)"
+    ],
+    "veto_venta": false,
+    "veto_quiebra": false,
+    "extranjero": false,
+    "runway_q": 0.3,
+    "caja_periodo": "2026-09-30",
+    "filings_recientes": [],
+    "estado": "ok",
+    "dil_puntaje": "6/7",
+    "dil_factores_si": [
+     "caja para menos de 4 trimestres",
+     "shelf S-3/F-3 vigente",
+     "venta de acciones en 6 meses",
+     "deuda convertible",
+     "aviso de la bolsa (8-K 3.01)",
+     "split inverso en 12 meses"
+    ]
+   },
+   "sec_hoy": [],
+   "veto": false,
+   "en_filtro_mesa": false,
+   "calc": [
+    "vwap",
+    "surge5m",
+    "actividad",
+    "rvol_hora",
+    "ssr"
+   ],
+   "meta": {
+    "src": "yahoo-gratis",
+    "edad_s": 39,
+    "bolsa": "NasdaqCM",
+    "nombre": "Alpha Modus Holdings, Inc."
+   },
+   "apto": false,
+   "no_apto_por": [
+    "dilución alta según la SEC",
+    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)"
+   ],
+   "sin_dato_por": [],
+   "cautela": [
+    "SSR activo (no se puede vender en corto a la baja)"
+   ],
+   "lectura": "NO APTA: dilución alta según la SEC (y 1 motivo(s) más).",
+   "stocktwits": {
+    "fuente": "StockTwits",
+    "mensajes_1h": 11,
+    "muestra": 30,
+    "ritmo_normal_h": 9.84,
+    "horas_cubiertas": 3.1,
+    "cambio": 1.12,
+    "saturado": false,
+    "alcistas": 13,
+    "bajistas": 0,
+    "hora_utc": "2026-12-07T15:08:55+00:00"
+   },
+   "short_finra": {
+    "short": 464372,
+    "anterior": 553609,
+    "fecha": "2026-11-13",
+    "dias_cubrir": 2.3,
+    "fuente": "FINRA (interés en corto consolidado)"
+   }
+  },
+  {
    "ticker": "UPLD",
    "price": 1.455,
-   "chg": 23.76,
-   "volM": 0.4,
-   "rvol": 5.36,
+   "chg": 23.31,
+   "volM": 0.402,
+   "rvol": 5.38,
    "floatM": 2.053,
    "dayHigh": 4.74,
    "dayLow": 0.99,
@@ -3021,7 +3639,7 @@
    "headline": "Upland Software Inc (UPLD) (Q3 2026) Earnings Call Highlights: Revenue Tops Guidance as AI ...",
    "dil": "media",
    "unsure": [],
-   "rvol_hora": 51.36,
+   "rvol_hora": 49.45,
    "actividad": 0.0,
    "rotaciones": 0.2,
    "float_muy_bajo": false,
@@ -3050,8 +3668,8 @@
    "nasdaq": {
     "precio": 1.455,
     "bid": 1.42,
-    "ask": 1.49,
-    "hora": "Dec 7, 2026 10:14 AM ET"
+    "ask": 1.47,
+    "hora": "Dec 7, 2026 10:16 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -3066,18 +3684,10 @@
     }
    ],
    "hod_dist_pct": -69.3,
-   "vwap": 1.2314,
-   "sobre_vwap_pct": 18.16,
-   "surge5m": 0.29,
+   "vwap": 1.2318,
+   "sobre_vwap_pct": 18.12,
+   "surge5m": 0.28,
    "velas15": [
-    [
-     "09:55",
-     1.4164,
-     1.4164,
-     1.4164,
-     1.4164,
-     400
-    ],
     [
      "09:58",
      1.43,
@@ -3184,6 +3794,14 @@
     ],
     [
      "10:13",
+     1.4323,
+     1.455,
+     1.4323,
+     1.455,
+     787
+    ],
+    [
+     "10:14",
      1.455,
      1.455,
      1.455,
@@ -3253,7 +3871,7 @@
     "vol": 285096,
     "fuente": "nasdaq"
    },
-   "spread_pct": 4.81,
+   "spread_pct": 3.46,
    "sec": {
     "dil_motivo": [],
     "veto_venta": false,
@@ -3292,21 +3910,22 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 44,
+    "edad_s": 125,
     "bolsa": "NasdaqGM",
     "nombre": "Upland Software, Inc."
    },
    "apto": false,
    "no_apto_por": [
     "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "spread 4.81% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "sin operaciones hace 125 s: poco líquida para entrar",
+    "spread 3.46% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
    ],
    "sin_dato_por": [],
    "cautela": [
     "dilución media",
     "SSR activo (no se puede vender en corto a la baja)"
    ],
-   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 1 motivo(s) más).",
+   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 2 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
     "mensajes_1h": 1,
@@ -3328,328 +3947,10 @@
    }
   },
   {
-   "ticker": "AMOD",
-   "price": 0.0891,
-   "chg": 23.75,
-   "volM": 143.924,
-   "rvol": 11.97,
-   "floatM": 53.763,
-   "dayHigh": 0.19,
-   "dayLow": 0.0737,
-   "dayHigh_regular": 0.0919,
-   "dayLow_regular": 0.078,
-   "halt": false,
-   "news": true,
-   "headline": "BC-Most Active Stocks",
-   "dil": "alta",
-   "unsure": [],
-   "rvol_hora": 18.55,
-   "actividad": 0.0,
-   "rotaciones": 2.68,
-   "float_muy_bajo": false,
-   "float_confianza": "alta",
-   "float_motivos": [
-    "EE.UU., float ≤ acciones de portada SEC (63,915,726 al 2026-11-16, 10-Q)"
-   ],
-   "float_cruce": {
-    "yahoo_M": 53.763,
-    "tradingview_M": 13.419,
-    "sec_portada": {
-     "valor": 63915726,
-     "fecha": "2026-11-16",
-     "form": "10-Q"
-    },
-    "chequeo_sec": "alta",
-    "motivos_sec": [
-     "EE.UU., float ≤ acciones de portada SEC (63,915,726 al 2026-11-16, 10-Q)"
-    ],
-    "estado": "confirmado",
-    "rango_M": [
-     13.419,
-     53.763
-    ]
-   },
-   "nasdaq": {
-    "precio": 0.08945,
-    "bid": 0.0877,
-    "ask": 0.0899,
-    "hora": "Dec 7, 2026 10:14 AM ET"
-   },
-   "precio_cuadra": true,
-   "acciones_portada_sec": {
-    "valor": 63915726,
-    "fecha": "2026-11-16",
-    "form": "10-Q"
-   },
-   "split_inverso_12m": [
-    {
-     "fecha": "2026-06-15",
-     "ratio": 0.025
-    }
-   ],
-   "hod_dist_pct": -53.11,
-   "vwap": 0.0815,
-   "sobre_vwap_pct": 9.27,
-   "surge5m": 7.04,
-   "velas15": [
-    [
-     "09:59",
-     0.0789,
-     0.0796,
-     0.0787,
-     0.0792,
-     153518
-    ],
-    [
-     "10:00",
-     0.0791,
-     0.0795,
-     0.0791,
-     0.0794,
-     22823
-    ],
-    [
-     "10:01",
-     0.0794,
-     0.0806,
-     0.0794,
-     0.0802,
-     198253
-    ],
-    [
-     "10:02",
-     0.0804,
-     0.0815,
-     0.0803,
-     0.0814,
-     42672
-    ],
-    [
-     "10:03",
-     0.0808,
-     0.0831,
-     0.0808,
-     0.0823,
-     183793
-    ],
-    [
-     "10:04",
-     0.0828,
-     0.0829,
-     0.0821,
-     0.0826,
-     39376
-    ],
-    [
-     "10:05",
-     0.0827,
-     0.0843,
-     0.0826,
-     0.0843,
-     153968
-    ],
-    [
-     "10:06",
-     0.0843,
-     0.0849,
-     0.0843,
-     0.0847,
-     219625
-    ],
-    [
-     "10:07",
-     0.0847,
-     0.0847,
-     0.0833,
-     0.0841,
-     189354
-    ],
-    [
-     "10:08",
-     0.0842,
-     0.0853,
-     0.084,
-     0.0852,
-     153401
-    ],
-    [
-     "10:09",
-     0.085,
-     0.0871,
-     0.085,
-     0.0865,
-     413064
-    ],
-    [
-     "10:10",
-     0.0862,
-     0.089,
-     0.0862,
-     0.0885,
-     417841
-    ],
-    [
-     "10:11",
-     0.0888,
-     0.0904,
-     0.0886,
-     0.0904,
-     877221
-    ],
-    [
-     "10:12",
-     0.0901,
-     0.0919,
-     0.088,
-     0.0898,
-     1765543
-    ],
-    [
-     "10:13",
-     0.0912,
-     0.0912,
-     0.0912,
-     0.0912,
-     0
-    ]
-   ],
-   "ssr": true,
-   "ssr_motivo": "arrastrado de ayer",
-   "short_pct_float": 0.86,
-   "short_fecha": "2026-11-12",
-   "pais": "United States",
-   "pais_riesgo": false,
-   "split_reciente": [],
-   "halts_hoy": [],
-   "noticias": [
-    {
-     "titulo": "BC-Most Active Stocks",
-     "fecha": "2026-12-02T15:30:26Z",
-     "fuente": "Associated Press"
-    },
-    {
-     "titulo": "Alpha Modus Stock Falls 29% After $200M Bitcoin Treasury Plan",
-     "fecha": "2026-08-27T17:05:00Z",
-     "fuente": "CryptoProwl"
-    },
-    {
-     "titulo": "Exclusive: Alpha Modus to unveil AI platform for physical retail built on Claude",
-     "fecha": "2026-05-27T12:14:23Z",
-     "fuente": "Investing.com"
-    }
-   ],
-   "noticias_eval": {
-    "estado": "no_encontrada",
-    "fuentes": [
-     "google",
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": []
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 0.072,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": 0.19,
-     "fuente": "Nasdaq"
-    },
-    "pm_min": {
-     "precio": 0.0737,
-     "fuente": "Nasdaq"
-    },
-    "ayer_max": {
-     "precio": 0.09,
-     "fuente": "vela diaria de Yahoo del 2026-12-04"
-    },
-    "ayer_min": {
-     "precio": 0.071,
-     "fuente": "vela diaria de Yahoo del 2026-12-04"
-    }
-   },
-   "premarket": {
-    "max": 0.19,
-    "min": 0.0737,
-    "vol": 127702952,
-    "fuente": "nasdaq"
-   },
-   "spread_pct": 2.48,
-   "sec": {
-    "dil_motivo": [
-     "venta de acciones en 90 días",
-     "registro S-1/S-3/F-1/F-3 en 12 meses",
-     "autonomía de caja 0.3 trimestres (sustituto de going concern; dato al 2026-09-30)"
-    ],
-    "veto_venta": false,
-    "veto_quiebra": false,
-    "extranjero": false,
-    "runway_q": 0.3,
-    "caja_periodo": "2026-09-30",
-    "filings_recientes": [],
-    "estado": "ok",
-    "dil_puntaje": "6/7",
-    "dil_factores_si": [
-     "caja para menos de 4 trimestres",
-     "shelf S-3/F-3 vigente",
-     "venta de acciones en 6 meses",
-     "deuda convertible",
-     "aviso de la bolsa (8-K 3.01)",
-     "split inverso en 12 meses"
-    ]
-   },
-   "sec_hoy": [],
-   "veto": false,
-   "en_filtro_mesa": false,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 27,
-    "bolsa": "NasdaqCM",
-    "nombre": "Alpha Modus Holdings, Inc."
-   },
-   "apto": false,
-   "no_apto_por": [
-    "dilución alta según la SEC",
-    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)"
-   ],
-   "sin_dato_por": [],
-   "cautela": [
-    "SSR activo (no se puede vender en corto a la baja)"
-   ],
-   "lectura": "NO APTA: dilución alta según la SEC (y 1 motivo(s) más).",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "mensajes_1h": 11,
-    "muestra": 30,
-    "ritmo_normal_h": 9.84,
-    "horas_cubiertas": 3.1,
-    "cambio": 1.12,
-    "saturado": false,
-    "alcistas": 13,
-    "bajistas": 0,
-    "hora_utc": "2026-12-07T15:08:55+00:00"
-   },
-   "short_finra": {
-    "short": 464372,
-    "anterior": 553609,
-    "fecha": "2026-11-13",
-    "dias_cubrir": 2.3,
-    "fuente": "FINRA (interés en corto consolidado)"
-   }
-  },
-  {
    "ticker": "DOGZ",
    "price": 0.827,
-   "chg": 23.1,
-   "volM": 0.079,
+   "chg": 23.3,
+   "volM": 0.08,
    "rvol": 0.03,
    "floatM": 7.477,
    "dayHigh": 0.8329,
@@ -3692,8 +3993,8 @@
    "nasdaq": {
     "precio": 0.827,
     "bid": 0.75,
-    "ask": 0.825,
-    "hora": "Dec 7, 2026 10:14 AM ET"
+    "ask": 0.85,
+    "hora": "Dec 7, 2026 10:17 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -3885,7 +4186,7 @@
     "vol": 16505,
     "fuente": "nasdaq"
    },
-   "spread_pct": 9.52,
+   "spread_pct": 12.5,
    "sec": {
     "dil_motivo": [
      "emisor extranjero: información limitada (no presenta 8-K)"
@@ -3914,14 +4215,15 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 83,
+    "edad_s": 249,
     "bolsa": "NasdaqCM",
     "nombre": "Dogness (International) Corporation"
    },
    "apto": false,
    "no_apto_por": [
     "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "spread 9.52% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "sin operaciones hace 249 s: poco líquida para entrar",
+    "spread 12.5% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
    ],
    "sin_dato_por": [],
    "cautela": [
@@ -3929,7 +4231,7 @@
     "SSR activo (no se puede vender en corto a la baja)",
     "país de riesgo (China)"
    ],
-   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 1 motivo(s) más).",
+   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 2 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
     "mensajes_1h": 0,
@@ -3951,307 +4253,10 @@
    }
   },
   {
-   "ticker": "IZM",
-   "price": 0.6999,
-   "chg": 22.66,
-   "volM": 0.254,
-   "rvol": 0.42,
-   "floatM": 1.554,
-   "dayHigh": 0.6999,
-   "dayLow": 0.5201,
-   "dayHigh_regular": 0.6999,
-   "dayLow_regular": 0.57,
-   "halt": false,
-   "news": true,
-   "headline": "BC-Most Active Stocks",
-   "dil": "media",
-   "unsure": [],
-   "rvol_hora": 0.33,
-   "actividad": 0.0,
-   "rotaciones": 0.16,
-   "float_muy_bajo": true,
-   "float_confianza": "baja",
-   "float_motivos": [
-    "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
-    "1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-09-15)"
-   ],
-   "float_cruce": {
-    "yahoo_M": 1.554,
-    "tradingview_M": 1.554,
-    "sec_portada": null,
-    "chequeo_sec": "baja",
-    "motivos_sec": [
-     "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
-     "1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-09-15)"
-    ],
-    "estado": "confirmado",
-    "rango_M": [
-     1.554,
-     1.554
-    ]
-   },
-   "nasdaq": {
-    "precio": 0.6998,
-    "bid": 0.675,
-    "ask": 0.6968,
-    "hora": "Dec 7, 2026 10:14 AM ET"
-   },
-   "precio_cuadra": true,
-   "acciones_portada_sec": null,
-   "split_inverso_12m": [
-    {
-     "fecha": "2026-09-15",
-     "ratio": 0.2
-    }
-   ],
-   "hod_dist_pct": 0.0,
-   "vwap": 0.6262,
-   "sobre_vwap_pct": 11.77,
-   "surge5m": 2.47,
-   "velas15": [
-    [
-     "09:56",
-     0.6529,
-     0.6653,
-     0.6529,
-     0.6653,
-     5309
-    ],
-    [
-     "09:57",
-     0.6691,
-     0.686,
-     0.6633,
-     0.6752,
-     65721
-    ],
-    [
-     "09:58",
-     0.675,
-     0.675,
-     0.675,
-     0.675,
-     672
-    ],
-    [
-     "09:59",
-     0.6757,
-     0.6757,
-     0.6757,
-     0.6757,
-     1457
-    ],
-    [
-     "10:00",
-     0.6701,
-     0.6701,
-     0.6634,
-     0.6634,
-     765
-    ],
-    [
-     "10:01",
-     0.6769,
-     0.6769,
-     0.6769,
-     0.6769,
-     131
-    ],
-    [
-     "10:02",
-     0.6859,
-     0.6859,
-     0.6859,
-     0.6859,
-     394
-    ],
-    [
-     "10:04",
-     0.6765,
-     0.6765,
-     0.6765,
-     0.6765,
-     1390
-    ],
-    [
-     "10:05",
-     0.68,
-     0.68,
-     0.67,
-     0.67,
-     9000
-    ],
-    [
-     "10:06",
-     0.6829,
-     0.6829,
-     0.6829,
-     0.6829,
-     510
-    ],
-    [
-     "10:07",
-     0.683,
-     0.6999,
-     0.675,
-     0.675,
-     19650
-    ],
-    [
-     "10:10",
-     0.6875,
-     0.6875,
-     0.6751,
-     0.6751,
-     590
-    ],
-    [
-     "10:11",
-     0.685,
-     0.685,
-     0.685,
-     0.685,
-     300
-    ],
-    [
-     "10:12",
-     0.6849,
-     0.6999,
-     0.6849,
-     0.6999,
-     1162
-    ],
-    [
-     "10:13",
-     0.6998,
-     0.6998,
-     0.6998,
-     0.6998,
-     0
-    ]
-   ],
-   "ssr": true,
-   "ssr_motivo": "arrastrado de ayer",
-   "short_pct_float": 2.01,
-   "short_fecha": "2026-11-12",
-   "pais": "China",
-   "pais_riesgo": true,
-   "split_reciente": [],
-   "halts_hoy": [],
-   "noticias": [
-    {
-     "titulo": "BC-Most Active Stocks",
-     "fecha": "2026-03-27T14:30:19Z",
-     "fuente": "Associated Press Finance"
-    }
-   ],
-   "noticias_eval": {
-    "estado": "no_encontrada",
-    "fuentes": [
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": []
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 0.5706,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": 0.6452,
-     "fuente": "Nasdaq"
-    },
-    "pm_min": {
-     "precio": 0.5201,
-     "fuente": "Nasdaq"
-    },
-    "ayer_max": {
-     "precio": 0.66,
-     "fuente": "vela diaria de Yahoo del 2026-12-04"
-    },
-    "ayer_min": {
-     "precio": 0.41,
-     "fuente": "vela diaria de Yahoo del 2026-12-04"
-    }
-   },
-   "premarket": {
-    "max": 0.6452,
-    "min": 0.5201,
-    "vol": 90236,
-    "fuente": "nasdaq"
-   },
-   "spread_pct": 3.18,
-   "sec": {
-    "dil_motivo": [
-     "emisor extranjero: información limitada (no presenta 8-K)"
-    ],
-    "veto_venta": false,
-    "veto_quiebra": false,
-    "extranjero": true,
-    "runway_q": null,
-    "caja_periodo": "2025-06-30",
-    "filings_recientes": [],
-    "estado": "ok",
-    "dil_puntaje": "2/7",
-    "dil_factores_si": [
-     "shelf S-3/F-3 vigente",
-     "split inverso en 12 meses"
-    ]
-   },
-   "sec_hoy": [],
-   "veto": false,
-   "en_filtro_mesa": false,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 58,
-    "bolsa": "NasdaqCM",
-    "nombre": "ICZOOM Group Inc."
-   },
-   "apto": false,
-   "no_apto_por": [
-    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "spread 3.18% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
-   ],
-   "sin_dato_por": [],
-   "cautela": [
-    "dilución media",
-    "SSR activo (no se puede vender en corto a la baja)",
-    "país de riesgo (China)"
-   ],
-   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 1 motivo(s) más).",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "mensajes_1h": 1,
-    "muestra": 30,
-    "ritmo_normal_h": 0.06,
-    "horas_cubiertas": 499.9,
-    "cambio": 16.66,
-    "saturado": false,
-    "alcistas": 10,
-    "bajistas": 0,
-    "hora_utc": "2026-12-07T15:03:01+00:00"
-   },
-   "short_finra": {
-    "short": 32983,
-    "anterior": 36396,
-    "fecha": "2026-11-13",
-    "dias_cubrir": 2.16,
-    "fuente": "FINRA (interés en corto consolidado)"
-   }
-  },
-  {
    "ticker": "BDMD",
-   "price": 0.1466,
-   "chg": 22.35,
-   "volM": 5.273,
+   "price": 0.1478,
+   "chg": 23.06,
+   "volM": 5.299,
    "rvol": 0.31,
    "floatM": 6.502,
    "dayHigh": 0.2502,
@@ -4265,7 +4270,7 @@
    "unsure": [
     "floatM"
    ],
-   "rvol_hora": 2.09,
+   "rvol_hora": 2.07,
    "actividad": 0.0,
    "rotaciones": 0.81,
    "float_muy_bajo": false,
@@ -4292,10 +4297,10 @@
     ]
    },
    "nasdaq": {
-    "precio": 0.1448,
-    "bid": 0.1447,
+    "precio": 0.1479,
+    "bid": 0.1453,
     "ask": 0.155,
-    "hora": "Dec 7, 2026 10:14 AM ET"
+    "hora": "Dec 7, 2026 10:17 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -4304,27 +4309,11 @@
     "form": "20-F/A"
    },
    "split_inverso_12m": [],
-   "hod_dist_pct": -41.43,
+   "hod_dist_pct": -40.93,
    "vwap": 0.1337,
-   "sobre_vwap_pct": 9.6,
-   "surge5m": -1.02,
+   "sobre_vwap_pct": 10.51,
+   "surge5m": -0.2,
    "velas15": [
-    [
-     "10:00",
-     0.149,
-     0.1491,
-     0.1454,
-     0.1454,
-     134375
-    ],
-    [
-     "10:01",
-     0.143,
-     0.147,
-     0.143,
-     0.1469,
-     20138
-    ],
     [
      "10:02",
      0.1468,
@@ -4424,9 +4413,25 @@
     [
      "10:14",
      0.1448,
+     0.148,
      0.1448,
-     0.1448,
-     0.1448,
+     0.1466,
+     6223
+    ],
+    [
+     "10:15",
+     0.1454,
+     0.1479,
+     0.1454,
+     0.1479,
+     8328
+    ],
+    [
+     "10:16",
+     0.1479,
+     0.1479,
+     0.1479,
+     0.1479,
      0
     ]
    ],
@@ -4492,7 +4497,7 @@
     "vol": 3439478,
     "fuente": "nasdaq"
    },
-   "spread_pct": 6.87,
+   "spread_pct": 6.46,
    "sec": {
     "dil_motivo": [
      "venta de acciones en 90 días",
@@ -4526,7 +4531,7 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 44,
+    "edad_s": 51,
     "bolsa": "NasdaqCM",
     "nombre": "Baird Medical Investment Holdings Limited"
    },
@@ -4534,7 +4539,7 @@
    "no_apto_por": [
     "dilución alta según la SEC",
     "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "spread 6.87% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "spread 6.46% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
    ],
    "sin_dato_por": [],
    "cautela": [
@@ -4563,941 +4568,15 @@
    }
   },
   {
-   "ticker": "AMRO",
-   "price": 7.6,
-   "chg": 21.79,
-   "volM": 0.116,
-   "rvol": 0.42,
-   "floatM": 7.748,
-   "dayHigh": 8.2,
-   "dayLow": 6.3,
-   "dayHigh_regular": 8.2,
-   "dayLow_regular": 6.32,
-   "halt": false,
-   "news": true,
-   "headline": "Amaero Q3 Earnings Call Highlights",
-   "dil": "alta",
-   "unsure": [],
-   "rvol_hora": 21.16,
-   "actividad": 0.0,
-   "rotaciones": 0.02,
-   "float_muy_bajo": false,
-   "float_confianza": "alta",
-   "float_motivos": [
-    "EE.UU., float ≤ acciones de portada SEC (28,845,877 al 2026-11-06, 10-Q)"
-   ],
-   "float_cruce": {
-    "yahoo_M": 7.748,
-    "tradingview_M": 9.97,
-    "sec_portada": {
-     "valor": 28845877,
-     "fecha": "2026-11-06",
-     "form": "10-Q"
-    },
-    "chequeo_sec": "alta",
-    "motivos_sec": [
-     "EE.UU., float ≤ acciones de portada SEC (28,845,877 al 2026-11-06, 10-Q)"
-    ],
-    "estado": "confirmado",
-    "rango_M": [
-     7.748,
-     9.97
-    ]
-   },
-   "nasdaq": {
-    "precio": 7.5775,
-    "bid": 7.5,
-    "ask": 7.59,
-    "hora": "Dec 7, 2026 10:14 AM ET"
-   },
-   "precio_cuadra": true,
-   "acciones_portada_sec": {
-    "valor": 28845877,
-    "fecha": "2026-11-06",
-    "form": "10-Q"
-   },
-   "split_inverso_12m": [],
-   "hod_dist_pct": -7.32,
-   "vwap": 7.5548,
-   "sobre_vwap_pct": 0.6,
-   "surge5m": 0.63,
-   "velas15": [
-    [
-     "09:55",
-     7.58,
-     7.615,
-     7.58,
-     7.58,
-     652
-    ],
-    [
-     "09:56",
-     7.58,
-     7.6785,
-     7.58,
-     7.6785,
-     4305
-    ],
-    [
-     "09:57",
-     7.7886,
-     7.9991,
-     7.7493,
-     7.8833,
-     10752
-    ],
-    [
-     "10:00",
-     7.875,
-     8.07,
-     7.75,
-     7.99,
-     4490
-    ],
-    [
-     "10:01",
-     7.99,
-     8.2,
-     7.99,
-     8.2,
-     10938
-    ],
-    [
-     "10:02",
-     8.2,
-     8.2,
-     7.98,
-     7.98,
-     11326
-    ],
-    [
-     "10:03",
-     8.03,
-     8.03,
-     7.471,
-     7.61,
-     4542
-    ],
-    [
-     "10:05",
-     7.4001,
-     7.53,
-     7.3091,
-     7.3091,
-     6419
-    ],
-    [
-     "10:06",
-     7.175,
-     7.5,
-     7.175,
-     7.5,
-     9165
-    ],
-    [
-     "10:07",
-     7.829,
-     7.829,
-     7.23,
-     7.53,
-     5047
-    ],
-    [
-     "10:08",
-     7.5,
-     7.68,
-     7.4001,
-     7.5,
-     2847
-    ],
-    [
-     "10:09",
-     7.5,
-     7.5,
-     7.4,
-     7.485,
-     3410
-    ],
-    [
-     "10:10",
-     7.41,
-     7.485,
-     7.39,
-     7.39,
-     5242
-    ],
-    [
-     "10:12",
-     7.505,
-     7.6,
-     7.505,
-     7.6,
-     1401
-    ],
-    [
-     "10:14",
-     7.5775,
-     7.5775,
-     7.5775,
-     7.5775,
-     0
-    ]
-   ],
-   "ssr": false,
-   "ssr_motivo": null,
-   "short_pct_float": 0.24,
-   "short_fecha": "2026-11-12",
-   "pais": "United States",
-   "pais_riesgo": false,
-   "split_reciente": [],
-   "halts_hoy": [],
-   "noticias": [
-    {
-     "titulo": "Amaero Q3 Earnings Call Highlights",
-     "fecha": "2026-11-10T00:14:31Z",
-     "fuente": "MarketBeat"
-    },
-    {
-     "titulo": "Amaero (ASX:3DA) Shares May Be Above Fair Value Despite A 49% Fall",
-     "fecha": "2026-10-28T08:17:02Z",
-     "fuente": "Simply Wall St."
-    },
-    {
-     "titulo": "Is Amaero (ASX:3DA) Still Undervalued After Joining The NASDAQ Composite?",
-     "fecha": "2026-10-28T08:11:55Z",
-     "fuente": "Simply Wall St."
-    }
-   ],
-   "noticias_eval": {
-    "estado": "no_encontrada",
-    "fuentes": [
-     "google",
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": []
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 6.24,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": 6.4,
-     "fuente": "Nasdaq"
-    },
-    "pm_min": {
-     "precio": 6.3,
-     "fuente": "Nasdaq"
-    },
-    "ayer_max": {
-     "precio": 6.9,
-     "fuente": "vela diaria de Yahoo del 2026-12-04"
-    },
-    "ayer_min": {
-     "precio": 5.76,
-     "fuente": "vela diaria de Yahoo del 2026-12-04"
-    }
-   },
-   "premarket": {
-    "max": 6.4,
-    "min": 6.3,
-    "vol": 472,
-    "fuente": "nasdaq"
-   },
-   "spread_pct": 1.19,
-   "sec": {
-    "dil_motivo": [
-     "venta de acciones en 90 días",
-     "registro S-1/S-3/F-1/F-3 en 12 meses",
-     "autonomía de caja 0.8 trimestres (sustituto de going concern; dato al 2026-09-30)"
-    ],
-    "veto_venta": false,
-    "veto_quiebra": false,
-    "extranjero": false,
-    "runway_q": 0.8,
-    "caja_periodo": "2026-09-30",
-    "filings_recientes": [
-     {
-      "form": "8-K",
-      "fecha": "2026-11-09",
-      "items": "2.02,9.01"
-     }
-    ],
-    "estado": "ok",
-    "dil_puntaje": "2/7",
-    "dil_factores_si": [
-     "caja para menos de 4 trimestres",
-     "venta de acciones en 6 meses"
-    ]
-   },
-   "sec_hoy": [],
-   "veto": false,
-   "en_filtro_mesa": false,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 97,
-    "bolsa": "NasdaqCM",
-    "nombre": "Amaero Inc."
-   },
-   "apto": false,
-   "no_apto_por": [
-    "dilución alta según la SEC",
-    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)"
-   ],
-   "sin_dato_por": [],
-   "cautela": [],
-   "lectura": "NO APTA: dilución alta según la SEC (y 1 motivo(s) más).",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "mensajes_1h": 0,
-    "muestra": 30,
-    "ritmo_normal_h": 0.03,
-    "horas_cubiertas": 1174.2,
-    "cambio": 0.0,
-    "saturado": false,
-    "alcistas": 10,
-    "bajistas": 0,
-    "hora_utc": "2026-12-07T15:12:18+00:00"
-   },
-   "short_finra": {
-    "short": 18973,
-    "anterior": 28268,
-    "fecha": "2026-11-13",
-    "dias_cubrir": 1,
-    "fuente": "FINRA (interés en corto consolidado)"
-   }
-  },
-  {
-   "ticker": "HMR",
-   "price": 2.1678,
-   "chg": 20.96,
-   "volM": 0.514,
-   "rvol": 2.48,
-   "floatM": 6.075,
-   "dayHigh": 2.2,
-   "dayLow": 1.7209,
-   "dayHigh_regular": 2.2,
-   "dayLow_regular": 1.8,
-   "halt": false,
-   "news": true,
-   "headline": "Are You Looking for a Top Momentum Pick? Why Heidmar Maritime Holdings Corp. (HMR) is a Great Choice",
-   "dil": "baja",
-   "unsure": [],
-   "rvol_hora": 2.56,
-   "actividad": 0.0,
-   "rotaciones": 0.08,
-   "float_muy_bajo": false,
-   "float_confianza": "baja",
-   "float_motivos": [
-    "emisor extranjero o sin CIK: sin portada trimestral en la SEC"
-   ],
-   "float_cruce": {
-    "yahoo_M": 6.075,
-    "tradingview_M": 6.036,
-    "sec_portada": {
-     "valor": 58409823,
-     "fecha": "2025-12-31",
-     "form": "20-F"
-    },
-    "chequeo_sec": "baja",
-    "motivos_sec": [
-     "emisor extranjero o sin CIK: sin portada trimestral en la SEC"
-    ],
-    "estado": "confirmado",
-    "rango_M": [
-     6.036,
-     6.075
-    ]
-   },
-   "nasdaq": {
-    "precio": 2.1796,
-    "bid": 2.17,
-    "ask": 2.2,
-    "hora": "Dec 7, 2026 10:14 AM ET"
-   },
-   "precio_cuadra": true,
-   "acciones_portada_sec": {
-    "valor": 58409823,
-    "fecha": "2025-12-31",
-    "form": "20-F"
-   },
-   "split_inverso_12m": [],
-   "hod_dist_pct": -1.46,
-   "vwap": 1.9637,
-   "sobre_vwap_pct": 10.39,
-   "surge5m": 2.33,
-   "velas15": [
-    [
-     "09:59",
-     1.99,
-     2.01,
-     1.99,
-     2.0063,
-     6451
-    ],
-    [
-     "10:00",
-     2.0,
-     2.0448,
-     1.9999,
-     2.0065,
-     10866
-    ],
-    [
-     "10:01",
-     2.04,
-     2.05,
-     2.04,
-     2.05,
-     10678
-    ],
-    [
-     "10:02",
-     2.04,
-     2.05,
-     2.0101,
-     2.0396,
-     5587
-    ],
-    [
-     "10:03",
-     2.0299,
-     2.0299,
-     2.0299,
-     2.0299,
-     3054
-    ],
-    [
-     "10:04",
-     2.04,
-     2.06,
-     2.0333,
-     2.06,
-     11218
-    ],
-    [
-     "10:05",
-     2.05,
-     2.0671,
-     2.05,
-     2.0601,
-     3731
-    ],
-    [
-     "10:06",
-     2.0608,
-     2.08,
-     2.0608,
-     2.074,
-     18082
-    ],
-    [
-     "10:07",
-     2.08,
-     2.115,
-     2.0602,
-     2.115,
-     9980
-    ],
-    [
-     "10:08",
-     2.1186,
-     2.1375,
-     2.11,
-     2.13,
-     5211
-    ],
-    [
-     "10:09",
-     2.1293,
-     2.2,
-     2.1242,
-     2.15,
-     34167
-    ],
-    [
-     "10:10",
-     2.14,
-     2.175,
-     2.13,
-     2.175,
-     3719
-    ],
-    [
-     "10:11",
-     2.169,
-     2.17,
-     2.16,
-     2.17,
-     6700
-    ],
-    [
-     "10:12",
-     2.17,
-     2.2,
-     2.1697,
-     2.185,
-     8356
-    ],
-    [
-     "10:13",
-     2.1796,
-     2.1796,
-     2.1796,
-     2.1796,
-     0
-    ]
-   ],
-   "ssr": false,
-   "ssr_motivo": null,
-   "short_pct_float": 0.03,
-   "short_fecha": "2026-11-12",
-   "pais": "Greece",
-   "pais_riesgo": false,
-   "split_reciente": [],
-   "halts_hoy": [],
-   "noticias": [
-    {
-     "titulo": "Are You Looking for a Top Momentum Pick? Why Heidmar Maritime Holdings Corp. (HMR) is a Great Choice",
-     "fecha": "2026-12-04T16:00:06Z",
-     "fuente": "Zacks"
-    },
-    {
-     "titulo": "Is Heidmar Maritime Holdings Corp. (HMR) Outperforming Other Transportation Stocks This Year?",
-     "fecha": "2026-12-03T13:40:07Z",
-     "fuente": "Zacks"
-    },
-    {
-     "titulo": "Heidmar Maritime Holdings Corp. Q3 2026 Earnings Call Summary",
-     "fecha": "2026-12-01T13:30:00Z",
-     "fuente": "Moby"
-    }
-   ],
-   "noticias_eval": {
-    "estado": "no_encontrada",
-    "fuentes": [
-     "google",
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": []
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 1.79,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": 1.83,
-     "fuente": "Nasdaq"
-    },
-    "pm_min": {
-     "precio": 1.7209,
-     "fuente": "Nasdaq"
-    },
-    "ayer_max": {
-     "precio": 1.92,
-     "fuente": "vela diaria de Yahoo del 2026-12-04"
-    },
-    "ayer_min": {
-     "precio": 1.74,
-     "fuente": "vela diaria de Yahoo del 2026-12-04"
-    }
-   },
-   "premarket": {
-    "max": 1.83,
-    "min": 1.7209,
-    "vol": 9937,
-    "fuente": "nasdaq"
-   },
-   "spread_pct": 1.37,
-   "sec": {
-    "dil_motivo": [
-     "emisor extranjero: información limitada (no presenta 8-K)"
-    ],
-    "veto_venta": false,
-    "veto_quiebra": false,
-    "extranjero": true,
-    "runway_q": null,
-    "caja_periodo": "2025-12-31",
-    "filings_recientes": [],
-    "estado": "ok",
-    "dil_puntaje": "0/7",
-    "dil_factores_si": []
-   },
-   "sec_hoy": [],
-   "veto": false,
-   "en_filtro_mesa": true,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 50,
-    "bolsa": "NasdaqCM",
-    "nombre": "Heidmar Maritime Holdings Corp."
-   },
-   "apto": true,
-   "no_apto_por": [],
-   "sin_dato_por": [],
-   "cautela": [],
-   "lectura": "APTA para evaluar con las reglas de la Mesa.",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "mensajes_1h": 1,
-    "muestra": 30,
-    "ritmo_normal_h": 0.13,
-    "horas_cubiertas": 238.5,
-    "cambio": 7.95,
-    "saturado": false,
-    "alcistas": 15,
-    "bajistas": 0,
-    "hora_utc": "2026-12-07T15:08:55+00:00"
-   },
-   "short_finra": {
-    "short": 16021,
-    "anterior": 18830,
-    "fecha": "2026-11-13",
-    "dias_cubrir": 1,
-    "fuente": "FINRA (interés en corto consolidado)"
-   }
-  },
-  {
-   "ticker": "PUSA",
-   "price": 1.94,
-   "chg": 19.63,
-   "volM": 0.415,
-   "rvol": 0.45,
-   "floatM": 0.055,
-   "dayHigh": 1.95,
-   "dayLow": 1.6479,
-   "dayHigh_regular": 1.95,
-   "dayLow_regular": 1.671,
-   "halt": false,
-   "news": true,
-   "headline": "Powerus Passes Its 1,500-Drone Delivery Test—Now Comes the $82 Million Challenge",
-   "dil": "media",
-   "unsure": [],
-   "rvol_hora": 2.03,
-   "actividad": 0.0,
-   "rotaciones": 7.48,
-   "float_muy_bajo": true,
-   "float_confianza": "alta",
-   "float_motivos": [
-    "EE.UU., float ≤ acciones de portada SEC (170,838,681 al 2026-11-11, 10-Q)"
-   ],
-   "float_cruce": {
-    "yahoo_M": 0.055,
-    "tradingview_M": 33.975,
-    "sec_portada": {
-     "valor": 170838681,
-     "fecha": "2026-11-11",
-     "form": "10-Q"
-    },
-    "chequeo_sec": "alta",
-    "motivos_sec": [
-     "EE.UU., float ≤ acciones de portada SEC (170,838,681 al 2026-11-11, 10-Q)"
-    ],
-    "estado": "confirmado",
-    "rango_M": [
-     0.055,
-     33.975
-    ]
-   },
-   "nasdaq": {
-    "precio": 1.935,
-    "bid": 1.93,
-    "ask": 1.94,
-    "hora": "Dec 7, 2026 10:15 AM ET"
-   },
-   "precio_cuadra": true,
-   "acciones_portada_sec": {
-    "valor": 170838681,
-    "fecha": "2026-11-11",
-    "form": "10-Q"
-   },
-   "split_inverso_12m": [],
-   "hod_dist_pct": -0.51,
-   "vwap": 1.8536,
-   "sobre_vwap_pct": 4.66,
-   "surge5m": 0.79,
-   "velas15": [
-    [
-     "10:00",
-     1.94,
-     1.95,
-     1.94,
-     1.95,
-     5038
-    ],
-    [
-     "10:01",
-     1.945,
-     1.95,
-     1.935,
-     1.9361,
-     8106
-    ],
-    [
-     "10:02",
-     1.94,
-     1.94,
-     1.935,
-     1.935,
-     29576
-    ],
-    [
-     "10:03",
-     1.94,
-     1.95,
-     1.935,
-     1.95,
-     20067
-    ],
-    [
-     "10:04",
-     1.945,
-     1.95,
-     1.94,
-     1.9408,
-     4136
-    ],
-    [
-     "10:05",
-     1.945,
-     1.945,
-     1.935,
-     1.935,
-     2774
-    ],
-    [
-     "10:06",
-     1.93,
-     1.935,
-     1.93,
-     1.9301,
-     9444
-    ],
-    [
-     "10:07",
-     1.935,
-     1.9387,
-     1.935,
-     1.935,
-     1813
-    ],
-    [
-     "10:08",
-     1.93,
-     1.93,
-     1.925,
-     1.925,
-     8097
-    ],
-    [
-     "10:09",
-     1.925,
-     1.925,
-     1.9118,
-     1.92,
-     10709
-    ],
-    [
-     "10:10",
-     1.915,
-     1.915,
-     1.915,
-     1.915,
-     1104
-    ],
-    [
-     "10:11",
-     1.915,
-     1.915,
-     1.91,
-     1.915,
-     6427
-    ],
-    [
-     "10:12",
-     1.9101,
-     1.9184,
-     1.9101,
-     1.9184,
-     2443
-    ],
-    [
-     "10:13",
-     1.9101,
-     1.95,
-     1.9101,
-     1.94,
-     15761
-    ],
-    [
-     "10:14",
-     1.9352,
-     1.9352,
-     1.9352,
-     1.9352,
-     0
-    ]
-   ],
-   "ssr": false,
-   "ssr_motivo": null,
-   "short_pct_float": 7629.46,
-   "short_fecha": "2026-11-12",
-   "pais": "United States",
-   "pais_riesgo": false,
-   "split_reciente": [],
-   "halts_hoy": [],
-   "noticias": [
-    {
-     "titulo": "Powerus Passes Its 1,500-Drone Delivery Test—Now Comes the $82 Million Challenge",
-     "fecha": "2026-12-03T13:10:00Z",
-     "fuente": "MarketBeat"
-    },
-    {
-     "titulo": "How a Drone Startup Is Disrupting Legacy Defense Tech",
-     "fecha": "2026-12-01T19:23:00Z",
-     "fuente": "WSJ"
-    },
-    {
-     "titulo": "Powerus Completes Delivery of 1,500 US-Manufactured Drones Under $2.51 Million Defence Order",
-     "fecha": "2026-12-01T13:31:46Z",
-     "fuente": "InvestorsHub"
-    }
-   ],
-   "noticias_eval": {
-    "estado": "no_encontrada",
-    "fuentes": [
-     "google",
-     "nasdaq",
-     "yahoo"
-    ],
-    "validas": []
-   },
-   "niveles": {
-    "cierre_ayer": {
-     "precio": 1.62,
-     "fuente": "Yahoo (cierre anterior oficial)"
-    },
-    "pm_max": {
-     "precio": 1.76,
-     "fuente": "Nasdaq"
-    },
-    "pm_min": {
-     "precio": 1.6479,
-     "fuente": "Nasdaq"
-    },
-    "ayer_max": {
-     "precio": 1.87,
-     "fuente": "vela diaria de Yahoo del 2026-12-04"
-    },
-    "ayer_min": {
-     "precio": 1.61,
-     "fuente": "vela diaria de Yahoo del 2026-12-04"
-    }
-   },
-   "premarket": {
-    "max": 1.76,
-    "min": 1.6479,
-    "vol": 4598,
-    "fuente": "nasdaq"
-   },
-   "spread_pct": 0.52,
-   "sec": {
-    "dil_motivo": [
-     "venta de acciones en 90 días",
-     "registro S-1/S-3/F-1/F-3 en 12 meses"
-    ],
-    "veto_venta": false,
-    "veto_quiebra": false,
-    "extranjero": false,
-    "runway_q": 83.4,
-    "caja_periodo": "2026-09-30",
-    "filings_recientes": [
-     {
-      "form": "8-K",
-      "fecha": "2026-11-16",
-      "items": "8.01,9.01"
-     }
-    ],
-    "estado": "ok",
-    "dil_puntaje": "2/7",
-    "dil_factores_si": [
-     "shelf S-3/F-3 vigente",
-     "venta de acciones en 6 meses"
-    ]
-   },
-   "sec_hoy": [],
-   "veto": false,
-   "en_filtro_mesa": false,
-   "calc": [
-    "vwap",
-    "surge5m",
-    "actividad",
-    "rvol_hora",
-    "ssr"
-   ],
-   "meta": {
-    "src": "yahoo-gratis",
-    "edad_s": 91,
-    "bolsa": "NasdaqCM",
-    "nombre": "Powerus Corporation"
-   },
-   "apto": false,
-   "no_apto_por": [
-    "float en disputa y la regla de 1 M cambia según la fuente (Yahoo 0.055 M / TradingView 33.975 M)",
-    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)"
-   ],
-   "sin_dato_por": [],
-   "cautela": [
-    "dilución media"
-   ],
-   "lectura": "NO APTA: float en disputa y la regla de 1 M cambia según la fuente (Yahoo 0.055 M / TradingView 33.975 M) (y 1 motivo(s) más).",
-   "stocktwits": {
-    "fuente": "StockTwits",
-    "mensajes_1h": 3,
-    "muestra": 30,
-    "ritmo_normal_h": 0.1,
-    "horas_cubiertas": 309.0,
-    "cambio": 30.9,
-    "saturado": false,
-    "alcistas": 24,
-    "bajistas": 0,
-    "hora_utc": "2026-12-07T15:00:17+00:00"
-   },
-   "short_finra": {
-    "short": 4230996,
-    "anterior": 4243253,
-    "fecha": "2026-11-13",
-    "dias_cubrir": 5.47,
-    "fuente": "FINRA (interés en corto consolidado)"
-   }
-  },
-  {
    "ticker": "ALPS",
-   "price": 0.598,
-   "chg": 19.6,
-   "volM": 0.096,
-   "rvol": 3.16,
+   "price": 0.6002,
+   "chg": 19.66,
+   "volM": 0.113,
+   "rvol": 3.74,
    "floatM": null,
-   "dayHigh": 0.6,
+   "dayHigh": 0.6099,
    "dayLow": 0.48,
-   "dayHigh_regular": 0.6,
+   "dayHigh_regular": 0.6099,
    "dayLow_regular": 0.48,
    "halt": false,
    "news": true,
@@ -5506,8 +4585,8 @@
    "unsure": [
     "floatM"
    ],
-   "rvol_hora": 4.13,
-   "actividad": 0.0,
+   "rvol_hora": 4.82,
+   "actividad": 1.73,
    "rotaciones": null,
    "float_muy_bajo": false,
    "float_confianza": "sin_dato",
@@ -5530,10 +4609,10 @@
     "rango_M": null
    },
    "nasdaq": {
-    "precio": 0.605,
+    "precio": 0.6002,
     "bid": 0.6001,
     "ask": 0.61,
-    "hora": "Dec 7, 2026 10:14 AM ET"
+    "hora": "Dec 7, 2026 10:17 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
@@ -5547,9 +4626,9 @@
      "ratio": 0.2
     }
    ],
-   "hod_dist_pct": -0.33,
-   "vwap": 0.5302,
-   "sobre_vwap_pct": 12.79,
+   "hod_dist_pct": -1.59,
+   "vwap": 0.5399,
+   "sobre_vwap_pct": 11.17,
    "surge5m": 0.85,
    "velas15": [
     [
@@ -5666,11 +4745,11 @@
     ],
     [
      "10:14",
+     0.59,
+     0.6099,
+     0.59,
      0.605,
-     0.605,
-     0.605,
-     0.605,
-     0
+     15050
     ]
    ],
    "ssr": false,
@@ -5782,14 +4861,14 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 130,
+    "edad_s": 127,
     "bolsa": "NasdaqGM",
     "nombre": "Alps Group Inc"
    },
    "apto": false,
    "no_apto_por": [
     "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "sin operaciones hace 130 s: poco líquida para entrar"
+    "sin operaciones hace 127 s: poco líquida para entrar"
    ],
    "sin_dato_por": [
     "ninguna fuente informa el float (Yahoo, TradingView ni la SEC)"
@@ -5819,34 +4898,653 @@
    }
   },
   {
-   "ticker": "HUHU",
-   "price": 0.1869,
-   "chg": 16.81,
-   "volM": 16.393,
-   "rvol": 3.81,
-   "floatM": 8.246,
-   "dayHigh": 0.3869,
-   "dayLow": 0.155,
-   "dayHigh_regular": 0.1915,
-   "dayLow_regular": 0.1612,
+   "ticker": "PUSA",
+   "price": 1.935,
+   "chg": 19.44,
+   "volM": 0.429,
+   "rvol": 0.47,
+   "floatM": 0.055,
+   "dayHigh": 1.95,
+   "dayLow": 1.6479,
+   "dayHigh_regular": 1.95,
+   "dayLow_regular": 1.671,
    "halt": false,
    "news": true,
-   "headline": "HUHUTECH (HUHU) Wins Semiconductor Contract in Japan",
+   "headline": "Powerus Passes Its 1,500-Drone Delivery Test—Now Comes the $82 Million Challenge",
+   "dil": "media",
+   "unsure": [],
+   "rvol_hora": 1.98,
+   "actividad": 0.17,
+   "rotaciones": 7.73,
+   "float_muy_bajo": true,
+   "float_confianza": "alta",
+   "float_motivos": [
+    "EE.UU., float ≤ acciones de portada SEC (170,838,681 al 2026-11-11, 10-Q)"
+   ],
+   "float_cruce": {
+    "yahoo_M": 0.055,
+    "tradingview_M": 33.975,
+    "sec_portada": {
+     "valor": 170838681,
+     "fecha": "2026-11-11",
+     "form": "10-Q"
+    },
+    "chequeo_sec": "alta",
+    "motivos_sec": [
+     "EE.UU., float ≤ acciones de portada SEC (170,838,681 al 2026-11-11, 10-Q)"
+    ],
+    "estado": "confirmado",
+    "rango_M": [
+     0.055,
+     33.975
+    ]
+   },
+   "nasdaq": {
+    "precio": 1.9308,
+    "bid": 1.93,
+    "ask": 1.94,
+    "hora": "Dec 7, 2026 10:17 AM ET"
+   },
+   "precio_cuadra": true,
+   "acciones_portada_sec": {
+    "valor": 170838681,
+    "fecha": "2026-11-11",
+    "form": "10-Q"
+   },
+   "split_inverso_12m": [],
+   "hod_dist_pct": -0.77,
+   "vwap": 1.8565,
+   "sobre_vwap_pct": 4.23,
+   "surge5m": 1.04,
+   "velas15": [
+    [
+     "10:02",
+     1.94,
+     1.94,
+     1.935,
+     1.935,
+     29576
+    ],
+    [
+     "10:03",
+     1.94,
+     1.95,
+     1.935,
+     1.95,
+     20067
+    ],
+    [
+     "10:04",
+     1.945,
+     1.95,
+     1.94,
+     1.9408,
+     4136
+    ],
+    [
+     "10:05",
+     1.945,
+     1.945,
+     1.935,
+     1.935,
+     2774
+    ],
+    [
+     "10:06",
+     1.93,
+     1.935,
+     1.93,
+     1.9301,
+     9444
+    ],
+    [
+     "10:07",
+     1.935,
+     1.9387,
+     1.935,
+     1.935,
+     1813
+    ],
+    [
+     "10:08",
+     1.93,
+     1.93,
+     1.925,
+     1.925,
+     8097
+    ],
+    [
+     "10:09",
+     1.925,
+     1.925,
+     1.9118,
+     1.92,
+     10709
+    ],
+    [
+     "10:10",
+     1.915,
+     1.915,
+     1.915,
+     1.915,
+     1104
+    ],
+    [
+     "10:11",
+     1.915,
+     1.915,
+     1.91,
+     1.915,
+     6427
+    ],
+    [
+     "10:12",
+     1.9101,
+     1.9184,
+     1.9101,
+     1.9184,
+     2443
+    ],
+    [
+     "10:13",
+     1.9101,
+     1.95,
+     1.9101,
+     1.94,
+     15761
+    ],
+    [
+     "10:14",
+     1.94,
+     1.945,
+     1.935,
+     1.935,
+     7795
+    ],
+    [
+     "10:15",
+     1.935,
+     1.935,
+     1.93,
+     1.935,
+     5533
+    ],
+    [
+     "10:16",
+     1.935,
+     1.935,
+     1.9308,
+     1.935,
+     1613
+    ]
+   ],
+   "ssr": false,
+   "ssr_motivo": null,
+   "short_pct_float": 7629.46,
+   "short_fecha": "2026-11-12",
+   "pais": "United States",
+   "pais_riesgo": false,
+   "split_reciente": [],
+   "halts_hoy": [],
+   "noticias": [
+    {
+     "titulo": "Powerus Passes Its 1,500-Drone Delivery Test—Now Comes the $82 Million Challenge",
+     "fecha": "2026-12-03T13:10:00Z",
+     "fuente": "MarketBeat"
+    },
+    {
+     "titulo": "How a Drone Startup Is Disrupting Legacy Defense Tech",
+     "fecha": "2026-12-01T19:23:00Z",
+     "fuente": "WSJ"
+    },
+    {
+     "titulo": "Powerus Completes Delivery of 1,500 US-Manufactured Drones Under $2.51 Million Defence Order",
+     "fecha": "2026-12-01T13:31:46Z",
+     "fuente": "InvestorsHub"
+    }
+   ],
+   "noticias_eval": {
+    "estado": "no_encontrada",
+    "fuentes": [
+     "google",
+     "nasdaq",
+     "yahoo"
+    ],
+    "validas": []
+   },
+   "niveles": {
+    "cierre_ayer": {
+     "precio": 1.62,
+     "fuente": "Yahoo (cierre anterior oficial)"
+    },
+    "pm_max": {
+     "precio": 1.76,
+     "fuente": "Nasdaq"
+    },
+    "pm_min": {
+     "precio": 1.6479,
+     "fuente": "Nasdaq"
+    },
+    "ayer_max": {
+     "precio": 1.87,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    },
+    "ayer_min": {
+     "precio": 1.61,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    }
+   },
+   "premarket": {
+    "max": 1.76,
+    "min": 1.6479,
+    "vol": 4598,
+    "fuente": "nasdaq"
+   },
+   "spread_pct": 0.52,
+   "sec": {
+    "dil_motivo": [
+     "venta de acciones en 90 días",
+     "registro S-1/S-3/F-1/F-3 en 12 meses"
+    ],
+    "veto_venta": false,
+    "veto_quiebra": false,
+    "extranjero": false,
+    "runway_q": 83.4,
+    "caja_periodo": "2026-09-30",
+    "filings_recientes": [
+     {
+      "form": "8-K",
+      "fecha": "2026-11-16",
+      "items": "8.01,9.01"
+     }
+    ],
+    "estado": "ok",
+    "dil_puntaje": "2/7",
+    "dil_factores_si": [
+     "shelf S-3/F-3 vigente",
+     "venta de acciones en 6 meses"
+    ]
+   },
+   "sec_hoy": [],
+   "veto": false,
+   "en_filtro_mesa": false,
+   "calc": [
+    "vwap",
+    "surge5m",
+    "actividad",
+    "rvol_hora",
+    "ssr"
+   ],
+   "meta": {
+    "src": "yahoo-gratis",
+    "edad_s": 58,
+    "bolsa": "NasdaqCM",
+    "nombre": "Powerus Corporation"
+   },
+   "apto": false,
+   "no_apto_por": [
+    "float en disputa y la regla de 1 M cambia según la fuente (Yahoo 0.055 M / TradingView 33.975 M)",
+    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)"
+   ],
+   "sin_dato_por": [],
+   "cautela": [
+    "dilución media"
+   ],
+   "lectura": "NO APTA: float en disputa y la regla de 1 M cambia según la fuente (Yahoo 0.055 M / TradingView 33.975 M) (y 1 motivo(s) más).",
+   "stocktwits": {
+    "fuente": "StockTwits",
+    "mensajes_1h": 5,
+    "muestra": 30,
+    "ritmo_normal_h": 0.1,
+    "horas_cubiertas": 286.1,
+    "cambio": 47.68,
+    "saturado": false,
+    "alcistas": 24,
+    "bajistas": 0,
+    "hora_utc": "2026-12-07T15:17:28+00:00"
+   },
+   "short_finra": {
+    "short": 4230996,
+    "anterior": 4243253,
+    "fecha": "2026-11-13",
+    "dias_cubrir": 5.47,
+    "fuente": "FINRA (interés en corto consolidado)"
+   }
+  },
+  {
+   "ticker": "DXF",
+   "price": 0.2714,
+   "chg": 18.96,
+   "volM": 0.408,
+   "rvol": 0.63,
+   "floatM": null,
+   "dayHigh": 0.3498,
+   "dayLow": 0.1944,
+   "dayHigh_regular": 0.284,
+   "dayLow_regular": 0.225,
+   "halt": false,
+   "news": true,
+   "headline": "Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading, Marginally Lower for Week",
+   "dil": "baja",
+   "unsure": [
+    "floatM"
+   ],
+   "rvol_hora": 14.77,
+   "actividad": 0.0,
+   "rotaciones": null,
+   "float_muy_bajo": false,
+   "float_confianza": "sin_dato",
+   "float_motivos": [
+    "Yahoo no informa float"
+   ],
+   "float_cruce": {
+    "yahoo_M": null,
+    "tradingview_M": null,
+    "sec_portada": {
+     "valor": 93677555803,
+     "fecha": "2025-12-31",
+     "form": "20-F"
+    },
+    "chequeo_sec": "sin_dato",
+    "motivos_sec": [
+     "Yahoo no informa float"
+    ],
+    "estado": "sin_dato",
+    "rango_M": null
+   },
+   "nasdaq": {
+    "precio": 0.2714,
+    "bid": 0.2663,
+    "ask": 0.279,
+    "hora": "Dec 7, 2026 10:16 AM ET"
+   },
+   "precio_cuadra": true,
+   "acciones_portada_sec": {
+    "valor": 93677555803,
+    "fecha": "2025-12-31",
+    "form": "20-F"
+   },
+   "split_inverso_12m": [],
+   "hod_dist_pct": -22.41,
+   "vwap": 0.2392,
+   "sobre_vwap_pct": 13.48,
+   "surge5m": 19.56,
+   "velas15": [
+    [
+     "09:37",
+     0.227,
+     0.2275,
+     0.227,
+     0.227,
+     2026
+    ],
+    [
+     "09:38",
+     0.2275,
+     0.2275,
+     0.2275,
+     0.2275,
+     472
+    ],
+    [
+     "09:41",
+     0.2271,
+     0.2271,
+     0.227,
+     0.227,
+     363
+    ],
+    [
+     "09:46",
+     0.2275,
+     0.2275,
+     0.2275,
+     0.2275,
+     1386
+    ],
+    [
+     "09:48",
+     0.227,
+     0.2271,
+     0.227,
+     0.227,
+     476
+    ],
+    [
+     "09:50",
+     0.227,
+     0.227,
+     0.2255,
+     0.2262,
+     1271
+    ],
+    [
+     "09:55",
+     0.225,
+     0.225,
+     0.225,
+     0.225,
+     1001
+    ],
+    [
+     "09:56",
+     0.2349,
+     0.2349,
+     0.2349,
+     0.2349,
+     8260
+    ],
+    [
+     "09:57",
+     0.2288,
+     0.2308,
+     0.2288,
+     0.2308,
+     1454
+    ],
+    [
+     "10:00",
+     0.227,
+     0.227,
+     0.227,
+     0.227,
+     0
+    ],
+    [
+     "10:02",
+     0.2441,
+     0.2441,
+     0.2374,
+     0.2374,
+     312449
+    ],
+    [
+     "10:05",
+     0.239,
+     0.239,
+     0.239,
+     0.239,
+     1552
+    ],
+    [
+     "10:14",
+     0.2489,
+     0.2661,
+     0.2462,
+     0.2661,
+     21331
+    ],
+    [
+     "10:15",
+     0.284,
+     0.284,
+     0.2648,
+     0.279,
+     70997
+    ],
+    [
+     "10:16",
+     0.2714,
+     0.2714,
+     0.2714,
+     0.2714,
+     0
+    ]
+   ],
+   "ssr": false,
+   "ssr_motivo": null,
+   "short_pct_float": 0.59,
+   "short_fecha": "2026-11-12",
+   "pais": "Hong Kong",
+   "pais_riesgo": true,
+   "split_reciente": [],
+   "halts_hoy": [],
+   "noticias": [
+    {
+     "titulo": "Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading, Marginally Lower for Week",
+     "fecha": "2026-06-12T14:39:14Z",
+     "fuente": "MT Newswires"
+    },
+    {
+     "titulo": "Asian Equities Traded in the US as American Depositary Receipts Rise in Thursday Trading",
+     "fecha": "2026-06-11T14:38:05Z",
+     "fuente": "MT Newswires"
+    },
+    {
+     "titulo": "Asian Equities Traded in the US as American Depositary Receipts Lower in Wednesday Trading",
+     "fecha": "2026-06-10T14:36:16Z",
+     "fuente": "MT Newswires"
+    }
+   ],
+   "noticias_eval": {
+    "estado": "no_encontrada",
+    "fuentes": [
+     "google",
+     "nasdaq",
+     "yahoo"
+    ],
+    "validas": []
+   },
+   "niveles": {
+    "cierre_ayer": {
+     "precio": 0.2276,
+     "fuente": "Yahoo (cierre anterior oficial)"
+    },
+    "pm_max": {
+     "precio": 0.3498,
+     "fuente": "Nasdaq"
+    },
+    "pm_min": {
+     "precio": 0.1944,
+     "fuente": "Nasdaq"
+    },
+    "ayer_max": {
+     "precio": 0.24,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    },
+    "ayer_min": {
+     "precio": 0.22,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    }
+   },
+   "premarket": {
+    "max": 0.3498,
+    "min": 0.1944,
+    "vol": 291213,
+    "fuente": "nasdaq"
+   },
+   "spread_pct": 4.66,
+   "sec": {
+    "dil_motivo": [
+     "emisor extranjero: información limitada (no presenta 8-K)"
+    ],
+    "veto_venta": false,
+    "veto_quiebra": false,
+    "extranjero": true,
+    "runway_q": null,
+    "caja_periodo": "2024-12-31",
+    "filings_recientes": [],
+    "estado": "ok",
+    "dil_puntaje": "0/6",
+    "dil_factores_si": []
+   },
+   "sec_hoy": [],
+   "veto": false,
+   "en_filtro_mesa": false,
+   "calc": [
+    "vwap",
+    "surge5m",
+    "actividad",
+    "rvol_hora",
+    "ssr"
+   ],
+   "meta": {
+    "src": "yahoo-gratis",
+    "edad_s": 44,
+    "bolsa": "NYSE American",
+    "nombre": "Eason Technology Limited"
+   },
+   "apto": false,
+   "no_apto_por": [
+    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
+    "spread 4.66% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+   ],
+   "sin_dato_por": [
+    "ninguna fuente informa el float (Yahoo, TradingView ni la SEC)"
+   ],
+   "cautela": [
+    "país de riesgo (Hong Kong)"
+   ],
+   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 1 motivo(s) más).",
+   "stocktwits": {
+    "fuente": "StockTwits",
+    "mensajes_1h": 0,
+    "muestra": 30,
+    "ritmo_normal_h": 0.03,
+    "horas_cubiertas": 912.8,
+    "cambio": 0.0,
+    "saturado": false,
+    "alcistas": 13,
+    "bajistas": 0,
+    "hora_utc": "2026-12-07T15:17:28+00:00"
+   },
+   "short_finra": {
+    "short": 51575,
+    "anterior": 27799,
+    "fecha": "2026-11-13",
+    "dias_cubrir": 1,
+    "fuente": "FINRA (interés en corto consolidado)"
+   }
+  },
+  {
+   "ticker": "HMR",
+   "price": 2.1199,
+   "chg": 18.43,
+   "volM": 0.582,
+   "rvol": 2.81,
+   "floatM": 6.075,
+   "dayHigh": 2.2,
+   "dayLow": 1.7209,
+   "dayHigh_regular": 2.2,
+   "dayLow_regular": 1.8,
+   "halt": false,
+   "news": true,
+   "headline": "Are You Looking for a Top Momentum Pick? Why Heidmar Maritime Holdings Corp. (HMR) is a Great Choice",
    "dil": "baja",
    "unsure": [],
-   "rvol_hora": 2.24,
+   "rvol_hora": 2.8,
    "actividad": 0.0,
-   "rotaciones": 1.99,
+   "rotaciones": 0.1,
    "float_muy_bajo": false,
    "float_confianza": "baja",
    "float_motivos": [
     "emisor extranjero o sin CIK: sin portada trimestral en la SEC"
    ],
    "float_cruce": {
-    "yahoo_M": 8.246,
-    "tradingview_M": 7.306,
+    "yahoo_M": 6.075,
+    "tradingview_M": 6.036,
     "sec_portada": {
-     "valor": 24103749,
+     "valor": 58409823,
      "fecha": "2025-12-31",
      "form": "20-F"
     },
@@ -5856,171 +5554,479 @@
     ],
     "estado": "confirmado",
     "rango_M": [
-     7.306,
-     8.246
+     6.036,
+     6.075
     ]
    },
    "nasdaq": {
-    "precio": 0.1893,
-    "bid": 0.1869,
-    "ask": 0.2,
-    "hora": "Dec 7, 2026 10:14 AM ET"
+    "precio": 2.1274,
+    "bid": 2.12,
+    "ask": 2.15,
+    "hora": "Dec 7, 2026 10:17 AM ET"
    },
    "precio_cuadra": true,
    "acciones_portada_sec": {
-    "valor": 24103749,
+    "valor": 58409823,
     "fecha": "2025-12-31",
     "form": "20-F"
    },
    "split_inverso_12m": [],
-   "hod_dist_pct": -51.69,
-   "vwap": 0.1628,
-   "sobre_vwap_pct": 14.78,
-   "surge5m": 4.47,
+   "hod_dist_pct": -3.64,
+   "vwap": 1.9875,
+   "sobre_vwap_pct": 6.66,
+   "surge5m": -1.96,
    "velas15": [
     [
-     "09:59",
-     0.1802,
-     0.1802,
-     0.179,
-     0.1802,
-     12944
-    ],
-    [
-     "10:01",
-     0.1772,
-     0.179,
-     0.1739,
-     0.1739,
-     6114
-    ],
-    [
      "10:02",
-     0.1736,
-     0.1736,
-     0.1731,
-     0.1731,
-     26882
+     2.04,
+     2.05,
+     2.0101,
+     2.0396,
+     5587
     ],
     [
      "10:03",
-     0.172,
-     0.1724,
-     0.172,
-     0.1724,
-     19744
+     2.0299,
+     2.0299,
+     2.0299,
+     2.0299,
+     3054
     ],
     [
      "10:04",
-     0.1705,
-     0.1711,
-     0.1705,
-     0.171,
-     22713
+     2.04,
+     2.06,
+     2.0333,
+     2.06,
+     11218
     ],
     [
      "10:05",
-     0.1701,
-     0.171,
-     0.1701,
-     0.1701,
-     10570
+     2.05,
+     2.0671,
+     2.05,
+     2.0601,
+     3731
     ],
     [
      "10:06",
-     0.1705,
-     0.1742,
-     0.1705,
-     0.1721,
-     27222
+     2.0608,
+     2.08,
+     2.0608,
+     2.074,
+     18082
     ],
     [
      "10:07",
-     0.176,
-     0.1777,
-     0.176,
-     0.1777,
-     5354
+     2.08,
+     2.115,
+     2.0602,
+     2.115,
+     9980
     ],
     [
      "10:08",
-     0.1776,
-     0.1777,
-     0.1776,
-     0.1776,
-     12491
+     2.1186,
+     2.1375,
+     2.11,
+     2.13,
+     5211
     ],
     [
      "10:09",
-     0.1766,
-     0.1789,
-     0.1762,
-     0.1789,
-     10143
+     2.1293,
+     2.2,
+     2.1242,
+     2.15,
+     34167
     ],
     [
      "10:10",
-     0.1774,
-     0.1849,
-     0.175,
-     0.1842,
-     33332
+     2.14,
+     2.175,
+     2.13,
+     2.175,
+     3719
     ],
     [
      "10:11",
-     0.1849,
-     0.1899,
-     0.1835,
-     0.1898,
-     84278
+     2.169,
+     2.17,
+     2.16,
+     2.17,
+     6700
     ],
     [
      "10:12",
-     0.1887,
-     0.1915,
-     0.1887,
-     0.1889,
-     45018
+     2.17,
+     2.2,
+     2.1697,
+     2.185,
+     8356
     ],
     [
      "10:13",
-     0.1898,
-     0.1898,
-     0.1869,
-     0.1894,
-     1867
+     2.1892,
+     2.1892,
+     2.1678,
+     2.1796,
+     7157
     ],
     [
-     "10:14",
-     0.1869,
-     0.1869,
-     0.1869,
-     0.1869,
+     "10:15",
+     2.185,
+     2.185,
+     2.06,
+     2.0988,
+     62468
+    ],
+    [
+     "10:16",
+     2.0923,
+     2.1421,
+     2.0923,
+     2.1421,
+     20269
+    ],
+    [
+     "10:17",
+     2.1274,
+     2.1274,
+     2.1274,
+     2.1274,
      0
     ]
    ],
    "ssr": false,
    "ssr_motivo": null,
-   "short_pct_float": 2.69,
+   "short_pct_float": 0.03,
    "short_fecha": "2026-11-12",
-   "pais": "China",
-   "pais_riesgo": true,
+   "pais": "Greece",
+   "pais_riesgo": false,
    "split_reciente": [],
    "halts_hoy": [],
    "noticias": [
     {
-     "titulo": "HUHUTECH (HUHU) Wins Semiconductor Contract in Japan",
-     "fecha": "2026-07-01T11:03:46Z",
-     "fuente": "Insider Monkey"
+     "titulo": "Are You Looking for a Top Momentum Pick? Why Heidmar Maritime Holdings Corp. (HMR) is a Great Choice",
+     "fecha": "2026-12-04T16:00:06Z",
+     "fuente": "Zacks"
     },
     {
-     "titulo": "EXCLUSIVE: HUHUTECH Launches HB-800 Vacuum Furnace for Semiconductor Market",
-     "fecha": "2026-06-08T12:01:08Z",
-     "fuente": "Benzinga"
+     "titulo": "Is Heidmar Maritime Holdings Corp. (HMR) Outperforming Other Transportation Stocks This Year?",
+     "fecha": "2026-12-03T13:40:07Z",
+     "fuente": "Zacks"
     },
     {
-     "titulo": "HUHUTECH International Group Inc. (NASDAQ:HUHU) insiders have significant skin in the game with 80% ownership",
-     "fecha": "2025-12-18T13:09:46Z",
+     "titulo": "Heidmar Maritime Holdings Corp. Q3 2026 Earnings Call Summary",
+     "fecha": "2026-12-01T13:30:00Z",
+     "fuente": "Moby"
+    }
+   ],
+   "noticias_eval": {
+    "estado": "no_encontrada",
+    "fuentes": [
+     "google",
+     "nasdaq",
+     "yahoo"
+    ],
+    "validas": []
+   },
+   "niveles": {
+    "cierre_ayer": {
+     "precio": 1.79,
+     "fuente": "Yahoo (cierre anterior oficial)"
+    },
+    "pm_max": {
+     "precio": 1.83,
+     "fuente": "Nasdaq"
+    },
+    "pm_min": {
+     "precio": 1.7209,
+     "fuente": "Nasdaq"
+    },
+    "ayer_max": {
+     "precio": 1.92,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    },
+    "ayer_min": {
+     "precio": 1.74,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    }
+   },
+   "premarket": {
+    "max": 1.83,
+    "min": 1.7209,
+    "vol": 9937,
+    "fuente": "nasdaq"
+   },
+   "spread_pct": 1.41,
+   "sec": {
+    "dil_motivo": [
+     "emisor extranjero: información limitada (no presenta 8-K)"
+    ],
+    "veto_venta": false,
+    "veto_quiebra": false,
+    "extranjero": true,
+    "runway_q": null,
+    "caja_periodo": "2025-12-31",
+    "filings_recientes": [],
+    "estado": "ok",
+    "dil_puntaje": "0/7",
+    "dil_factores_si": []
+   },
+   "sec_hoy": [],
+   "veto": false,
+   "en_filtro_mesa": true,
+   "calc": [
+    "vwap",
+    "surge5m",
+    "actividad",
+    "rvol_hora",
+    "ssr"
+   ],
+   "meta": {
+    "src": "yahoo-gratis",
+    "edad_s": 68,
+    "bolsa": "NasdaqCM",
+    "nombre": "Heidmar Maritime Holdings Corp."
+   },
+   "apto": true,
+   "no_apto_por": [],
+   "sin_dato_por": [],
+   "cautela": [],
+   "lectura": "APTA para evaluar con las reglas de la Mesa.",
+   "stocktwits": {
+    "fuente": "StockTwits",
+    "mensajes_1h": 1,
+    "muestra": 30,
+    "ritmo_normal_h": 0.13,
+    "horas_cubiertas": 238.5,
+    "cambio": 7.95,
+    "saturado": false,
+    "alcistas": 15,
+    "bajistas": 0,
+    "hora_utc": "2026-12-07T15:08:55+00:00"
+   },
+   "short_finra": {
+    "short": 16021,
+    "anterior": 18830,
+    "fecha": "2026-11-13",
+    "dias_cubrir": 1,
+    "fuente": "FINRA (interés en corto consolidado)"
+   }
+  },
+  {
+   "ticker": "UZX",
+   "price": 1.8415,
+   "chg": 17.29,
+   "volM": 0.387,
+   "rvol": 1.34,
+   "floatM": 0.457,
+   "dayHigh": 2.21,
+   "dayLow": 1.5,
+   "dayHigh_regular": 2.21,
+   "dayLow_regular": 1.7029,
+   "halt": false,
+   "news": true,
+   "headline": "Linkage Global Signs Non-Binding LOI for Up to $20 Million PIPE Investment",
+   "dil": "alta",
+   "unsure": [
+    "floatM"
+   ],
+   "rvol_hora": 70.15,
+   "actividad": 0.0,
+   "rotaciones": 0.85,
+   "float_muy_bajo": true,
+   "float_confianza": "baja",
+   "float_motivos": [
+    "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
+    "1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-09-21)"
+   ],
+   "float_cruce": {
+    "yahoo_M": 0.457,
+    "tradingview_M": 2.889,
+    "sec_portada": {
+     "valor": 21500000,
+     "fecha": "2024-09-30",
+     "form": "20-F"
+    },
+    "chequeo_sec": "baja",
+    "motivos_sec": [
+     "emisor extranjero o sin CIK: sin portada trimestral en la SEC",
+     "1 split(s) inverso(s) en 12 meses sin portada SEC posterior (último 2026-09-21)"
+    ],
+    "estado": "en_disputa",
+    "rango_M": [
+     0.457,
+     2.889
+    ]
+   },
+   "nasdaq": {
+    "precio": 1.8415,
+    "bid": 1.85,
+    "ask": 1.91,
+    "hora": "Dec 7, 2026 10:17 AM ET"
+   },
+   "precio_cuadra": true,
+   "acciones_portada_sec": {
+    "valor": 21500000,
+    "fecha": "2024-09-30",
+    "form": "20-F"
+   },
+   "split_inverso_12m": [
+    {
+     "fecha": "2026-09-21",
+     "ratio": 0.043478260869565216
+    }
+   ],
+   "hod_dist_pct": -16.67,
+   "vwap": 1.9901,
+   "sobre_vwap_pct": -7.47,
+   "surge5m": 1.18,
+   "velas15": [
+    [
+     "09:54",
+     2.0,
+     2.0431,
+     1.9504,
+     1.9504,
+     6541
+    ],
+    [
+     "09:55",
+     1.91,
+     1.91,
+     1.8705,
+     1.8709,
+     3931
+    ],
+    [
+     "09:56",
+     1.8782,
+     1.9337,
+     1.8782,
+     1.92,
+     2172
+    ],
+    [
+     "09:57",
+     1.92,
+     1.95,
+     1.92,
+     1.95,
+     584
+    ],
+    [
+     "09:58",
+     1.9042,
+     1.95,
+     1.86,
+     1.86,
+     5063
+    ],
+    [
+     "09:59",
+     1.86,
+     1.86,
+     1.86,
+     1.86,
+     1159
+    ],
+    [
+     "10:01",
+     1.8285,
+     1.8285,
+     1.8,
+     1.8,
+     1523
+    ],
+    [
+     "10:02",
+     1.8123,
+     1.813,
+     1.8,
+     1.813,
+     1485
+    ],
+    [
+     "10:03",
+     1.8101,
+     1.8101,
+     1.81,
+     1.81,
+     855
+    ],
+    [
+     "10:04",
+     1.82,
+     1.82,
+     1.82,
+     1.82,
+     615
+    ],
+    [
+     "10:05",
+     1.811,
+     1.811,
+     1.811,
+     1.811,
+     149
+    ],
+    [
+     "10:06",
+     1.81,
+     1.81,
+     1.7782,
+     1.8,
+     4713
+    ],
+    [
+     "10:08",
+     1.8,
+     1.81,
+     1.8,
+     1.81,
+     848
+    ],
+    [
+     "10:09",
+     1.82,
+     1.83,
+     1.81,
+     1.8206,
+     3046
+    ],
+    [
+     "10:10",
+     1.8415,
+     1.8415,
+     1.8415,
+     1.8415,
+     0
+    ]
+   ],
+   "ssr": false,
+   "ssr_motivo": null,
+   "short_pct_float": 0.36,
+   "short_fecha": "2026-11-12",
+   "pais": "Japan",
+   "pais_riesgo": false,
+   "split_reciente": [],
+   "halts_hoy": [],
+   "noticias": [
+    {
+     "titulo": "Linkage Global Signs Non-Binding LOI for Up to $20 Million PIPE Investment",
+     "fecha": "2026-09-14T14:42:28Z",
+     "fuente": "InvestorsHub"
+    },
+    {
+     "titulo": "Linkage Global Evaluates Hotel Acoustic Wellness Technology Expansion With No Partnerships Yet Signed",
+     "fecha": "2026-08-11T15:09:43Z",
+     "fuente": "InvestorsHub"
+    },
+    {
+     "titulo": "Insider Stock Buying Of Linkage Global Delivers Return On US$900.0k Investment",
+     "fecha": "2026-06-04T12:39:56Z",
      "fuente": "Simply Wall St."
     }
    ],
@@ -6035,47 +6041,53 @@
    },
    "niveles": {
     "cierre_ayer": {
-     "precio": 0.16,
+     "precio": 1.57,
      "fuente": "Yahoo (cierre anterior oficial)"
     },
     "pm_max": {
-     "precio": 0.3869,
+     "precio": 1.68,
      "fuente": "Nasdaq"
     },
     "pm_min": {
-     "precio": 0.155,
+     "precio": 1.5,
      "fuente": "Nasdaq"
     },
     "ayer_max": {
-     "precio": 0.169,
+     "precio": 1.6,
      "fuente": "vela diaria de Yahoo del 2026-12-04"
     },
     "ayer_min": {
-     "precio": 0.156,
+     "precio": 1.19,
      "fuente": "vela diaria de Yahoo del 2026-12-04"
     }
    },
    "premarket": {
-    "max": 0.3869,
-    "min": 0.155,
-    "vol": 15413675,
+    "max": 1.68,
+    "min": 1.5,
+    "vol": 7939,
     "fuente": "nasdaq"
    },
-   "spread_pct": 6.77,
+   "spread_pct": 3.19,
    "sec": {
     "dil_motivo": [
+     "registro S-1/S-3/F-1/F-3 en 12 meses",
+     "autonomía de caja 0.6 trimestres (sustituto de going concern; dato al 2025-09-30)",
      "emisor extranjero: información limitada (no presenta 8-K)"
     ],
     "veto_venta": false,
     "veto_quiebra": false,
     "extranjero": true,
-    "runway_q": null,
-    "caja_periodo": "2025-12-31",
+    "runway_q": 0.6,
+    "caja_periodo": "2025-09-30",
     "filings_recientes": [],
     "estado": "ok",
-    "dil_puntaje": "1/7",
+    "dil_puntaje": "5/7",
     "dil_factores_si": [
-     "shelf S-3/F-3 vigente"
+     "caja para menos de 4 trimestres",
+     "shelf S-3/F-3 vigente",
+     "venta de acciones en 6 meses",
+     "deuda convertible",
+     "split inverso en 12 meses"
     ]
    },
    "sec_hoy": [],
@@ -6090,236 +6102,245 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 85,
+    "edad_s": 425,
     "bolsa": "NasdaqCM",
-    "nombre": "HUHUTECH International Group Inc."
+    "nombre": "Linkage Global Inc"
    },
    "apto": false,
    "no_apto_por": [
+    "float en disputa y la regla de 1 M cambia según la fuente (Yahoo 0.457 M / TradingView 2.889 M)",
+    "dilución alta según la SEC",
     "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "spread 6.77% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
+    "sin operaciones hace 425 s: poco líquida para entrar",
+    "spread 3.19% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
    ],
    "sin_dato_por": [],
-   "cautela": [
-    "país de riesgo (China)"
-   ],
-   "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 1 motivo(s) más).",
+   "cautela": [],
+   "lectura": "NO APTA: float en disputa y la regla de 1 M cambia según la fuente (Yahoo 0.457 M / TradingView 2.889 M) (y 4 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
-    "mensajes_1h": 0,
+    "mensajes_1h": 3,
     "muestra": 30,
-    "ritmo_normal_h": 0.06,
-    "horas_cubiertas": 473.4,
-    "cambio": 0.0,
+    "ritmo_normal_h": 0.02,
+    "horas_cubiertas": 1773.5,
+    "cambio": 177.35,
     "saturado": false,
-    "alcistas": 15,
-    "bajistas": 1,
-    "hora_utc": "2026-12-07T15:15:03+00:00"
+    "alcistas": 16,
+    "bajistas": 0,
+    "hora_utc": "2026-12-07T15:17:28+00:00"
    },
    "short_finra": {
-    "short": 720413,
-    "anterior": 136544,
+    "short": 11662,
+    "anterior": 11016,
     "fecha": "2026-11-13",
     "dias_cubrir": 1,
     "fuente": "FINRA (interés en corto consolidado)"
    }
   },
   {
-   "ticker": "WBUY",
-   "price": 0.44,
-   "chg": 7.32,
-   "volM": 3.642,
-   "rvol": 1.46,
-   "floatM": 2.472,
-   "dayHigh": 0.5599,
-   "dayLow": 0.3614,
-   "dayHigh_regular": 0.4849,
-   "dayLow_regular": 0.4111,
+   "ticker": "AMRO",
+   "price": 7.23,
+   "chg": 15.57,
+   "volM": 0.127,
+   "rvol": 0.46,
+   "floatM": 7.748,
+   "dayHigh": 8.2,
+   "dayLow": 6.3,
+   "dayHigh_regular": 8.2,
+   "dayLow_regular": 6.32,
    "halt": false,
    "news": true,
-   "headline": "BC-Most Active Stocks",
-   "dil": "media",
+   "headline": "Amaero Q3 Earnings Call Highlights",
+   "dil": "alta",
    "unsure": [],
-   "rvol_hora": 523.3,
+   "rvol_hora": 21.21,
    "actividad": 0.0,
-   "rotaciones": 1.47,
+   "rotaciones": 0.02,
    "float_muy_bajo": false,
-   "float_confianza": "baja",
+   "float_confianza": "alta",
    "float_motivos": [
-    "emisor extranjero o sin CIK: sin portada trimestral en la SEC"
+    "EE.UU., float ≤ acciones de portada SEC (28,845,877 al 2026-11-06, 10-Q)"
    ],
    "float_cruce": {
-    "yahoo_M": 2.472,
-    "tradingview_M": 2.535,
-    "sec_portada": null,
-    "chequeo_sec": "baja",
+    "yahoo_M": 7.748,
+    "tradingview_M": 9.97,
+    "sec_portada": {
+     "valor": 28845877,
+     "fecha": "2026-11-06",
+     "form": "10-Q"
+    },
+    "chequeo_sec": "alta",
     "motivos_sec": [
-     "emisor extranjero o sin CIK: sin portada trimestral en la SEC"
+     "EE.UU., float ≤ acciones de portada SEC (28,845,877 al 2026-11-06, 10-Q)"
     ],
     "estado": "confirmado",
     "rango_M": [
-     2.472,
-     2.535
+     7.748,
+     9.97
     ]
    },
    "nasdaq": {
-    "precio": 0.4648,
-    "bid": 0.4597,
-    "ask": 0.4699,
-    "hora": "Dec 7, 2026 10:14 AM ET"
+    "precio": 7.16,
+    "bid": 7.16,
+    "ask": 7.24,
+    "hora": "Dec 7, 2026 10:17 AM ET"
    },
-   "precio_cuadra": false,
-   "acciones_portada_sec": null,
+   "precio_cuadra": true,
+   "acciones_portada_sec": {
+    "valor": 28845877,
+    "fecha": "2026-11-06",
+    "form": "10-Q"
+   },
    "split_inverso_12m": [],
-   "hod_dist_pct": -21.41,
-   "vwap": 0.4433,
-   "sobre_vwap_pct": -0.75,
-   "surge5m": 6.7,
+   "hod_dist_pct": -11.83,
+   "vwap": 7.5526,
+   "sobre_vwap_pct": -4.27,
+   "surge5m": -4.34,
    "velas15": [
     [
-     "09:55",
-     0.4195,
-     0.4195,
-     0.4195,
-     0.4195,
-     1597
-    ],
-    [
-     "09:56",
-     0.4224,
-     0.4224,
-     0.4224,
-     0.4224,
-     3705
-    ],
-    [
-     "09:58",
-     0.4289,
-     0.4289,
-     0.4289,
-     0.4289,
-     284
-    ],
-    [
-     "09:59",
-     0.4288,
-     0.4288,
-     0.4288,
-     0.4288,
-     952
+     "09:57",
+     7.7886,
+     7.9991,
+     7.7493,
+     7.8833,
+     10752
     ],
     [
      "10:00",
-     0.4289,
-     0.4289,
-     0.4241,
-     0.4289,
-     1813
+     7.875,
+     8.07,
+     7.75,
+     7.99,
+     4490
     ],
     [
      "10:01",
-     0.4289,
-     0.43,
-     0.4289,
-     0.43,
-     2236
+     7.99,
+     8.2,
+     7.99,
+     8.2,
+     10938
     ],
     [
      "10:02",
-     0.434,
-     0.434,
-     0.434,
-     0.434,
-     5704
+     8.2,
+     8.2,
+     7.98,
+     7.98,
+     11326
     ],
     [
      "10:03",
-     0.4373,
-     0.4373,
-     0.4373,
-     0.4373,
-     400
+     8.03,
+     8.03,
+     7.471,
+     7.61,
+     4542
     ],
     [
-     "10:04",
-     0.4379,
-     0.4379,
-     0.4365,
-     0.4375,
-     4161
+     "10:05",
+     7.4001,
+     7.53,
+     7.3091,
+     7.3091,
+     6419
+    ],
+    [
+     "10:06",
+     7.175,
+     7.5,
+     7.175,
+     7.5,
+     9165
+    ],
+    [
+     "10:07",
+     7.829,
+     7.829,
+     7.23,
+     7.53,
+     5047
     ],
     [
      "10:08",
-     0.4378,
-     0.4378,
-     0.4356,
-     0.4356,
-     250
+     7.5,
+     7.68,
+     7.4001,
+     7.5,
+     2847
     ],
     [
      "10:09",
-     0.4399,
-     0.4399,
-     0.4399,
-     0.4399,
-     700
+     7.5,
+     7.5,
+     7.4,
+     7.485,
+     3410
     ],
     [
      "10:10",
-     0.439,
-     0.4598,
-     0.439,
-     0.4598,
-     5970
-    ],
-    [
-     "10:11",
-     0.4525,
-     0.4559,
-     0.4499,
-     0.4559,
-     8709
+     7.41,
+     7.485,
+     7.39,
+     7.39,
+     5242
     ],
     [
      "10:12",
-     0.4656,
-     0.485,
-     0.44,
-     0.44,
-     29988
+     7.505,
+     7.6,
+     7.505,
+     7.6,
+     1401
     ],
     [
      "10:14",
-     0.4648,
-     0.4648,
-     0.4648,
-     0.4648,
+     7.5775,
+     7.5775,
+     7.46,
+     7.46,
+     3421
+    ],
+    [
+     "10:15",
+     7.455,
+     7.455,
+     7.455,
+     7.455,
+     755
+    ],
+    [
+     "10:16",
+     7.16,
+     7.16,
+     7.16,
+     7.16,
      0
     ]
    ],
    "ssr": false,
    "ssr_motivo": null,
-   "short_pct_float": 3.75,
+   "short_pct_float": 0.24,
    "short_fecha": "2026-11-12",
-   "pais": "Singapore",
-   "pais_riesgo": true,
+   "pais": "United States",
+   "pais_riesgo": false,
    "split_reciente": [],
    "halts_hoy": [],
    "noticias": [
     {
-     "titulo": "BC-Most Active Stocks",
-     "fecha": "2026-10-12T14:30:15Z",
-     "fuente": "Associated Press"
+     "titulo": "Amaero Q3 Earnings Call Highlights",
+     "fecha": "2026-11-10T00:14:31Z",
+     "fuente": "MarketBeat"
     },
     {
-     "titulo": "WEBUY GLOBAL Nearly Doubles First-Half 2026 Revenue as Gross Profit Rises 131.7%",
-     "fecha": "2026-09-28T14:56:48Z",
-     "fuente": "InvestorsHub"
+     "titulo": "Amaero (ASX:3DA) Shares May Be Above Fair Value Despite A 49% Fall",
+     "fecha": "2026-10-28T08:17:02Z",
+     "fuente": "Simply Wall St."
     },
     {
-     "titulo": "Webuy Expands China Inbound Tourism Partnerships Through PATA Membership",
-     "fecha": "2026-07-23T15:34:43Z",
-     "fuente": "InvestorsHub"
+     "titulo": "Is Amaero (ASX:3DA) Still Undervalued After Joining The NASDAQ Composite?",
+     "fecha": "2026-10-28T08:11:55Z",
+     "fuente": "Simply Wall St."
     }
    ],
    "noticias_eval": {
@@ -6333,49 +6354,56 @@
    },
    "niveles": {
     "cierre_ayer": {
-     "precio": 0.41,
+     "precio": 6.24,
      "fuente": "Yahoo (cierre anterior oficial)"
     },
     "pm_max": {
-     "precio": 0.5599,
+     "precio": 6.4,
      "fuente": "Nasdaq"
     },
     "pm_min": {
-     "precio": 0.3614,
+     "precio": 6.3,
      "fuente": "Nasdaq"
     },
     "ayer_max": {
-     "precio": 0.448,
+     "precio": 6.9,
      "fuente": "vela diaria de Yahoo del 2026-12-04"
     },
     "ayer_min": {
-     "precio": 0.41,
+     "precio": 5.76,
      "fuente": "vela diaria de Yahoo del 2026-12-04"
     }
    },
    "premarket": {
-    "max": 0.5599,
-    "min": 0.3614,
-    "vol": 3485356,
+    "max": 6.4,
+    "min": 6.3,
+    "vol": 472,
     "fuente": "nasdaq"
    },
-   "spread_pct": 2.19,
+   "spread_pct": 1.11,
    "sec": {
     "dil_motivo": [
+     "venta de acciones en 90 días",
      "registro S-1/S-3/F-1/F-3 en 12 meses",
-     "emisor extranjero: información limitada (no presenta 8-K)"
+     "autonomía de caja 0.8 trimestres (sustituto de going concern; dato al 2026-09-30)"
     ],
     "veto_venta": false,
     "veto_quiebra": false,
-    "extranjero": true,
-    "runway_q": 4.2,
-    "caja_periodo": "2025-12-31",
-    "filings_recientes": [],
+    "extranjero": false,
+    "runway_q": 0.8,
+    "caja_periodo": "2026-09-30",
+    "filings_recientes": [
+     {
+      "form": "8-K",
+      "fecha": "2026-11-09",
+      "items": "2.02,9.01"
+     }
+    ],
     "estado": "ok",
     "dil_puntaje": "2/7",
     "dil_factores_si": [
-     "shelf S-3/F-3 vigente",
-     "deuda convertible"
+     "caja para menos de 4 trimestres",
+     "venta de acciones en 6 meses"
     ]
    },
    "sec_hoy": [],
@@ -6390,37 +6418,363 @@
    ],
    "meta": {
     "src": "yahoo-gratis",
-    "edad_s": 143,
+    "edad_s": 61,
     "bolsa": "NasdaqCM",
-    "nombre": "WEBUY GLOBAL LTD."
+    "nombre": "Amaero Inc."
+   },
+   "apto": false,
+   "no_apto_por": [
+    "dilución alta según la SEC",
+    "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)"
+   ],
+   "sin_dato_por": [],
+   "cautela": [],
+   "lectura": "NO APTA: dilución alta según la SEC (y 1 motivo(s) más).",
+   "stocktwits": {
+    "fuente": "StockTwits",
+    "mensajes_1h": 0,
+    "muestra": 30,
+    "ritmo_normal_h": 0.03,
+    "horas_cubiertas": 1174.2,
+    "cambio": 0.0,
+    "saturado": false,
+    "alcistas": 10,
+    "bajistas": 0,
+    "hora_utc": "2026-12-07T15:12:18+00:00"
+   },
+   "short_finra": {
+    "short": 18973,
+    "anterior": 28268,
+    "fecha": "2026-11-13",
+    "dias_cubrir": 1,
+    "fuente": "FINRA (interés en corto consolidado)"
+   }
+  },
+  {
+   "ticker": "RDHL",
+   "price": 0.5484,
+   "chg": 15.2,
+   "volM": 37.576,
+   "rvol": 97.41,
+   "floatM": 4.201,
+   "dayHigh": 0.7499,
+   "dayLow": 0.471,
+   "dayHigh_regular": 0.5795,
+   "dayLow_regular": 0.471,
+   "halt": false,
+   "news": true,
+   "headline": "RedHill Biopharma Takes Over Two FDA-Approved GI Drugs With $37.5 Million in 2025 Sales (NASDAQ: RDHL)",
+   "dil": "media",
+   "unsure": [
+    "floatM"
+   ],
+   "rvol_hora": 985.51,
+   "actividad": 0.0,
+   "rotaciones": 8.94,
+   "float_muy_bajo": false,
+   "float_confianza": "baja",
+   "float_motivos": [
+    "emisor extranjero o sin CIK: sin portada trimestral en la SEC"
+   ],
+   "float_cruce": {
+    "yahoo_M": 4.201,
+    "tradingview_M": 7.902,
+    "sec_portada": {
+     "valor": 50923261000,
+     "fecha": "2025-12-31",
+     "form": "20-F"
+    },
+    "chequeo_sec": "baja",
+    "motivos_sec": [
+     "emisor extranjero o sin CIK: sin portada trimestral en la SEC"
+    ],
+    "estado": "en_disputa",
+    "rango_M": [
+     4.201,
+     7.902
+    ]
+   },
+   "nasdaq": {
+    "precio": 0.5365,
+    "bid": 0.5025,
+    "ask": 0.575,
+    "hora": "Dec 7, 2026 10:17 AM ET"
+   },
+   "precio_cuadra": true,
+   "acciones_portada_sec": {
+    "valor": 50923261000,
+    "fecha": "2025-12-31",
+    "form": "20-F"
+   },
+   "split_inverso_12m": [],
+   "hod_dist_pct": -26.87,
+   "vwap": 0.5076,
+   "sobre_vwap_pct": 8.03,
+   "surge5m": -2.9,
+   "velas15": [
+    [
+     "10:03",
+     0.5551,
+     0.5579,
+     0.555,
+     0.5579,
+     18651
+    ],
+    [
+     "10:04",
+     0.558,
+     0.5732,
+     0.558,
+     0.5603,
+     132494
+    ],
+    [
+     "10:05",
+     0.5604,
+     0.5725,
+     0.555,
+     0.5615,
+     38225
+    ],
+    [
+     "10:06",
+     0.5649,
+     0.5725,
+     0.5605,
+     0.5629,
+     67330
+    ],
+    [
+     "10:07",
+     0.5699,
+     0.5699,
+     0.565,
+     0.5699,
+     23400
+    ],
+    [
+     "10:08",
+     0.5685,
+     0.578,
+     0.55,
+     0.575,
+     217855
+    ],
+    [
+     "10:09",
+     0.5627,
+     0.5749,
+     0.56,
+     0.5649,
+     26840
+    ],
+    [
+     "10:10",
+     0.557,
+     0.557,
+     0.54,
+     0.5495,
+     68541
+    ],
+    [
+     "10:11",
+     0.5427,
+     0.56,
+     0.5427,
+     0.5598,
+     12387
+    ],
+    [
+     "10:12",
+     0.5583,
+     0.56,
+     0.549,
+     0.549,
+     17668
+    ],
+    [
+     "10:13",
+     0.5481,
+     0.5499,
+     0.5479,
+     0.549,
+     13561
+    ],
+    [
+     "10:14",
+     0.5481,
+     0.555,
+     0.5481,
+     0.555,
+     34981
+    ],
+    [
+     "10:15",
+     0.5699,
+     0.5699,
+     0.5589,
+     0.56,
+     9202
+    ],
+    [
+     "10:16",
+     0.5695,
+     0.57,
+     0.54,
+     0.5509,
+     71267
+    ],
+    [
+     "10:17",
+     0.5331,
+     0.5331,
+     0.5331,
+     0.5331,
+     0
+    ]
+   ],
+   "ssr": true,
+   "ssr_motivo": "arrastrado de ayer",
+   "short_pct_float": 0.37,
+   "short_fecha": "2026-11-12",
+   "pais": "Israel",
+   "pais_riesgo": false,
+   "split_reciente": [],
+   "halts_hoy": [],
+   "noticias": [
+    {
+     "titulo": "RedHill (RDHL) Acquires Rebyota and Clenpiq Commercialization Rights for $12M Upfront. Can Sales Outpace Royalties?",
+     "fecha": "2026-09-10T16:06:30Z",
+     "fuente": "Insider Monkey"
+    },
+    {
+     "titulo": "Redhill Biopharma Stock Doubles In One Session — Here's Why",
+     "fecha": "2026-08-31T14:06:43Z",
+     "fuente": "Benzinga"
+    }
+   ],
+   "noticias_eval": {
+    "estado": "confirmada",
+    "fuentes": [
+     "google",
+     "nasdaq",
+     "yahoo"
+    ],
+    "validas": [
+     {
+      "titulo": "RedHill Biopharma Takes Over Two FDA-Approved GI Drugs With $37.5 Million in 2025 Sales (NASDAQ: RDHL)",
+      "fuente": "Investing.com",
+      "fecha": "2026-12-07T14:06:20+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMWNVS1lTRUNFN2NSVWNHTVZBODI1eTVaUTNlS3V6Z21hQkpYdVNaSGM0SF9ZRzNiZWg5WllpWVF1YW1wRTRPVlo1alBHcE03NnpTZng1VDl3R2VwQmQwcklBcTA2dVBWTjBhcVp4eDFLeDh1WFNUUVJ2Tm5RZU1OZ09NbUpkdi1YNUNZVHNJUlBhaXBWYTBpbE15QWNhWEdTYlJhbFE4X1dOa1BtMkZFbk85b2xTNEZLdklmdGtOdy1TZnd5TWM5aV9tNFpRdy1YSEIyRUo3ZWFLSWhBdlZUV1R3?oc=5",
+      "origen": "google"
+     },
+     {
+      "titulo": "RedHill's preliminary cash estimate rose from $5.3 million to about $10.3 million. It plans to end equity funding lines.",
+      "fuente": "Stock Titan",
+      "fecha": "2026-12-07T13:26:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnBKR1pIMEw5TEkyVlpwakVyZlg4ZEIycTlybHJ6Wl9jQWlOLThMamwtQVJkYXJVbFp0S0ZvVUc4VnBOcV9zbm5Ocm5VOWtremkwZFpuVnlOSkZUZGdGcWdmdm9xUG43T3lSdG1sc3k5ZTVoSjNmdThvVEQzMXdOQVROdGZHSDRGYlFsZ243bGxnaFlwaVgxdjBfMTBUd0xHdHpMVmswRmlweHVVTnJOMFBtOGVPcEZwMzh3?oc=5",
+      "origen": "google"
+     }
+    ]
+   },
+   "niveles": {
+    "cierre_ayer": {
+     "precio": 0.4758,
+     "fuente": "Yahoo (cierre anterior oficial)"
+    },
+    "pm_max": {
+     "precio": 0.7499,
+     "fuente": "Nasdaq"
+    },
+    "pm_min": {
+     "precio": 0.4758,
+     "fuente": "Nasdaq"
+    },
+    "ayer_max": {
+     "precio": 0.519,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    },
+    "ayer_min": {
+     "precio": 0.461,
+     "fuente": "vela diaria de Yahoo del 2026-12-04"
+    }
+   },
+   "premarket": {
+    "max": 0.7499,
+    "min": 0.4758,
+    "vol": 34082812,
+    "fuente": "nasdaq"
+   },
+   "spread_pct": 13.46,
+   "sec": {
+    "dil_motivo": [
+     "venta de acciones en 90 días",
+     "registro S-1/S-3/F-1/F-3 en 12 meses",
+     "autonomía de caja 2.0 trimestres (sustituto de going concern; dato al 2024-12-31)",
+     "emisor extranjero: información limitada (no presenta 8-K)"
+    ],
+    "veto_venta": false,
+    "veto_quiebra": false,
+    "extranjero": true,
+    "runway_q": 2.0,
+    "caja_periodo": "2024-12-31",
+    "filings_recientes": [],
+    "estado": "ok",
+    "dil_puntaje": "2/6",
+    "dil_factores_si": [
+     "shelf S-3/F-3 vigente",
+     "venta de acciones en 6 meses"
+    ]
+   },
+   "sec_hoy": [
+    {
+     "form": "6-K",
+     "hora": "2026-12-07T08:29:18-05:00",
+     "titulo": "6-K - RedHill Biopharma Ltd. (0001553846) (Filer)"
+    }
+   ],
+   "veto": false,
+   "en_filtro_mesa": false,
+   "calc": [
+    "vwap",
+    "surge5m",
+    "actividad",
+    "rvol_hora",
+    "ssr"
+   ],
+   "meta": {
+    "src": "yahoo-gratis",
+    "edad_s": 58,
+    "bolsa": "NasdaqCM",
+    "nombre": "RedHill Biopharma Ltd."
    },
    "apto": false,
    "no_apto_por": [
     "fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M)",
-    "sin operaciones hace 143 s: poco líquida para entrar"
+    "spread 13.46% en Nasdaq (> 3.0%): entrar y salir cuesta demasiado"
    ],
    "sin_dato_por": [],
    "cautela": [
+    "float en disputa (Yahoo 4.201 M / TradingView 7.902 M), pero ambas cumplen las reglas",
     "dilución media",
-    "país de riesgo (Singapore)",
-    "precio de Yahoo y Nasdaq difieren más de 3% (Yahoo 0.44, Nasdaq 0.4648)"
+    "SSR activo (no se puede vender en corto a la baja)"
    ],
    "lectura": "NO APTA: fuera del filtro de la Mesa (1–20 USD, volumen ≥ 0,5 M) (y 1 motivo(s) más).",
    "stocktwits": {
     "fuente": "StockTwits",
-    "mensajes_1h": 1,
+    "mensajes_1h": 8,
     "muestra": 30,
-    "ritmo_normal_h": 0.05,
-    "horas_cubiertas": 611.6,
-    "cambio": 20.39,
+    "ritmo_normal_h": 20.77,
+    "horas_cubiertas": 1.4,
+    "cambio": 0.39,
     "saturado": false,
-    "alcistas": 17,
-    "bajistas": 1,
-    "hora_utc": "2026-12-07T15:15:03+00:00"
+    "alcistas": 9,
+    "bajistas": 3,
+    "hora_utc": "2026-12-07T15:03:01+00:00"
    },
    "short_finra": {
-    "short": 195092,
-    "anterior": 248766,
+    "short": 32945,
+    "anterior": 61151,
     "fecha": "2026-11-13",
     "dias_cubrir": 1,
     "fuente": "FINRA (interés en corto consolidado)"
@@ -6428,5 +6782,5 @@
   }
  ],
  "errores": [],
- "duracion_s": 104.8
+ "duracion_s": 70.1
 }
